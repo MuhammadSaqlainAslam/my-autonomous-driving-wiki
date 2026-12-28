@@ -1996,6 +1996,20 @@
     .facet select { min-width:128px; max-width:190px; padding:5px 7px; border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:7px; font-size:12px; text-transform:none; letter-spacing:0; font-weight:400; }
     .facet select.on { border-color:var(--accent); }
     .facet-check { display:flex; align-items:center; gap:6px; padding:6px 8px; border:1px solid var(--border); border-radius:7px; font-size:12px; text-transform:none; letter-spacing:0; font-weight:500; color:var(--text); cursor:pointer; }
+    .filter-disclosure, #progress-section { margin:0 0 14px; color:var(--muted); }
+    .filter-disclosure > summary, .progress-summary { cursor:pointer; font-size:.78rem; font-weight:600; padding:6px 0; }
+    .filter-disclosure[open] > summary { color:var(--text); margin-bottom:10px; }
+    .view-actions { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0 14px; }
+    .view-actions button, .bibtex-btn { border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:6px; padding:5px 9px; font-size:.72rem; cursor:pointer; }
+    .view-actions button:hover, .bibtex-btn:hover { border-color:var(--accent); }
+    .tag { border:0; font:inherit; cursor:pointer; }
+    .tag-more { color:var(--muted); font-size:.68rem; padding:2px 4px; }
+    .card:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+    .research-paths { margin:0 0 12px; }
+    .research-paths summary { cursor:pointer; color:var(--muted); font-size:.78rem; font-weight:600; padding:6px 0; }
+    .research-paths nav { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0 14px; }
+    .research-paths a { color:var(--text); border:1px solid var(--border); border-radius:999px; padding:5px 10px; font-size:.72rem; text-decoration:none; }
+    .research-paths a:hover, .research-paths a:focus-visible { border-color:var(--accent); color:var(--accent-lt); }
 </style>
 </head>
 <body>
@@ -2010,6 +2024,7 @@
   <nav class="site-nav">
     <a href="index.html" class="active">Browse notes</a>
     <a href="graph.html">Knowledge graph</a>
+    <a href="pipeline.html">Driving pipeline</a>
     <a href="leaderboard.html">Leaderboard</a>
   </nav>
 
@@ -2053,7 +2068,8 @@
     </div>
 
     <!-- reading progress section -->
-    <div id="progress-section">
+    <details id="progress-section">
+      <summary class="progress-summary">My reading progress</summary>
       <div class="progress-card">
         <div class="progress-card-top">
           <span class="progress-label">Reading progress</span>
@@ -2072,10 +2088,22 @@
           <button class="progress-filter-btn" data-pf="done">Done</button>
         </div>
       </div>
-    </div>
+    </details>
 
     <!-- normal browse area -->
     <div id="browse-area">
+
+      <details class="research-paths">
+        <summary>Research paths</summary>
+        <nav aria-label="Research reading paths">
+          <a href="index.html?theme=foundations">New to autonomous driving</a>
+          <a href="index.html?q=BEV">Camera-only BEV perception</a>
+          <a href="index.html?q=evaluation">Open-loop vs closed-loop evaluation</a>
+          <a href="index.html?code=1">Papers with source code</a>
+          <a href="index.html?task=end-to-end-driving">End-to-end driving</a>
+          <a href="index.html?sort=year">Recently published work</a>
+        </nav>
+      </details>
 
       <!-- search mode selector — always visible -->
       <div class="search-modes" id="search-modes">
@@ -2097,7 +2125,15 @@
         All notes — searching titles, tags and summaries
       </p>
 
-      <div class="facet-bar" id="facet-bar" aria-label="Driving filters"></div>
+      <details class="filter-disclosure" id="filter-disclosure">
+        <summary>Filters &amp; export</summary>
+        <div class="facet-bar" id="facet-bar" aria-label="Driving filters"></div>
+        <div class="view-actions">
+          <button type="button" id="share-view">Copy link to this view</button>
+          <button type="button" id="export-csv">Export CSV</button>
+          <button type="button" id="export-bibtex">Export BibTeX</button>
+        </div>
+      </details>
       <div id="result-bar"></div>
       <div id="active-filters"></div>
       <div id="grid">
@@ -2140,6 +2176,7 @@
             <span id="panel-citations"></span>
             <a id="panel-arxiv" class="arxiv-badge" target="_blank" rel="noopener" style="display:none">📄 Read on arXiv →</a>
             <a id="panel-full" class="arxiv-badge" href="note.html">Full article →</a>
+            <button id="panel-bibtex" class="bibtex-btn" type="button">Copy BibTeX</button>
           </div>
           <button id="close-btn">
             <svg width="11" height="11" viewBox="0 0 24 24" fill="none"
@@ -2260,6 +2297,56 @@ function saveBrowseState() {
   localStorage.setItem('ad-wiki-browse-state', JSON.stringify({
     sortBy, activeTab, currentSearchMode
   }));
+  const params = new URLSearchParams();
+  if (query) params.set('q', query);
+  for (const key of ['modality','dataset','theme','task','protocol']) {
+    if (facets[key]) params.set(key, facets[key]);
+  }
+  if (facets.codeOnly) params.set('code', '1');
+  if (activeTags.size) params.set('tags', [...activeTags].join(','));
+  if (currentSearchMode !== 'concepts') params.set('mode', currentSearchMode);
+  if (sortBy !== 'title') params.set('sort', sortBy);
+  if (activeTab !== 'all') params.set('tab', activeTab);
+  const url = new URL(location.href);
+  url.search = params.toString();
+  history.replaceState(null, '', url);
+}
+
+function restoreViewFromUrl() {
+  const params = new URLSearchParams(location.search);
+  query = params.get('q') || '';
+  for (const key of ['modality','dataset','theme','task','protocol']) {
+    facets[key] = params.get(key) || '';
+  }
+  facets.codeOnly = params.get('code') === '1';
+  activeTags = new Set((params.get('tags') || '').split(',').filter(Boolean));
+  if (['papers','concepts','fulltext'].includes(params.get('mode'))) currentSearchMode = params.get('mode');
+  if (['title','year','citations'].includes(params.get('sort'))) sortBy = params.get('sort');
+  if (['all','by-theme','timeline','top-cited','agent'].includes(params.get('tab'))) activeTab = params.get('tab');
+}
+
+function bibtexForNote(n) {
+  const firstAuthor = (n.authors || n.title).split(',')[0].split(' ').pop();
+  const key = `${firstAuthor}${n.year || ''}${n.arxiv || n.id}`.replace(/[^A-Za-z0-9]/g, '');
+  const authors = (n.authors || '').replace(/,\s*/g, ' and ');
+  const fields = [
+    `  title = {${n.title}}`,
+    authors ? `  author = {${authors}}` : '',
+    n.year ? `  year = {${n.year}}` : '',
+    n.venue ? `  journal = {${n.venue}}` : '',
+    n.arxiv ? `  eprint = {${n.arxiv}}` : '',
+    n.arxiv ? '  archivePrefix = {arXiv}' : '',
+    n.code ? `  url = {${n.code}}` : (n.arxiv ? `  url = {https://arxiv.org/abs/${n.arxiv}}` : ''),
+  ].filter(Boolean).join(',\n');
+  return `@${n.note_type === 'paper' ? 'article' : 'misc'}{${key},\n${fields}\n}`;
+}
+
+function downloadFile(filename, content, type) {
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([content], {type}));
+  link.download = filename;
+  link.click();
+  URL.revokeObjectURL(link.href);
 }
 
 // ── reading progress ──────────────────────────────────────────────────────
@@ -2307,16 +2394,13 @@ function updateProgress() {
 
 // ── theme color for timeline cards ───────────────────────────────────────
 function themeColorOf(n) {
-  const colors = {
-    foundations: '#059669', perception: '#2563eb', 'sensor-fusion': '#0891b2',
-    prediction: '#7c3aed', 'planning-control': '#ea580c',
-    'end-to-end-driving': '#e11d48', 'world-models': '#a855f7',
-    'vlm-vla-driving': '#d97706', 'maps-localization': '#65a30d',
-    simulation: '#0d9488', 'datasets-benchmarks': '#f43f5e',
-    'safety-deployment': '#dc2626',
-  };
-  if (n.tags.includes('glossary')) return '#0d9488';
-  return colors[n.theme] || '#64748b';
+  if (n.tags.includes('glossary')) return '#64748b';
+  if (['perception','sensor-fusion','maps-localization'].includes(n.theme)) return '#2563eb';
+  if (['prediction','planning-control'].includes(n.theme)) return '#7c3aed';
+  if (['end-to-end-driving','vlm-vla-driving'].includes(n.theme)) return '#e11d48';
+  if (n.theme === 'world-models') return '#a855f7';
+  if (['simulation','datasets-benchmarks','safety-deployment'].includes(n.theme)) return '#0d9488';
+  return '#059669';
 }
 
 // ── refs ─────────────────────────────────────────────────────────────────
@@ -2367,6 +2451,7 @@ async function init() {
       currentSearchMode = saved.currentSearchMode;
     }
   } catch (e) {}
+  restoreViewFromUrl();
   searchEl.value = query;
   updateSearchClearBtn();
   headerCount.textContent = `${notes.length} notes`;
@@ -2582,6 +2667,7 @@ function renderFacetBar() {
   bar.innerHTML = parts.join('');
   bar.querySelectorAll('[data-facet]').forEach(el => el.addEventListener('change', () => {
     facets[el.dataset.facet] = el.type === 'checkbox' ? el.checked : el.value;
+    saveBrowseState();
     render();
   }));
 }
@@ -2628,6 +2714,9 @@ function makeCard(n) {
   const card = document.createElement('div');
   card.className = 'card' + (n.id === openId ? ' active' : '');
   card.dataset.id = n.id;
+  card.tabIndex = 0;
+  card.setAttribute('role', 'button');
+  card.setAttribute('aria-label', `Open note: ${n.title}`);
 
   const tldrRaw = n.tldr || '';
   const tldrHtml = tldrRaw
@@ -2645,11 +2734,11 @@ function makeCard(n) {
     : '';
 
   const status    = getReadStatus(n.id);
-  const statusHtml = `<span class="status-badge ${status}" data-id="${escAttr(n.id)}" title="Click to cycle reading status">${statusLabel(status)}</span>`;
+  const statusHtml = `<button type="button" class="status-badge ${status}" data-id="${escAttr(n.id)}" aria-label="Reading status for ${escAttr(n.title)}: ${status}" title="Change reading status">${statusLabel(status)}</button>`;
 
-  const tagsHtml = n.tags.slice(0, 6).map(t =>
-    `<span class="tag${activeTags.has(t) ? ' active-tag' : ''}" data-tag="${escAttr(t)}">${escHtml(t)}</span>`
-  ).join('');
+  const tagsHtml = n.tags.slice(0, 3).map(t =>
+    `<button type="button" class="tag${activeTags.has(t) ? ' active-tag' : ''}" data-tag="${escAttr(t)}" aria-label="Filter by ${escAttr(t)}">${escHtml(t)}</button>`
+  ).join('') + (n.tags.length > 3 ? `<span class="tag-more" title="${escAttr(n.tags.join(', '))}">+${n.tags.length - 3}</span>` : '');
 
   const blCount = n.backlinks ? n.backlinks.length : 0;
   const blBadge = blCount > 0
@@ -2691,6 +2780,12 @@ function makeCard(n) {
   card.querySelector('.status-badge').addEventListener('click', e => cycleStatus(n.id, e));
   card.querySelector('.compare-btn').addEventListener('click', e => { e.stopPropagation(); toggleCompare(n.id); });
   card.addEventListener('click', () => openNote(n.id));
+  card.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      openNote(n.id);
+    }
+  });
   return card;
 }
 
@@ -3670,6 +3765,16 @@ function renderCompareTray() {
   );
 }
 
+function comparisonWarnings(papers) {
+  const warnings = [];
+  const signatures = key => new Set(papers.map(n => JSON.stringify(n[key] || '')));
+  if (signatures('datasets').size > 1) warnings.push('Dataset coverage differs; compare scores only on a shared benchmark and split.');
+  if (signatures('modalities').size > 1) warnings.push('Sensor configurations differ; reported results are not sensor-matched.');
+  if (signatures('eval_protocol').size > 1) warnings.push('Evaluation protocols differ; open-loop, closed-loop, and offline scores should be interpreted separately.');
+  if (papers.some(n => !(n.results || []).length)) warnings.push('Some papers lack structured, verified results; those fields remain descriptive.');
+  return warnings;
+}
+
 function renderComparePanel() {
   const panel       = document.getElementById('compare-panel');
   const cols        = document.getElementById('compare-cols');
@@ -3769,6 +3874,11 @@ function renderComparePanel() {
       case 'benchmark':
         return findSentence(raw, ['%', '×', 'throughput', 'speedup', 'state of the art', 'outperforms', 'sota', 'surpasses', 'achieves', 'beats']);
 
+      case 'verified_results':
+        return (n.results || []).map(r =>
+          `${r.benchmark} ${r.split} ${r.metric}: ${r.value} ${r.unit} (${r.protocol}, Table ${r.table || '—'})`
+        ).join('\n') || '—';
+
       case 'hardware':
         return findSentence(raw, ['H100', 'A100', 'GPU', 'HBM', 'SRAM', 'CUDA', 'TPU', 'hardware-aware', 'memory bandwidth', 'memory-efficient']);
 
@@ -3817,6 +3927,7 @@ function renderComparePanel() {
     { key:'datasets',        label:'Datasets' },
     { key:'evaluation',      label:'Evaluation Protocol' },
     { key:'benchmark',       label:'Reported Result' },
+    { key:'verified_results',label:'Verified Results & Evidence' },
     { key:'latency',         label:'Runtime / Latency' },
     { key:'safety',          label:'Limitations & Failure Cases' },
     { key:'year_citations',  label:'Year & Citations' },
@@ -3842,13 +3953,18 @@ function renderComparePanel() {
 
   // Key differences banner (technical mode only)
   if (cmpMode === 'technical') {
+    const warnings = comparisonWarnings(papers);
+    if (warnings.length) {
+      keyDiffsEl.innerHTML = `<strong>Comparison cautions:</strong> ${warnings.map(escHtml).join('<br>')}`;
+      keyDiffsEl.classList.add('show');
+    }
     const diffLabels = fieldData
       .filter(f => f.differs && f.key !== 'reading_status' && f.key !== 'year_citations')
       .map(f => f.label);
     if (diffLabels.length > 0) {
-      keyDiffsEl.innerHTML = `<strong>Key differences:</strong> ${diffLabels.join(', ')}`;
+      keyDiffsEl.innerHTML += `<br><strong>Key differences:</strong> ${diffLabels.join(', ')}`;
       keyDiffsEl.classList.add('show');
-    } else {
+    } else if (!warnings.length) {
       keyDiffsEl.classList.remove('show');
     }
   } else {
@@ -3941,6 +4057,7 @@ function toggleTag(tag) {
   if (!tag) return;
   if (activeTags.has(tag)) activeTags.delete(tag);
   else                     activeTags.add(tag);
+  saveBrowseState();
   render();
 }
 
@@ -4162,6 +4279,26 @@ document.addEventListener('keydown', e => {
 // Match navigation buttons
 matchNext.addEventListener('click', () => setActiveMatch(matchIdx + 1, true));
 matchPrev.addEventListener('click', () => setActiveMatch(matchIdx - 1, true));
+
+document.getElementById('share-view').addEventListener('click', event => {
+  saveBrowseState();
+  navigator.clipboard.writeText(location.href).then(() => { event.target.textContent = 'Link copied'; });
+});
+document.getElementById('export-csv').addEventListener('click', () => {
+  const columns = ['title','year','venue','authors','arxiv','theme','task','modalities','datasets','code'];
+  const quote = value => '"' + String(Array.isArray(value) ? value.join('; ') : (value ?? '')).replaceAll('"', '""') + '"';
+  const rows = filteredNotes();
+  const csv = [columns.join(','), ...rows.map(n => columns.map(key => quote(n[key])).join(','))].join('\n');
+  downloadFile('autonomous-driving-notes.csv', csv, 'text/csv');
+});
+document.getElementById('export-bibtex').addEventListener('click', () => {
+  const content = filteredNotes().filter(n => n.arxiv).map(bibtexForNote).join('\n\n');
+  downloadFile('autonomous-driving-notes.bib', content, 'application/x-bibtex');
+});
+document.getElementById('panel-bibtex').addEventListener('click', event => {
+  if (!openId || !byId[openId]) return;
+  navigator.clipboard.writeText(bibtexForNote(byId[openId])).then(() => { event.target.textContent = 'Copied'; });
+});
 
 // Compare tray buttons
 document.getElementById('compare-open-btn').addEventListener('click', () => {

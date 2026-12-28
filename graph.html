@@ -700,6 +700,7 @@
   <nav class="site-nav">
     <a href="index.html">Browse notes</a>
     <a href="graph.html" class="active">Knowledge graph</a>
+    <a href="pipeline.html">Driving pipeline</a>
     <a href="leaderboard.html">Leaderboard</a>
   </nav>
 
@@ -876,36 +877,24 @@ const getCSSVar = v => getComputedStyle(document.documentElement).getPropertyVal
 const CAT_DARK = {
   index: { color: '#f59e0b', label: 'Index / Meta' },
   foundations: { color: '#059669', label: 'Foundations' },
-  perception: { color: '#2563eb', label: '3D Perception' },
-  'sensor-fusion': { color: '#0891b2', label: 'Sensor Fusion' },
-  prediction: { color: '#7c3aed', label: 'Prediction' },
-  'planning-control': { color: '#ea580c', label: 'Planning & Control' },
-  'end-to-end-driving': { color: '#e11d48', label: 'End-to-End Driving' },
-  'world-models': { color: '#a855f7', label: 'World Models' },
-  'vlm-vla-driving': { color: '#d97706', label: 'VLM / VLA Driving' },
-  'maps-localization': { color: '#65a30d', label: 'Maps & Localization' },
-  simulation: { color: '#0d9488', label: 'Simulation' },
-  'datasets-benchmarks': { color: '#f43f5e', label: 'Datasets & Benchmarks' },
-  'safety-deployment': { color: '#dc2626', label: 'Safety & Deployment' },
-  glossary: { color: '#0d9488', label: 'Concepts & Glossary' },
+  perception: { color: '#2563eb', label: 'Perception & Fusion' },
+  planning: { color: '#7c3aed', label: 'Prediction & Planning' },
+  e2e: { color: '#e11d48', label: 'End-to-End & VLA' },
+  world: { color: '#a855f7', label: 'World Models' },
+  evaluation: { color: '#0d9488', label: 'Simulation & Benchmarks' },
+  glossary: { color: '#64748b', label: 'Concepts & Glossary' },
   other: { color: '#64748b', label: 'Other' },
 };
 
 const CAT_LIGHT = {
   index: { color: '#b45309', label: 'Index / Meta' },
   foundations: { color: '#047857', label: 'Foundations' },
-  perception: { color: '#1d4ed8', label: '3D Perception' },
-  'sensor-fusion': { color: '#0e7490', label: 'Sensor Fusion' },
-  prediction: { color: '#6d28d9', label: 'Prediction' },
-  'planning-control': { color: '#c2410c', label: 'Planning & Control' },
-  'end-to-end-driving': { color: '#be123c', label: 'End-to-End Driving' },
-  'world-models': { color: '#9333ea', label: 'World Models' },
-  'vlm-vla-driving': { color: '#b45309', label: 'VLM / VLA Driving' },
-  'maps-localization': { color: '#4d7c0f', label: 'Maps & Localization' },
-  simulation: { color: '#0f766e', label: 'Simulation' },
-  'datasets-benchmarks': { color: '#be123c', label: 'Datasets & Benchmarks' },
-  'safety-deployment': { color: '#b91c1c', label: 'Safety & Deployment' },
-  glossary: { color: '#0f766e', label: 'Concepts & Glossary' },
+  perception: { color: '#1d4ed8', label: 'Perception & Fusion' },
+  planning: { color: '#6d28d9', label: 'Prediction & Planning' },
+  e2e: { color: '#be123c', label: 'End-to-End & VLA' },
+  world: { color: '#9333ea', label: 'World Models' },
+  evaluation: { color: '#0f766e', label: 'Simulation & Benchmarks' },
+  glossary: { color: '#475569', label: 'Concepts & Glossary' },
   other: { color: '#475569', label: 'Other' },
 };
 
@@ -917,7 +906,12 @@ function categorize(note) {
   const t = new Set(note.tags);
   if (t.has('index') || t.has('meta') || t.has('dashboard')) return 'index';
   if (t.has('glossary')) return 'glossary';
-  return CAT_DARK[note.theme] ? note.theme : 'other';
+  if (['perception', 'sensor-fusion', 'maps-localization'].includes(note.theme)) return 'perception';
+  if (['prediction', 'planning-control'].includes(note.theme)) return 'planning';
+  if (['end-to-end-driving', 'vlm-vla-driving'].includes(note.theme)) return 'e2e';
+  if (note.theme === 'world-models') return 'world';
+  if (['simulation', 'datasets-benchmarks', 'safety-deployment'].includes(note.theme)) return 'evaluation';
+  return 'foundations';
 }
 
 function nodeLabel(d) {

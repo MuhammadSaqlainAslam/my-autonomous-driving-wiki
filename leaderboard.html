@@ -39,7 +39,13 @@
     .empty { padding:36px 28px; background:var(--surface); border:1px dashed var(--border); border-radius:10px; color:var(--muted); }
     .empty code { background:var(--surface2); padding:2px 6px; border-radius:5px; color:var(--text); }
     .note { margin-top:14px; color:var(--muted); font-size:13px; }
-    @media (max-width:700px) { .nav { display:none; } table { display:block; overflow-x:auto; } }
+    .mobile-nav { display:none; position:relative; }
+    .mobile-nav summary, .export-btn, .copy-evidence { border:1px solid var(--border); background:var(--surface2); color:var(--text); border-radius:7px; padding:6px 10px; cursor:pointer; }
+    .mobile-nav div { position:absolute; right:0; z-index:8; min-width:180px; padding:10px; display:grid; gap:8px; background:var(--surface); border:1px solid var(--border); border-radius:8px; }
+    .evidence-details { min-width:180px; }
+    .evidence-details summary { cursor:pointer; color:var(--link); }
+    .evidence-quote { max-width:360px; padding:8px; color:var(--muted); font-size:12px; white-space:normal; }
+    @media (max-width:700px) { .nav { display:none; } .mobile-nav { display:block; } table { display:block; overflow-x:auto; } }
   </style>
   <script>
     (function () {
@@ -55,8 +61,10 @@
     <nav class="nav">
       <a href="index.html">Browse notes</a>
       <a href="graph.html">Knowledge graph</a>
+      <a href="pipeline.html">Driving pipeline</a>
       <a href="leaderboard.html" class="active">Leaderboard</a>
     </nav>
+    <details class="mobile-nav"><summary>Menu</summary><div><a href="index.html">Browse notes</a><a href="graph.html">Knowledge graph</a><a href="pipeline.html">Driving pipeline</a><a href="leaderboard.html">Leaderboard</a></div></details>
     <span class="spacer"></span>
     <button class="theme-btn" id="theme-toggle" type="button">Theme</button>
   </header>
@@ -71,6 +79,8 @@
       <label>Metric <select id="f-metric"></select></label>
       <label>Protocol <select id="f-protocol"></select></label>
       <label>Unit <select id="f-unit"></select></label>
+      <button type="button" class="export-btn" id="export-results">Export CSV</button>
+      <button type="button" class="export-btn" id="share-results">Copy link</button>
     </div>
     <div id="out"></div>
     <p class="note" id="foot"></p>
@@ -80,6 +90,7 @@
     const out = document.getElementById('out');
     const sel = id => document.getElementById(id);
     let rows = [];
+    let currentRows = [];
 
     function uniq(list) { return [...new Set(list)].filter(Boolean).sort((a, b) => a.localeCompare(b)); }
     function fill(el, values, anyLabel) {
@@ -118,10 +129,11 @@
     }
 
     function render(list) {
-      if (!list.length) { out.innerHTML = '<div class="empty">No results for this selection.</div>'; return; }
+      if (!list.length) { currentRows = []; out.innerHTML = '<div class="empty">No results for this selection.</div>'; return; }
       let sorted;
       try { sorted = sortLeaderboardRows(list); }
       catch (error) { out.innerHTML = `<div class="empty">${esc(error.message)}. Select a more specific metric.</div>`; return; }
+      currentRows = sorted;
       const lower = sorted[0].direction === 'lower';
       const unit = sorted[0].unit ? ` (${esc(sorted[0].unit)})` : '';
       out.innerHTML = `<table><thead><tr>
@@ -133,14 +145,14 @@
           <td>${esc(r.backbone || '—')}</td>
           <td>${esc(r.split || '—')}</td>
           <td>${r.protocol ? `<span class="badge">${esc(r.protocol)}</span>` : '—'}</td>
-          <td title="${esc(r.evidence || '')}">${esc(r.table ? 'Table ' + r.table + ', p.' + (r.page || '—') : (r.source || '—'))}${r.review_status === 'pending' ? ' <span class="badge">review</span>' : ''}</td>
+          <td><details class="evidence-details"><summary>${esc(r.table ? 'Table ' + r.table + ', p.' + (r.page || '—') : 'Source')}</summary><div class="evidence-quote">${esc(r.evidence || r.source || '—')}<br><button type="button" class="copy-evidence" data-evidence="${esc(r.evidence || r.source || '')}">Copy evidence</button></div></details>${r.review_status === 'pending' ? ' <span class="badge">review</span>' : ''}</td>
           <td>${esc(r.year || '—')}</td>
           <td>${esc(r.venue || '—')}</td>
           <td>${/^https?:\/\//.test(r.code) ? `<a href="${esc(r.code)}" target="_blank" rel="noopener">code ↗</a>` : '—'}</td>
         </tr>`).join('') + '</tbody></table>';
       sel('foot').textContent = (lower
         ? 'Lower is better for this metric. ' : 'Higher is better for this metric. ') +
-        'Ratios are normalized to the 0–1 scale. Hover Evidence for the source quotation.';
+        'Ratios are normalized to the 0–1 scale. Expand Evidence for the source quotation.';
     }
 
     async function init() {
@@ -159,7 +171,40 @@
       sel('f-metric').addEventListener('change', () => refresh('metric'));
       sel('f-protocol').addEventListener('change', () => refresh('protocol'));
       sel('f-unit').addEventListener('change', () => refresh('unit'));
+      const params = new URLSearchParams(location.search);
+      for (const [key, id, next] of [['benchmark','f-benchmark','benchmark'],['split','f-split','split'],['metric','f-metric','metric'],['protocol','f-protocol','protocol'],['unit','f-unit','unit']]) {
+        const value = params.get(key);
+        if (value && [...sel(id).options].some(option => option.value === value)) {
+          sel(id).value = value;
+          refresh(next);
+        }
+      }
     }
+    out.addEventListener('click', event => {
+      if (!event.target.classList.contains('copy-evidence')) return;
+      navigator.clipboard.writeText(event.target.dataset.evidence).then(() => {
+        event.target.textContent = 'Copied';
+      });
+    });
+    sel('export-results').addEventListener('click', () => {
+      const columns = ['title','benchmark','split','metric','value','unit','direction','protocol','backbone','year','venue','evidence','source'];
+      const quote = value => '"' + String(value ?? '').replaceAll('"', '""') + '"';
+      const csv = [columns.join(','), ...currentRows.map(row => columns.map(key => quote(row[key])).join(','))].join('\n');
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(new Blob([csv], {type:'text/csv'}));
+      link.download = 'autonomous-driving-results.csv';
+      link.click();
+      URL.revokeObjectURL(link.href);
+    });
+    sel('share-results').addEventListener('click', () => {
+      const params = new URLSearchParams();
+      for (const [key, id] of [['benchmark','f-benchmark'],['split','f-split'],['metric','f-metric'],['protocol','f-protocol'],['unit','f-unit']]) {
+        if (sel(id).value) params.set(key, sel(id).value);
+      }
+      const url = new URL(location.href);
+      url.search = params.toString();
+      navigator.clipboard.writeText(url.toString());
+    });
     sel('theme-toggle').addEventListener('click', () => {
       const cur = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
       localStorage.setItem('appearance', cur);
