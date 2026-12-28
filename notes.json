@@ -7,6 +7,7 @@
     "venue": "",
     "theme": "",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -94,6 +95,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -136,19 +138,53 @@
     "id": "BEVFormer",
     "title": "BEVFormer",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Zhiqi Li, Wenhai Wang, Hongyang Li, Enze Xie, Chonghao Sima, Tong Lu, Qiao Yu, Jifeng Dai",
     "venue": "ECCV 2022",
     "theme": "perception",
-    "task": "camera-only BEV perception",
+    "task": "3d-detection",
+    "task_detail": "camera-only BEV perception",
     "modalities": [
       "camera"
     ],
     "datasets": [
       "nuScenes"
     ],
-    "code": "",
-    "eval_protocol": "",
-    "results": [],
+    "code": "https://github.com/fundamentalvision/BEVFormer",
+    "eval_protocol": "offline",
+    "results": [
+      {
+        "benchmark": "nuScenes",
+        "split": "test",
+        "metric": "NDS",
+        "value": 0.569,
+        "unit": "ratio",
+        "direction": "higher",
+        "protocol": "offline",
+        "backbone": "V2-99",
+        "page": 8,
+        "table": "1",
+        "evidence": "BEVFormer C V2-99∗ 0.569 0.481 0.582 0.256 0.375 0.378 0.126",
+        "context_evidence": "Table 1: 3D detection results on nuScenes test set.",
+        "source": "arXiv:2203.17270, Table 1; manually verified against PDF",
+        "review_status": "verified"
+      },
+      {
+        "benchmark": "nuScenes",
+        "split": "test",
+        "metric": "mAP",
+        "value": 0.481,
+        "unit": "ratio",
+        "direction": "higher",
+        "protocol": "offline",
+        "backbone": "V2-99",
+        "page": 8,
+        "table": "1",
+        "evidence": "BEVFormer C V2-99∗ 0.569 0.481 0.582 0.256 0.375 0.378 0.126",
+        "context_evidence": "Table 1: 3D detection results on nuScenes test set.",
+        "source": "arXiv:2203.17270, Table 1; manually verified against PDF",
+        "review_status": "verified"
+      }
+    ],
     "project": "",
     "tags": [
       "perception",
@@ -159,34 +195,40 @@
     "tldr": "Learn a bird's-eye grid using spatial cross-attention across cameras and temporal self-attention across previous BEV states.",
     "aliases": [],
     "links": [
+      "UniAD",
+      "VAD",
       "Bird's-Eye-View",
       "Temporal-Fusion",
       "Ego-Motion",
-      "Camera-Geometry"
+      "Camera-Geometry",
+      "DETR3D"
     ],
-    "citation_count": 0,
+    "citation_count": 2301,
     "created": "2026-12-24",
     "arxiv": "2203.17270",
     "technical_report": "",
     "source_type": "",
     "cited_by_details": null,
-    "html": "<h2>The Driving Problem</h2>\n<p>Multi-camera perception needs a shared spatial representation and temporal context without relying on LiDAR.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>camera-only BEV perception</strong> using <strong>camera</strong>. The reported evaluation uses <strong>nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Learn a bird's-eye grid using spatial cross-attention across cameras and temporal self-attention across previous BEV states.</p>\n<h2>How It Works</h2>\n<p>BEV queries gather multi-scale features from camera views using projection geometry. Ego-motion aligns historical BEV features, and task heads decode detections and map elements.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates 3D detection and map segmentation on nuScenes and includes ablations of spatial and temporal attention.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2203.17270\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Attention over many cameras and BEV cells is computationally demanding. Misestimated ego-motion or calibration can corrupt spatial and temporal alignment.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Bird's-Eye View]] · [[Temporal Fusion]] · [[Ego Motion]] · [[Camera Geometry]]</p>",
-    "search_text": "the driving problem multi-camera perception needs a shared spatial representation and temporal context without relying on lidar. inputs and outputs the method addresses camera-only bev perception using camera . the reported evaluation uses nuscenes . architecture intuition learn a bird's-eye grid using spatial cross-attention across cameras and temporal self-attention across previous bev states. how it works bev queries gather multi-scale features from camera views using projection geometry. ego-motion aligns historical bev features, and task heads decode detections and map elements. training and evaluation the paper evaluates 3d detection and map segmentation on nuscenes and includes ablations of spatial and temporal attention. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases attention over many cameras and bev cells is computationally demanding. misestimated ego-motion or calibration can corrupt spatial and temporal alignment. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[bird's-eye view]] · [[temporal fusion]] · [[ego motion]] · [[camera geometry]]",
+    "html": "<h2>The Driving Problem</h2>\n<p>Each camera sees a different 2D projection of the same scene. Detection needs one metric 3D representation, while occlusion and velocity estimation benefit from previous frames. BEVFormer addresses both without LiDAR input.</p>\n<h2>Inputs and Outputs</h2>\n<p>Input: synchronized multi-camera images, camera calibration, ego pose, and temporal history. Output: a learned BEV feature map consumed by 3D-detection and map-segmentation heads. Experiments cover nuScenes and Waymo.</p>\n<h2>Architecture Intuition</h2>\n<p>Give each ground-plane cell a query. Let that query look only at image locations where its 3D reference points project, then let the resulting BEV grid attend to its motion-aligned past.</p>\n<pre><code class=\"language-text\">Multi-camera features       Previous BEV\n        ↓                        ↓ ego-motion alignment\nSpatial cross-attention → Temporal self-attention\n        ↓\nCurrent BEV features → detection / map heads\n</code></pre>\n<h2>How It Works</h2>\n<p>BEV queries correspond to grid cells in ego coordinates. Spatial cross-attention uses camera intrinsics and extrinsics to project 3D reference points into valid camera views and sample multi-scale features with deformable attention. Temporal self-attention aligns the previous BEV state using ego motion and mixes it with current queries. Repeated encoder layers produce the final BEV representation.</p>\n<p>The spatial step solves cross-camera association; the temporal step adds evidence about occluded structure and motion. They are separate mechanisms and can be ablated independently with BEVFormer-S.</p>\n<h2>Training and Evaluation</h2>\n<p>The main experiments report nuScenes test and validation detection with NDS, mAP, and true-positive error metrics, plus map segmentation and Waymo experiments. Ablations vary temporal history, attention design, BEV resolution, backbone, and camera-extrinsic noise. The default high-resolution configuration is computationally substantial, so backbone and scale must accompany any score comparison.</p>\n<h2>Key Results</h2>\n<table>\n<thead>\n<tr>\n<th>Configuration</th>\n<th>NDS</th>\n<th>mAP</th>\n<th>Source</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>nuScenes test, V2-99 backbone</td>\n<td>0.569</td>\n<td>0.481</td>\n<td>Table 1</td>\n</tr>\n<tr>\n<td>nuScenes validation, R101 backbone</td>\n<td>0.517</td>\n<td>0.416</td>\n<td>Table 2</td>\n</tr>\n</tbody>\n</table>\n<p>Temporal modeling has a particularly large effect on velocity error: the paper reports <strong>0.378 m/s mAVE</strong> for the V2-99 test configuration. Table 6 separately analyzes latency on a V100 across model scales; these configurations should not be collapsed into one hardware-independent FPS number.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Calibration errors misdirect spatial sampling, and ego-pose errors misalign historical BEV features. High BEV resolution, multiple encoder layers, and multi-camera attention increase memory and latency. Camera-only detection remains sensitive to lighting, weather, and distant or heavily occluded objects.</p>\n<h2>Why It Matters</h2>\n<p>BEVFormer established a reusable camera-to-BEV encoder rather than only a detector. Its BEV representation and query-based modules became a foundation for unified systems such as [[UniAD]] and [[VAD]].</p>\n<h2>See Also</h2>\n<p>[[Bird's-Eye View]] · [[Temporal Fusion]] · [[Ego Motion]] · [[Camera Geometry]] · [[DETR3D]]</p>",
+    "search_text": "the driving problem each camera sees a different 2d projection of the same scene. detection needs one metric 3d representation, while occlusion and velocity estimation benefit from previous frames. bevformer addresses both without lidar input. inputs and outputs input: synchronized multi-camera images, camera calibration, ego pose, and temporal history. output: a learned bev feature map consumed by 3d-detection and map-segmentation heads. experiments cover nuscenes and waymo. architecture intuition give each ground-plane cell a query. let that query look only at image locations where its 3d reference points project, then let the resulting bev grid attend to its motion-aligned past. multi-camera features previous bev ↓ ↓ ego-motion alignment spatial cross-attention → temporal self-attention ↓ current bev features → detection / map heads how it works bev queries correspond to grid cells in ego coordinates. spatial cross-attention uses camera intrinsics and extrinsics to project 3d reference points into valid camera views and sample multi-scale features with deformable attention. temporal self-attention aligns the previous bev state using ego motion and mixes it with current queries. repeated encoder layers produce the final bev representation. the spatial step solves cross-camera association; the temporal step adds evidence about occluded structure and motion. they are separate mechanisms and can be ablated independently with bevformer-s. training and evaluation the main experiments report nuscenes test and validation detection with nds, map, and true-positive error metrics, plus map segmentation and waymo experiments. ablations vary temporal history, attention design, bev resolution, backbone, and camera-extrinsic noise. the default high-resolution configuration is computationally substantial, so backbone and scale must accompany any score comparison. key results configuration nds map source nuscenes test, v2-99 backbone 0.569 0.481 table 1 nuscenes validation, r101 backbone 0.517 0.416 table 2 temporal modeling has a particularly large effect on velocity error: the paper reports 0.378 m/s mave for the v2-99 test configuration. table 6 separately analyzes latency on a v100 across model scales; these configurations should not be collapsed into one hardware-independent fps number. limitations and failure cases calibration errors misdirect spatial sampling, and ego-pose errors misalign historical bev features. high bev resolution, multiple encoder layers, and multi-camera attention increase memory and latency. camera-only detection remains sensitive to lighting, weather, and distant or heavily occluded objects. why it matters bevformer established a reusable camera-to-bev encoder rather than only a detector. its bev representation and query-based modules became a foundation for unified systems such as [[uniad]] and [[vad]]. see also [[bird's-eye view]] · [[temporal fusion]] · [[ego motion]] · [[camera geometry]] · [[detr3d]]",
     "backlinks": [
       "000-Index",
       "Ego-Motion",
       "Home",
-      "Temporal-Fusion"
+      "Temporal-Fusion",
+      "UniAD",
+      "nuScenes"
     ]
   },
   {
     "id": "BEVFusion",
     "title": "BEVFusion",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Zhijian Liu, Haotian Tang, Alexander Amini, Xinyu Yang, Huizi Mao, Daniela Rus, Song Han",
     "venue": "ICRA 2023",
     "theme": "sensor-fusion",
-    "task": "multi-sensor BEV perception",
+    "task": "sensor-fusion",
+    "task_detail": "multi-sensor BEV perception",
     "modalities": [
       "camera",
       "lidar"
@@ -194,8 +236,8 @@
     "datasets": [
       "nuScenes"
     ],
-    "code": "",
-    "eval_protocol": "",
+    "code": "https://github.com/mit-han-lab/bevfusion",
+    "eval_protocol": "offline",
     "results": [],
     "project": "",
     "tags": [
@@ -211,7 +253,7 @@
       "Sensor-Calibration",
       "Temporal-Fusion"
     ],
-    "citation_count": 0,
+    "citation_count": 2023,
     "created": "2026-12-24",
     "arxiv": "2205.13542",
     "technical_report": "",
@@ -233,6 +275,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -268,7 +311,6 @@
       "Home",
       "PointPillars",
       "SurroundOcc",
-      "UniAD",
       "Vision-Language-Action-Model"
     ]
   },
@@ -276,10 +318,11 @@
     "id": "CARLA",
     "title": "CARLA",
     "note_type": "simulator",
-    "authors": "",
+    "authors": "Alexey Dosovitskiy, German Ros, Felipe Codevilla, Antonio Lopez, Vladlen Koltun",
     "venue": "CoRL 2017",
     "theme": "simulation",
-    "task": "open urban driving simulator",
+    "task": "simulation",
+    "task_detail": "open urban driving simulator",
     "modalities": [
       "camera",
       "lidar",
@@ -288,7 +331,7 @@
     "datasets": [
       "CARLA"
     ],
-    "code": "",
+    "code": "https://github.com/carla-simulator/carla",
     "eval_protocol": "closed-loop",
     "results": [],
     "project": "",
@@ -300,24 +343,28 @@
     "tldr": "Provide an open-source urban simulator with sensor suites, maps, traffic, weather, and programmatic scenario control.",
     "aliases": [],
     "links": [
-      "Closed-Loop-Evaluation",
+      "VAD",
+      "Learning-from-All-Vehicles",
       "Scenario-Generation",
-      "Simulation-to-Reality-Gap"
+      "Simulation-to-Reality-Gap",
+      "Closed-Loop-Evaluation",
+      "NAVSIM"
     ],
-    "citation_count": 0,
+    "citation_count": 7997,
     "created": "2026-12-24",
     "arxiv": "1711.03938",
     "technical_report": "",
     "source_type": "",
     "cited_by_details": null,
-    "html": "<h2>The Driving Problem</h2>\n<p>Driving research needs controllable, repeatable experiments where rare or dangerous situations can be tested without risking people.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>open urban driving simulator</strong> using <strong>camera, lidar, semantic-state</strong>. The reported evaluation uses <strong>CARLA</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Provide an open-source urban simulator with sensor suites, maps, traffic, weather, and programmatic scenario control.</p>\n<h2>How It Works</h2>\n<p>An Unreal Engine environment exposes vehicle control and sensor measurements through a client-server API, enabling data generation and closed-loop policy evaluation.</p>\n<h2>Training and Evaluation</h2>\n<p>The original work demonstrates imitation and reinforcement-learning baselines under varying environments and conditions.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/1711.03938\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Rendered appearance, agent behavior, and vehicle dynamics differ from reality. A simulator score is meaningful only together with its scenario and metric protocol.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Closed-Loop Evaluation]] · [[Scenario Generation]] · [[Simulation-to-Reality Gap]]</p>",
-    "search_text": "the driving problem driving research needs controllable, repeatable experiments where rare or dangerous situations can be tested without risking people. inputs and outputs the method addresses open urban driving simulator using camera, lidar, semantic-state . the reported evaluation uses carla . architecture intuition provide an open-source urban simulator with sensor suites, maps, traffic, weather, and programmatic scenario control. how it works an unreal engine environment exposes vehicle control and sensor measurements through a client-server api, enabling data generation and closed-loop policy evaluation. training and evaluation the original work demonstrates imitation and reinforcement-learning baselines under varying environments and conditions. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases rendered appearance, agent behavior, and vehicle dynamics differ from reality. a simulator score is meaningful only together with its scenario and metric protocol. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[closed-loop evaluation]] · [[scenario generation]] · [[simulation-to-reality gap]]",
+    "html": "<h2>The Driving Problem</h2>\n<p>Closed-loop driving experiments can create collisions, unusual traffic, and recovery states that are unsafe or impractical to collect on public roads. Researchers need a repeatable environment where the policy's actions change what happens next.</p>\n<h2>Inputs and Outputs</h2>\n<p>A client receives sensor measurements and scene state, then sends steering, throttle, brake, or higher-level vehicle commands. The simulator provides camera, LiDAR, semantic information, maps, traffic, weather, and vehicle dynamics.</p>\n<h2>Architecture Intuition</h2>\n<p>CARLA separates the simulated world from the learning agent. The server advances the world; clients observe it and act through an API.</p>\n<pre><code class=\"language-text\">Agent → controls → CARLA server / vehicle dynamics\n  ↑                     ↓\n  └──── sensors, poses, traffic and map state\n</code></pre>\n<h2>How It Works</h2>\n<p>The Unreal Engine world contains vehicles, pedestrians, roads, and sensor models. Python clients configure actors and sensors, collect synchronized measurements, and control ego vehicles. Scenario and traffic-manager components support repeatable routes and interactions, while recording and replay tools help diagnose failures.</p>\n<p>A meaningful evaluation therefore specifies more than “CARLA accuracy”: record the simulator version, town, route set, traffic seed, weather, sensor suite, controller, timestep, and success metrics.</p>\n<h2>Training and Evaluation</h2>\n<p>The original paper demonstrates imitation-learning and reinforcement-learning baselines across conditions and compares generalization to previously unseen environments. Later work uses CARLA for data generation, closed-loop planning, and scenario-based testing; those protocols should be documented independently of the original benchmark.</p>\n<h2>Key Results</h2>\n<p>The original contribution is an open simulation platform and its baseline experiments, not one permanent leaderboard score. For an example of a later planning protocol, [[VAD]] reports CARLA Town05 Driving Score and Route Completion alongside its nuScenes open-loop results.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Rendered appearance, sensor noise, traffic behavior, contact physics, and vehicle dynamics differ from real roads. Deterministic scenarios can also be overfit. Strong performance requires testing across routes, seeds, traffic densities, and conditions before drawing deployment conclusions.</p>\n<h2>Why It Matters</h2>\n<p>CARLA made closed-loop experimentation accessible to a broad research community. It connects imitation-learning systems such as [[Learning from All Vehicles]] with evaluation concepts including [[Scenario Generation]] and [[Simulation-to-Reality Gap]].</p>\n<h2>See Also</h2>\n<p>[[Closed-Loop Evaluation]] · [[Scenario Generation]] · [[Simulation-to-Reality Gap]] · [[NAVSIM]]</p>",
+    "search_text": "the driving problem closed-loop driving experiments can create collisions, unusual traffic, and recovery states that are unsafe or impractical to collect on public roads. researchers need a repeatable environment where the policy's actions change what happens next. inputs and outputs a client receives sensor measurements and scene state, then sends steering, throttle, brake, or higher-level vehicle commands. the simulator provides camera, lidar, semantic information, maps, traffic, weather, and vehicle dynamics. architecture intuition carla separates the simulated world from the learning agent. the server advances the world; clients observe it and act through an api. agent → controls → carla server / vehicle dynamics ↑ ↓ └──── sensors, poses, traffic and map state how it works the unreal engine world contains vehicles, pedestrians, roads, and sensor models. python clients configure actors and sensors, collect synchronized measurements, and control ego vehicles. scenario and traffic-manager components support repeatable routes and interactions, while recording and replay tools help diagnose failures. a meaningful evaluation therefore specifies more than “carla accuracy”: record the simulator version, town, route set, traffic seed, weather, sensor suite, controller, timestep, and success metrics. training and evaluation the original paper demonstrates imitation-learning and reinforcement-learning baselines across conditions and compares generalization to previously unseen environments. later work uses carla for data generation, closed-loop planning, and scenario-based testing; those protocols should be documented independently of the original benchmark. key results the original contribution is an open simulation platform and its baseline experiments, not one permanent leaderboard score. for an example of a later planning protocol, [[vad]] reports carla town05 driving score and route completion alongside its nuscenes open-loop results. limitations and failure cases rendered appearance, sensor noise, traffic behavior, contact physics, and vehicle dynamics differ from real roads. deterministic scenarios can also be overfit. strong performance requires testing across routes, seeds, traffic densities, and conditions before drawing deployment conclusions. why it matters carla made closed-loop experimentation accessible to a broad research community. it connects imitation-learning systems such as [[learning from all vehicles]] with evaluation concepts including [[scenario generation]] and [[simulation-to-reality gap]]. see also [[closed-loop evaluation]] · [[scenario generation]] · [[simulation-to-reality gap]] · [[navsim]]",
     "backlinks": [
       "000-Index",
       "Home",
       "Learning-from-All-Vehicles",
       "Scenario-Generation",
-      "Simulation-to-Reality-Gap"
+      "Simulation-to-Reality-Gap",
+      "VAD"
     ]
   },
   {
@@ -328,6 +375,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -370,6 +418,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -407,10 +456,11 @@
     "id": "CenterPoint",
     "title": "CenterPoint",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Tianwei Yin, Xingyi Zhou, Philipp Krähenbühl",
     "venue": "CVPR 2021",
     "theme": "perception",
-    "task": "3D detection and tracking",
+    "task": "3d-detection",
+    "task_detail": "3D detection and tracking",
     "modalities": [
       "lidar",
       "radar"
@@ -419,8 +469,8 @@
       "nuScenes",
       "Waymo Open Dataset"
     ],
-    "code": "",
-    "eval_protocol": "",
+    "code": "https://github.com/tianweiy/CenterPoint",
+    "eval_protocol": "offline",
     "results": [],
     "project": "",
     "tags": [
@@ -436,7 +486,7 @@
       "3D-Object-Detection",
       "Multi-Object-Tracking"
     ],
-    "citation_count": 0,
+    "citation_count": 2667,
     "created": "2026-12-24",
     "arxiv": "2006.11275",
     "technical_report": "",
@@ -447,17 +497,19 @@
     "backlinks": [
       "000-Index",
       "Home",
-      "Multi-Object-Tracking"
+      "Multi-Object-Tracking",
+      "PointPillars"
     ]
   },
   {
     "id": "ChauffeurNet",
     "title": "ChauffeurNet",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Mayank Bansal, Alex Krizhevsky, Abhijit Ogale",
     "venue": "arXiv",
     "theme": "end-to-end-driving",
-    "task": "imitation-learning driving policy",
+    "task": "end-to-end-driving",
+    "task_detail": "imitation-learning driving policy",
     "modalities": [
       "rendered-scene",
       "route"
@@ -466,7 +518,7 @@
       "proprietary driving data"
     ],
     "code": "",
-    "eval_protocol": "",
+    "eval_protocol": "both",
     "results": [],
     "project": "",
     "tags": [
@@ -481,7 +533,7 @@
       "Covariate-Shift",
       "Trajectory-Planning"
     ],
-    "citation_count": 0,
+    "citation_count": 972,
     "created": "2026-12-24",
     "arxiv": "1812.03079",
     "technical_report": "",
@@ -504,6 +556,7 @@
     "venue": "",
     "theme": "",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -526,7 +579,7 @@
     "technical_report": "",
     "source_type": "",
     "cited_by_details": null,
-    "html": "<h1>Citation Map</h1>\n<p>Citation counts are sourced from Semantic Scholar by <code>python3 agent.py update-citations</code>. A zero means the note has not yet been refreshed. The site's Citation Explorer can include these uncited papers.</p>\n<table>\n<thead>\n<tr>\n<th>Work</th>\n<th style=\"text-align: right;\">Year</th>\n<th>Source</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>PointPillars</td>\n<td style=\"text-align: right;\">2019</td>\n<td><a href=\"https://arxiv.org/abs/1812.05784\">arXiv:1812.05784</a></td>\n</tr>\n<tr>\n<td>CenterPoint</td>\n<td style=\"text-align: right;\">2020</td>\n<td><a href=\"https://arxiv.org/abs/2006.11275\">arXiv:2006.11275</a></td>\n</tr>\n<tr>\n<td>DETR3D</td>\n<td style=\"text-align: right;\">2021</td>\n<td><a href=\"https://arxiv.org/abs/2110.06922\">arXiv:2110.06922</a></td>\n</tr>\n<tr>\n<td>BEVFormer</td>\n<td style=\"text-align: right;\">2022</td>\n<td><a href=\"https://arxiv.org/abs/2203.17270\">arXiv:2203.17270</a></td>\n</tr>\n<tr>\n<td>BEVFusion</td>\n<td style=\"text-align: right;\">2022</td>\n<td><a href=\"https://arxiv.org/abs/2205.13542\">arXiv:2205.13542</a></td>\n</tr>\n<tr>\n<td>SurroundOcc</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.09551\">arXiv:2303.09551</a></td>\n</tr>\n<tr>\n<td>Wayformer</td>\n<td style=\"text-align: right;\">2022</td>\n<td><a href=\"https://arxiv.org/abs/2207.05844\">arXiv:2207.05844</a></td>\n</tr>\n<tr>\n<td>Motion Transformer</td>\n<td style=\"text-align: right;\">2022</td>\n<td><a href=\"https://arxiv.org/abs/2209.13508\">arXiv:2209.13508</a></td>\n</tr>\n<tr>\n<td>GameFormer</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.05760\">arXiv:2303.05760</a></td>\n</tr>\n<tr>\n<td>PDM</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2306.07962\">arXiv:2306.07962</a></td>\n</tr>\n<tr>\n<td>ChauffeurNet</td>\n<td style=\"text-align: right;\">2018</td>\n<td><a href=\"https://arxiv.org/abs/1812.03079\">arXiv:1812.03079</a></td>\n</tr>\n<tr>\n<td>Learning from All Vehicles</td>\n<td style=\"text-align: right;\">2022</td>\n<td><a href=\"https://arxiv.org/abs/2203.11934\">arXiv:2203.11934</a></td>\n</tr>\n<tr>\n<td>UniAD</td>\n<td style=\"text-align: right;\">2022</td>\n<td><a href=\"https://arxiv.org/abs/2212.10156\">arXiv:2212.10156</a></td>\n</tr>\n<tr>\n<td>VAD</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.12077\">arXiv:2303.12077</a></td>\n</tr>\n<tr>\n<td>CARLA</td>\n<td style=\"text-align: right;\">2017</td>\n<td><a href=\"https://arxiv.org/abs/1711.03938\">arXiv:1711.03938</a></td>\n</tr>\n<tr>\n<td>nuScenes</td>\n<td style=\"text-align: right;\">2019</td>\n<td><a href=\"https://arxiv.org/abs/1903.11027\">arXiv:1903.11027</a></td>\n</tr>\n<tr>\n<td>Waymo Open Dataset</td>\n<td style=\"text-align: right;\">2019</td>\n<td><a href=\"https://arxiv.org/abs/1912.04838\">arXiv:1912.04838</a></td>\n</tr>\n<tr>\n<td>nuPlan</td>\n<td style=\"text-align: right;\">2021</td>\n<td><a href=\"https://arxiv.org/abs/2106.11810\">arXiv:2106.11810</a></td>\n</tr>\n<tr>\n<td>NAVSIM</td>\n<td style=\"text-align: right;\">2024</td>\n<td><a href=\"https://arxiv.org/abs/2406.15349\">arXiv:2406.15349</a></td>\n</tr>\n<tr>\n<td>GAIA-1</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2309.17080\">arXiv:2309.17080</a></td>\n</tr>\n<tr>\n<td>DriveDreamer</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2309.09777\">arXiv:2309.09777</a></td>\n</tr>\n<tr>\n<td>DriveLM</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2312.14150\">arXiv:2312.14150</a></td>\n</tr>\n<tr>\n<td>EMMA</td>\n<td style=\"text-align: right;\">2024</td>\n<td><a href=\"https://arxiv.org/abs/2410.23262\">arXiv:2410.23262</a></td>\n</tr>\n</tbody>\n</table>\n<p>Return to [[000 Index]].</p>",
+    "html": "<h1>Citation Map</h1>\n<p>Citation counts are sourced from Semantic Scholar by <code>python3 agent.py update-citations</code>. A zero means the note has not yet been refreshed. The site's Citation Explorer can include these uncited papers.</p>\n<table>\n<thead>\n<tr>\n<th>Work</th>\n<th>Year</th>\n<th>Source</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>PointPillars</td>\n<td>2019</td>\n<td><a href=\"https://arxiv.org/abs/1812.05784\">arXiv:1812.05784</a></td>\n</tr>\n<tr>\n<td>CenterPoint</td>\n<td>2020</td>\n<td><a href=\"https://arxiv.org/abs/2006.11275\">arXiv:2006.11275</a></td>\n</tr>\n<tr>\n<td>DETR3D</td>\n<td>2021</td>\n<td><a href=\"https://arxiv.org/abs/2110.06922\">arXiv:2110.06922</a></td>\n</tr>\n<tr>\n<td>BEVFormer</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2203.17270\">arXiv:2203.17270</a></td>\n</tr>\n<tr>\n<td>BEVFusion</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2205.13542\">arXiv:2205.13542</a></td>\n</tr>\n<tr>\n<td>SurroundOcc</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.09551\">arXiv:2303.09551</a></td>\n</tr>\n<tr>\n<td>Wayformer</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2207.05844\">arXiv:2207.05844</a></td>\n</tr>\n<tr>\n<td>Motion Transformer</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2209.13508\">arXiv:2209.13508</a></td>\n</tr>\n<tr>\n<td>GameFormer</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.05760\">arXiv:2303.05760</a></td>\n</tr>\n<tr>\n<td>PDM</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2306.07962\">arXiv:2306.07962</a></td>\n</tr>\n<tr>\n<td>ChauffeurNet</td>\n<td>2018</td>\n<td><a href=\"https://arxiv.org/abs/1812.03079\">arXiv:1812.03079</a></td>\n</tr>\n<tr>\n<td>Learning from All Vehicles</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2203.11934\">arXiv:2203.11934</a></td>\n</tr>\n<tr>\n<td>UniAD</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2212.10156\">arXiv:2212.10156</a></td>\n</tr>\n<tr>\n<td>VAD</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.12077\">arXiv:2303.12077</a></td>\n</tr>\n<tr>\n<td>CARLA</td>\n<td>2017</td>\n<td><a href=\"https://arxiv.org/abs/1711.03938\">arXiv:1711.03938</a></td>\n</tr>\n<tr>\n<td>nuScenes</td>\n<td>2019</td>\n<td><a href=\"https://arxiv.org/abs/1903.11027\">arXiv:1903.11027</a></td>\n</tr>\n<tr>\n<td>Waymo Open Dataset</td>\n<td>2019</td>\n<td><a href=\"https://arxiv.org/abs/1912.04838\">arXiv:1912.04838</a></td>\n</tr>\n<tr>\n<td>nuPlan</td>\n<td>2021</td>\n<td><a href=\"https://arxiv.org/abs/2106.11810\">arXiv:2106.11810</a></td>\n</tr>\n<tr>\n<td>NAVSIM</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2406.15349\">arXiv:2406.15349</a></td>\n</tr>\n<tr>\n<td>GAIA-1</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2309.17080\">arXiv:2309.17080</a></td>\n</tr>\n<tr>\n<td>DriveDreamer</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2309.09777\">arXiv:2309.09777</a></td>\n</tr>\n<tr>\n<td>DriveLM</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2312.14150\">arXiv:2312.14150</a></td>\n</tr>\n<tr>\n<td>EMMA</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2410.23262\">arXiv:2410.23262</a></td>\n</tr>\n</tbody>\n</table>\n<p>Return to [[000 Index]].</p>",
     "search_text": "citation map citation counts are sourced from semantic scholar by python3 agent.py update-citations . a zero means the note has not yet been refreshed. the site's citation explorer can include these uncited papers. work year source pointpillars 2019 arxiv:1812.05784 centerpoint 2020 arxiv:2006.11275 detr3d 2021 arxiv:2110.06922 bevformer 2022 arxiv:2203.17270 bevfusion 2022 arxiv:2205.13542 surroundocc 2023 arxiv:2303.09551 wayformer 2022 arxiv:2207.05844 motion transformer 2022 arxiv:2209.13508 gameformer 2023 arxiv:2303.05760 pdm 2023 arxiv:2306.07962 chauffeurnet 2018 arxiv:1812.03079 learning from all vehicles 2022 arxiv:2203.11934 uniad 2022 arxiv:2212.10156 vad 2023 arxiv:2303.12077 carla 2017 arxiv:1711.03938 nuscenes 2019 arxiv:1903.11027 waymo open dataset 2019 arxiv:1912.04838 nuplan 2021 arxiv:2106.11810 navsim 2024 arxiv:2406.15349 gaia-1 2023 arxiv:2309.17080 drivedreamer 2023 arxiv:2309.09777 drivelm 2023 arxiv:2312.14150 emma 2024 arxiv:2410.23262 return to [[000 index]].",
     "backlinks": [
       "000-Index"
@@ -540,6 +593,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -589,6 +643,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -630,6 +685,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -671,6 +727,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -710,10 +767,11 @@
     "id": "DETR3D",
     "title": "DETR3D",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Yue Wang, Vitor Guizilini, Tianyuan Zhang, Yilun Wang, Hang Zhao, Justin Solomon",
     "venue": "CoRL 2021",
     "theme": "perception",
-    "task": "camera-only 3D object detection",
+    "task": "3d-detection",
+    "task_detail": "camera-only 3D object detection",
     "modalities": [
       "camera"
     ],
@@ -721,8 +779,8 @@
       "nuScenes",
       "Waymo Open Dataset"
     ],
-    "code": "",
-    "eval_protocol": "",
+    "code": "https://github.com/WangYueFt/detr3d",
+    "eval_protocol": "offline",
     "results": [],
     "project": "",
     "tags": [
@@ -738,7 +796,7 @@
       "Camera-Geometry",
       "Sensor-Calibration"
     ],
-    "citation_count": 0,
+    "citation_count": 1321,
     "created": "2026-12-24",
     "arxiv": "2110.06922",
     "technical_report": "",
@@ -748,6 +806,7 @@
     "search_text": "the driving problem camera-only 3d detection must associate features across views without explicitly constructing a dense depth map or voxel grid. inputs and outputs the method addresses camera-only 3d object detection using camera . the reported evaluation uses nuscenes, waymo open dataset . architecture intuition use learned 3d object queries that sample multi-view image features through camera geometry. how it works queries reference 3d locations. the model projects references into each camera, gathers image features, and refines queries iteratively before predicting boxes. training and evaluation the paper reports multi-camera 3d detection on nuscenes and waymo and analyzes the contribution of its geometric sampling and iterative refinement. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases calibration and camera overlap matter. sparse query sampling can miss small or distant objects, and occlusion limits the evidence available to a query. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[3d object detection]] · [[camera geometry]] · [[sensor calibration]]",
     "backlinks": [
       "000-Index",
+      "BEVFormer",
       "Camera-Geometry",
       "Home",
       "Sensor-Calibration"
@@ -757,10 +816,11 @@
     "id": "DriveDreamer",
     "title": "DriveDreamer",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Xiaofeng Wang, Zheng Zhu, Guan Huang, Xinze Chen, Jiagang Zhu, Jiwen Lu",
     "venue": "ECCV 2024",
     "theme": "world-models",
-    "task": "controllable driving video generation",
+    "task": "video-generation",
+    "task_detail": "controllable driving video generation",
     "modalities": [
       "video",
       "hd-map",
@@ -770,8 +830,8 @@
     "datasets": [
       "nuScenes"
     ],
-    "code": "",
-    "eval_protocol": "",
+    "code": "https://github.com/JeffWang987/DriveDreamer",
+    "eval_protocol": "offline",
     "results": [],
     "project": "",
     "tags": [
@@ -786,7 +846,7 @@
       "Scenario-Generation",
       "HD-Map"
     ],
-    "citation_count": 0,
+    "citation_count": 352,
     "created": "2026-12-24",
     "arxiv": "2309.09777",
     "technical_report": "",
@@ -803,10 +863,11 @@
     "id": "DriveLM",
     "title": "DriveLM",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Chonghao Sima, Katrin Renz, Kashyap Chitta, Li Chen, Hanxue Zhang, Chengen Xie, Jens Beißwenger, Ping Luo, Andreas Geiger, Hongyang Li",
     "venue": "ECCV 2024",
     "theme": "vlm-vla-driving",
-    "task": "language-based driving reasoning",
+    "task": "driving-reasoning",
+    "task_detail": "language-based driving reasoning",
     "modalities": [
       "camera",
       "text"
@@ -815,8 +876,8 @@
       "nuScenes",
       "DriveLM-nuScenes"
     ],
-    "code": "",
-    "eval_protocol": "",
+    "code": "https://github.com/OpenDriveLab/DriveLM",
+    "eval_protocol": "offline",
     "results": [],
     "project": "",
     "tags": [
@@ -831,7 +892,7 @@
       "End-to-End-Driving",
       "Closed-Loop-Evaluation"
     ],
-    "citation_count": 0,
+    "citation_count": 897,
     "created": "2026-12-24",
     "arxiv": "2312.14150",
     "technical_report": "",
@@ -849,10 +910,11 @@
     "id": "EMMA",
     "title": "EMMA",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Jyh-Jing Hwang, Runsheng Xu, Hubert Lin, Wei-Chih Hung, Jingwei Ji, Kristy Choi, Di Huang, Tong He, Paul Covington, Benjamin Sapp, Yin Zhou, James Guo, Dragomir Anguelov, Mingxing Tan",
     "venue": "arXiv",
     "theme": "vlm-vla-driving",
-    "task": "end-to-end multimodal driving with a language model",
+    "task": "end-to-end-driving",
+    "task_detail": "end-to-end multimodal driving with a language model",
     "modalities": [
       "camera",
       "text",
@@ -863,7 +925,7 @@
       "nuScenes"
     ],
     "code": "",
-    "eval_protocol": "",
+    "eval_protocol": "open-loop",
     "results": [],
     "project": "",
     "tags": [
@@ -878,7 +940,7 @@
       "End-to-End-Driving",
       "Trajectory-Planning"
     ],
-    "citation_count": 0,
+    "citation_count": 334,
     "created": "2026-12-24",
     "arxiv": "2410.23262",
     "technical_report": "",
@@ -899,6 +961,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -940,6 +1003,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -980,10 +1044,11 @@
     "id": "GAIA-1",
     "title": "GAIA-1",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Anthony Hu, Lloyd Russell, Hudson Yeo, Zak Murez, George Fedoseev, Alex Kendall, Jamie Shotton, Gianluca Corrado",
     "venue": "arXiv",
     "theme": "world-models",
-    "task": "generative driving world model",
+    "task": "video-generation",
+    "task_detail": "generative driving world model",
     "modalities": [
       "video",
       "text",
@@ -993,7 +1058,7 @@
       "proprietary driving data"
     ],
     "code": "",
-    "eval_protocol": "",
+    "eval_protocol": "offline",
     "results": [],
     "project": "",
     "tags": [
@@ -1008,7 +1073,7 @@
       "Scenario-Generation",
       "Closed-Loop-Evaluation"
     ],
-    "citation_count": 0,
+    "citation_count": 896,
     "created": "2026-12-24",
     "arxiv": "2309.17080",
     "technical_report": "",
@@ -1026,10 +1091,11 @@
     "id": "GameFormer",
     "title": "GameFormer",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Zhiyu Huang, Haochen Liu, Chen Lv",
     "venue": "ICCV 2023",
     "theme": "prediction",
-    "task": "interaction-aware joint motion prediction",
+    "task": "motion-prediction",
+    "task_detail": "interaction-aware joint motion prediction",
     "modalities": [
       "agent-tracks",
       "hd-map"
@@ -1038,8 +1104,8 @@
       "Waymo Open Motion Dataset",
       "nuScenes"
     ],
-    "code": "",
-    "eval_protocol": "",
+    "code": "https://github.com/MCZhi/GameFormer",
+    "eval_protocol": "offline",
     "results": [],
     "project": "",
     "tags": [
@@ -1054,7 +1120,7 @@
       "Multimodal-Prediction",
       "Closed-Loop-Evaluation"
     ],
-    "citation_count": 0,
+    "citation_count": 309,
     "created": "2026-12-24",
     "arxiv": "2303.05760",
     "technical_report": "",
@@ -1076,6 +1142,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1120,6 +1187,7 @@
     "venue": "",
     "theme": "",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1192,6 +1260,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1231,10 +1300,11 @@
     "id": "Learning-from-All-Vehicles",
     "title": "Learning from All Vehicles",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Dian Chen, Philipp Krähenbühl",
     "venue": "CVPR 2022",
     "theme": "end-to-end-driving",
-    "task": "closed-loop imitation learning",
+    "task": "end-to-end-driving",
+    "task_detail": "closed-loop imitation learning",
     "modalities": [
       "camera",
       "lidar"
@@ -1242,8 +1312,8 @@
     "datasets": [
       "CARLA"
     ],
-    "code": "",
-    "eval_protocol": "",
+    "code": "https://github.com/dotchen/LAV",
+    "eval_protocol": "closed-loop",
     "results": [],
     "project": "",
     "tags": [
@@ -1259,7 +1329,7 @@
       "CARLA",
       "Covariate-Shift"
     ],
-    "citation_count": 0,
+    "citation_count": 305,
     "created": "2026-12-24",
     "arxiv": "2203.11934",
     "technical_report": "",
@@ -1269,6 +1339,7 @@
     "search_text": "the driving problem expert data collected only from the ego vehicle provides limited coverage of other behaviors and viewpoints in the same traffic scene. inputs and outputs the method addresses closed-loop imitation learning using camera, lidar . the reported evaluation uses carla . architecture intuition learn from trajectories and sensor views associated with every vehicle in the simulator, greatly expanding supervision. how it works the method collects per-vehicle experiences, learns perception and driving features, and distills useful privileged information into a deployable policy. training and evaluation the authors evaluate closed-loop driving in carla and study data scaling, supervision, and sensor configurations. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases simulator-generated experts and privileged information can create a simulation-to-reality gap. additional viewpoints do not by themselves cover real-world long-tail events. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[imitation learning]] · [[closed-loop evaluation]] · [[carla]] · [[covariate shift]]",
     "backlinks": [
       "000-Index",
+      "CARLA",
       "Home"
     ]
   },
@@ -1280,6 +1351,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1318,10 +1390,11 @@
     "id": "Motion-Transformer",
     "title": "Motion Transformer",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Shaoshuai Shi, Li Jiang, Dengxin Dai, Bernt Schiele",
     "venue": "NeurIPS 2022",
     "theme": "prediction",
-    "task": "multimodal motion prediction",
+    "task": "motion-prediction",
+    "task_detail": "multimodal motion prediction",
     "modalities": [
       "agent-tracks",
       "hd-map"
@@ -1330,8 +1403,8 @@
       "Waymo Open Motion Dataset",
       "Argoverse"
     ],
-    "code": "",
-    "eval_protocol": "",
+    "code": "https://github.com/sshaoshuai/MTR",
+    "eval_protocol": "offline",
     "results": [],
     "project": "",
     "tags": [
@@ -1346,7 +1419,7 @@
       "Multimodal-Prediction",
       "HD-Map"
     ],
-    "citation_count": 0,
+    "citation_count": 622,
     "created": "2026-12-24",
     "arxiv": "2209.13508",
     "technical_report": "",
@@ -1367,6 +1440,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1410,6 +1484,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1449,10 +1524,11 @@
     "id": "NAVSIM",
     "title": "NAVSIM",
     "note_type": "benchmark",
-    "authors": "",
+    "authors": "Daniel Dauner, Marcel Hallgarten, Tianyu Li, Xinshuo Weng, Zhiyu Huang, Zetong Yang, Hongyang Li, Igor Gilitschenski, Boris Ivanovic, Marco Pavone, Andreas Geiger, Kashyap Chitta",
     "venue": "NeurIPS 2024 Datasets and Benchmarks",
     "theme": "datasets-benchmarks",
-    "task": "non-reactive pseudo-closed-loop planning evaluation",
+    "task": "benchmark",
+    "task_detail": "non-reactive pseudo-closed-loop planning evaluation",
     "modalities": [
       "camera",
       "lidar",
@@ -1462,8 +1538,8 @@
       "NAVSIM",
       "OpenScene"
     ],
-    "code": "",
-    "eval_protocol": "",
+    "code": "https://github.com/autonomousvision/navsim",
+    "eval_protocol": "closed-loop",
     "results": [],
     "project": "",
     "tags": [
@@ -1474,23 +1550,30 @@
     "tldr": "Evaluate short-horizon plans with a non-reactive simulator and a score combining progress, collisions, drivable area, time-to-collision, and comfort.",
     "aliases": [],
     "links": [
+      "UniAD",
+      "VAD",
+      "PDM",
       "Closed-Loop-Evaluation",
       "Open-Loop-Evaluation",
       "Collision-Rate",
-      "Trajectory-Planning"
+      "Trajectory-Planning",
+      "Vehicle-Dynamics"
     ],
-    "citation_count": 0,
+    "citation_count": 710,
     "created": "2026-12-24",
     "arxiv": "2406.15349",
     "technical_report": "",
     "source_type": "",
     "cited_by_details": null,
-    "html": "<h2>The Driving Problem</h2>\n<p>Open-loop error ignores closed-loop behavior, while full reactive simulation is expensive and can be difficult to reproduce.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>non-reactive pseudo-closed-loop planning evaluation</strong> using <strong>camera, lidar, agent-tracks</strong>. The reported evaluation uses <strong>NAVSIM, OpenScene</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Evaluate short-horizon plans with a non-reactive simulator and a score combining progress, collisions, drivable area, time-to-collision, and comfort.</p>\n<h2>How It Works</h2>\n<p>Methods consume sensor and scene inputs and output a planned trajectory. NAVSIM rolls out the ego proposal under a simplified environment model and computes the PDM-style score.</p>\n<h2>Training and Evaluation</h2>\n<p>The benchmark reports component metrics and an aggregate driving score under a specified split and sensor setup.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2406.15349\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Non-reactive agents do not respond to ego behavior. The pseudo-simulation metric is a proxy, not a substitute for interactive or real-world validation.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Closed-Loop Evaluation]] · [[Open-Loop Evaluation]] · [[Collision Rate]] · [[Trajectory Planning]]</p>",
-    "search_text": "the driving problem open-loop error ignores closed-loop behavior, while full reactive simulation is expensive and can be difficult to reproduce. inputs and outputs the method addresses non-reactive pseudo-closed-loop planning evaluation using camera, lidar, agent-tracks . the reported evaluation uses navsim, openscene . architecture intuition evaluate short-horizon plans with a non-reactive simulator and a score combining progress, collisions, drivable area, time-to-collision, and comfort. how it works methods consume sensor and scene inputs and output a planned trajectory. navsim rolls out the ego proposal under a simplified environment model and computes the pdm-style score. training and evaluation the benchmark reports component metrics and an aggregate driving score under a specified split and sensor setup. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases non-reactive agents do not respond to ego behavior. the pseudo-simulation metric is a proxy, not a substitute for interactive or real-world validation. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[closed-loop evaluation]] · [[open-loop evaluation]] · [[collision rate]] · [[trajectory planning]]",
+    "html": "<h2>The Driving Problem</h2>\n<p>Displacement to a human trajectory is easy to compute but poorly describes whether a proposed plan is safe, legal, comfortable, or makes progress. Reactive simulation captures more behavior but is expensive and sensitive to simulator fidelity.</p>\n<h2>Inputs and Outputs</h2>\n<p>An agent receives sensor history and scene information and returns an ego trajectory. NAVSIM simulates that trajectory for <strong>4 seconds at 10 Hz</strong>, then reports subscores and an aggregate PDM Score (PDMS).</p>\n<h2>Architecture Intuition</h2>\n<p>Keep other agents on their recorded behavior, but simulate the consequences of the ego plan. This makes evaluation reproducible while scoring driving outcomes rather than similarity to one human action.</p>\n<pre><code class=\"language-text\">Proposed ego trajectory\n        ↓ LQR steering / acceleration\nKinematic bicycle rollout at 10 Hz for 4 s\n        ↓\nNC · DAC · TTC · comfort · progress → PDMS\n</code></pre>\n<h2>How It Works</h2>\n<p>An LQR controller converts the trajectory into steering and acceleration, and a kinematic bicycle model propagates the ego vehicle. The environment is non-reactive: other agents do not change their recorded future in response to ego behavior.</p>\n<p>Subscores include no at-fault collision (NC), drivable-area compliance (DAC), time-to-collision (TTC), comfort, and ego progress. NAVSIM combines them into PDMS in the range [0, 1]. Report the benchmark version, navsplit, sensor configuration, and any privileged inputs alongside this number.</p>\n<h2>Training and Evaluation</h2>\n<p>NAVSIM is an evaluation framework, not a single learned planner. The paper compares ego-status, camera, LiDAR-camera, and rule-based agents and studies how open-loop scores correlate with closed-loop behavior. These baselines expose cases where a model can imitate recorded motion yet receive a weak driving score.</p>\n<h2>Key Results</h2>\n<p>On the paper's Navtest table, ego-status MLP reaches <strong>65.6 PDMS</strong>, while the evaluated sensor agents exceed <strong>83 PDMS</strong>. TransFuser and PARA-Drive reach <strong>84.0</strong>, camera-only LTF reaches <strong>83.8</strong>, and [[UniAD]] reaches <strong>83.4</strong>. Human performance is substantially higher at <strong>94.8 PDMS</strong>.</p>\n<p>These are benchmark results from the paper's stated configuration, not a permanent leaderboard. Later NAVSIM versions and splits require separate tables.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Non-reactive agents cannot respond to dangerous ego behavior, and a four-second kinematic rollout omits longer-horizon recovery and detailed vehicle dynamics. PDMS is a weighted proxy whose components and thresholds matter; a high score does not establish real-road safety.</p>\n<h2>Why It Matters</h2>\n<p>NAVSIM moved comparison beyond open-loop L2 while staying cheaper and more reproducible than fully reactive simulation. It is useful for evaluating systems such as [[VAD]] and [[PDM]], provided results are labeled non-reactive rather than presented as full closed-loop evidence.</p>\n<h2>See Also</h2>\n<p>[[Closed-Loop Evaluation]] · [[Open-Loop Evaluation]] · [[Collision Rate]] · [[Trajectory Planning]] · [[Vehicle Dynamics]]</p>",
+    "search_text": "the driving problem displacement to a human trajectory is easy to compute but poorly describes whether a proposed plan is safe, legal, comfortable, or makes progress. reactive simulation captures more behavior but is expensive and sensitive to simulator fidelity. inputs and outputs an agent receives sensor history and scene information and returns an ego trajectory. navsim simulates that trajectory for 4 seconds at 10 hz , then reports subscores and an aggregate pdm score (pdms). architecture intuition keep other agents on their recorded behavior, but simulate the consequences of the ego plan. this makes evaluation reproducible while scoring driving outcomes rather than similarity to one human action. proposed ego trajectory ↓ lqr steering / acceleration kinematic bicycle rollout at 10 hz for 4 s ↓ nc · dac · ttc · comfort · progress → pdms how it works an lqr controller converts the trajectory into steering and acceleration, and a kinematic bicycle model propagates the ego vehicle. the environment is non-reactive: other agents do not change their recorded future in response to ego behavior. subscores include no at-fault collision (nc), drivable-area compliance (dac), time-to-collision (ttc), comfort, and ego progress. navsim combines them into pdms in the range [0, 1]. report the benchmark version, navsplit, sensor configuration, and any privileged inputs alongside this number. training and evaluation navsim is an evaluation framework, not a single learned planner. the paper compares ego-status, camera, lidar-camera, and rule-based agents and studies how open-loop scores correlate with closed-loop behavior. these baselines expose cases where a model can imitate recorded motion yet receive a weak driving score. key results on the paper's navtest table, ego-status mlp reaches 65.6 pdms , while the evaluated sensor agents exceed 83 pdms . transfuser and para-drive reach 84.0 , camera-only ltf reaches 83.8 , and [[uniad]] reaches 83.4 . human performance is substantially higher at 94.8 pdms . these are benchmark results from the paper's stated configuration, not a permanent leaderboard. later navsim versions and splits require separate tables. limitations and failure cases non-reactive agents cannot respond to dangerous ego behavior, and a four-second kinematic rollout omits longer-horizon recovery and detailed vehicle dynamics. pdms is a weighted proxy whose components and thresholds matter; a high score does not establish real-road safety. why it matters navsim moved comparison beyond open-loop l2 while staying cheaper and more reproducible than fully reactive simulation. it is useful for evaluating systems such as [[vad]] and [[pdm]], provided results are labeled non-reactive rather than presented as full closed-loop evidence. see also [[closed-loop evaluation]] · [[open-loop evaluation]] · [[collision rate]] · [[trajectory planning]] · [[vehicle dynamics]]",
     "backlinks": [
       "000-Index",
+      "CARLA",
       "Collision-Rate",
-      "Home"
+      "Home",
+      "UniAD",
+      "nuScenes"
     ]
   },
   {
@@ -1501,6 +1584,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1544,6 +1628,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1585,10 +1670,11 @@
     "id": "PDM",
     "title": "PDM",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Daniel Dauner, Marcel Hallgarten, Andreas Geiger, Kashyap Chitta",
     "venue": "CoRL 2023",
     "theme": "planning-control",
-    "task": "closed-loop trajectory planning",
+    "task": "planning",
+    "task_detail": "closed-loop trajectory planning",
     "modalities": [
       "perception-state",
       "hd-map"
@@ -1597,7 +1683,7 @@
       "nuPlan"
     ],
     "code": "",
-    "eval_protocol": "",
+    "eval_protocol": "both",
     "results": [],
     "project": "",
     "tags": [
@@ -1612,7 +1698,7 @@
       "Closed-Loop-Evaluation",
       "Vehicle-Dynamics"
     ],
-    "citation_count": 0,
+    "citation_count": 465,
     "created": "2026-12-24",
     "arxiv": "2306.07962",
     "technical_report": "",
@@ -1623,6 +1709,7 @@
     "backlinks": [
       "000-Index",
       "Home",
+      "NAVSIM",
       "Trajectory-Planning",
       "Vehicle-Dynamics"
     ]
@@ -1631,19 +1718,53 @@
     "id": "PointPillars",
     "title": "PointPillars",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Alex H. Lang, Sourabh Vora, Holger Caesar, Lubing Zhou, Jiong Yang, Oscar Beijbom",
     "venue": "CVPR 2019",
     "theme": "perception",
-    "task": "3D object detection",
+    "task": "3d-detection",
+    "task_detail": "3D object detection",
     "modalities": [
       "lidar"
     ],
     "datasets": [
       "KITTI"
     ],
-    "code": "",
-    "eval_protocol": "",
-    "results": [],
+    "code": "https://github.com/nutonomy/second.pytorch",
+    "eval_protocol": "offline",
+    "results": [
+      {
+        "benchmark": "KITTI BEV",
+        "split": "test",
+        "metric": "mAP (moderate mean across car, pedestrian, cyclist)",
+        "value": 0.6619,
+        "unit": "ratio",
+        "direction": "higher",
+        "protocol": "offline",
+        "backbone": "",
+        "page": 6,
+        "table": "1",
+        "evidence": "PointPillars Lidar 62 66.19 88.35 86.10 79.83 58.66 50.23 47.19 79.14 62.25 56.00",
+        "context_evidence": "Table 1. Results on the KITTI test BEV detection benchmark.",
+        "source": "arXiv:1812.05784, Table 1; 66.19% converted to ratio; manually verified",
+        "review_status": "verified"
+      },
+      {
+        "benchmark": "KITTI 3D",
+        "split": "test",
+        "metric": "mAP (moderate mean across car, pedestrian, cyclist)",
+        "value": 0.592,
+        "unit": "ratio",
+        "direction": "higher",
+        "protocol": "offline",
+        "backbone": "",
+        "page": 6,
+        "table": "2",
+        "evidence": "PointPillars Lidar 62 59.20 79.05 74.99 68.30 52.08 43.53 41.49 75.78 59.07 52.92",
+        "context_evidence": "Table 2. Results on the KITTI test 3D detection benchmark.",
+        "source": "arXiv:1812.05784, Table 2; 59.20% converted to ratio; manually verified",
+        "review_status": "verified"
+      }
+    ],
     "project": "",
     "tags": [
       "perception",
@@ -1654,24 +1775,26 @@
     "tldr": "Organize points into vertical pillars and learn a 2D pseudo-image representation for a standard detection backbone.",
     "aliases": [],
     "links": [
+      "CenterPoint",
       "Bird's-Eye-View",
       "3D-Object-Detection",
       "LiDAR"
     ],
-    "citation_count": 0,
+    "citation_count": 5170,
     "created": "2026-12-24",
     "arxiv": "1812.05784",
     "technical_report": "",
     "source_type": "",
     "cited_by_details": null,
-    "html": "<h2>The Driving Problem</h2>\n<p>A detector must localize objects in sparse, unordered point clouds while remaining fast enough for driving.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>3D object detection</strong> using <strong>lidar</strong>. The reported evaluation uses <strong>KITTI</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Organize points into vertical pillars and learn a 2D pseudo-image representation for a standard detection backbone.</p>\n<h2>How It Works</h2>\n<p>A point encoder produces features for each occupied pillar. Scattering places those features on a bird's-eye grid, after which a 2D convolutional network predicts oriented 3D boxes.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates 3D and bird's-eye detection on KITTI, including its standard difficulty levels, and studies accuracy together with runtime.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/1812.05784\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Fixed grids and hand-designed input features can lose fine geometric detail; performance also depends on the LiDAR and object distribution represented in training.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Bird's-Eye View]] · [[3D Object Detection]] · [[LiDAR]]</p>",
-    "search_text": "the driving problem a detector must localize objects in sparse, unordered point clouds while remaining fast enough for driving. inputs and outputs the method addresses 3d object detection using lidar . the reported evaluation uses kitti . architecture intuition organize points into vertical pillars and learn a 2d pseudo-image representation for a standard detection backbone. how it works a point encoder produces features for each occupied pillar. scattering places those features on a bird's-eye grid, after which a 2d convolutional network predicts oriented 3d boxes. training and evaluation the paper evaluates 3d and bird's-eye detection on kitti, including its standard difficulty levels, and studies accuracy together with runtime. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases fixed grids and hand-designed input features can lose fine geometric detail; performance also depends on the lidar and object distribution represented in training. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[bird's-eye view]] · [[3d object detection]] · [[lidar]]",
+    "html": "<h2>The Driving Problem</h2>\n<p>A LiDAR detector must turn a sparse, unordered point cloud into oriented 3D boxes quickly enough to run with the rest of the driving stack. Voxel methods preserve 3D structure but spend computation on many empty vertical cells.</p>\n<h2>Inputs and Outputs</h2>\n<p>Input: a LiDAR point cloud, with point coordinates and reflectance. Output: class scores and oriented 3D boxes for vehicles, pedestrians, and cyclists. The paper evaluates on KITTI's BEV and 3D benchmarks.</p>\n<h2>Architecture Intuition</h2>\n<p>Collapse the vertical dimension immediately. A pillar is still a spatial bin, but there is only one bin per ground-plane cell, so the learned representation can become a 2D image.</p>\n<pre><code class=\"language-text\">Point cloud\n   ↓ group into vertical pillars\nPer-point features → PointNet → one feature vector per occupied pillar\n   ↓ scatter by ground-plane position\n2D pseudo-image → convolutional backbone → 3D detection heads\n</code></pre>\n<h2>How It Works</h2>\n<p>Points in each pillar are augmented with offsets from the pillar center and geometric context. A shared point encoder produces a fixed-size pillar embedding independent of the number of points. Scattering places these embeddings at their ground-plane coordinates, allowing a conventional 2D convolutional backbone and SSD-style detection head to operate on the pseudo-image.</p>\n<p>This removes explicit 3D convolution while retaining the spatial location needed for detection. It also makes runtime depend mainly on occupied pillars and the 2D backbone rather than a dense 3D volume.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper uses KITTI's easy, moderate, and hard strata and official BEV/3D average-precision protocols. Ground-truth database sampling, local box augmentation, and global point-cloud transforms expand the training distribution. Runtime is measured on an Intel i7 and NVIDIA 1080 Ti, including a TensorRT deployment discussion.</p>\n<h2>Key Results</h2>\n<table>\n<thead>\n<tr>\n<th>Reported result</th>\n<th>Value</th>\n<th>Source</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>KITTI test BEV mAP, moderate mean across three classes</td>\n<td>66.19%</td>\n<td>Table 1</td>\n</tr>\n<tr>\n<td>KITTI test 3D mAP, moderate mean across three classes</td>\n<td>59.20%</td>\n<td>Table 2</td>\n</tr>\n<tr>\n<td>Reported inference speed</td>\n<td>62 Hz</td>\n<td>Tables 1–2</td>\n</tr>\n</tbody>\n</table>\n<p>The detailed runtime breakdown totals <strong>16.2 ms</strong> for the analyzed pipeline. These measurements come from a desktop GPU and KITTI's front-camera-visible point subset; they are not embedded-vehicle latency guarantees.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>The paper reports false negatives for distant or occluded objects, confusion between pedestrians and cyclists, and confusion with narrow structures such as poles. Fixed-size pillars also trade away fine vertical detail, and runtime changes with range, point density, hardware, and batch settings.</p>\n<h2>Why It Matters</h2>\n<p>PointPillars made a learned BEV representation practical with ordinary 2D convolution. Later center-based systems reuse pillar or voxel BEV encoders while replacing the anchor-heavy detection head, including [[CenterPoint]].</p>\n<h2>See Also</h2>\n<p>[[Bird's-Eye View]] · [[3D Object Detection]] · [[LiDAR]] · [[CenterPoint]]</p>",
+    "search_text": "the driving problem a lidar detector must turn a sparse, unordered point cloud into oriented 3d boxes quickly enough to run with the rest of the driving stack. voxel methods preserve 3d structure but spend computation on many empty vertical cells. inputs and outputs input: a lidar point cloud, with point coordinates and reflectance. output: class scores and oriented 3d boxes for vehicles, pedestrians, and cyclists. the paper evaluates on kitti's bev and 3d benchmarks. architecture intuition collapse the vertical dimension immediately. a pillar is still a spatial bin, but there is only one bin per ground-plane cell, so the learned representation can become a 2d image. point cloud ↓ group into vertical pillars per-point features → pointnet → one feature vector per occupied pillar ↓ scatter by ground-plane position 2d pseudo-image → convolutional backbone → 3d detection heads how it works points in each pillar are augmented with offsets from the pillar center and geometric context. a shared point encoder produces a fixed-size pillar embedding independent of the number of points. scattering places these embeddings at their ground-plane coordinates, allowing a conventional 2d convolutional backbone and ssd-style detection head to operate on the pseudo-image. this removes explicit 3d convolution while retaining the spatial location needed for detection. it also makes runtime depend mainly on occupied pillars and the 2d backbone rather than a dense 3d volume. training and evaluation the paper uses kitti's easy, moderate, and hard strata and official bev/3d average-precision protocols. ground-truth database sampling, local box augmentation, and global point-cloud transforms expand the training distribution. runtime is measured on an intel i7 and nvidia 1080 ti, including a tensorrt deployment discussion. key results reported result value source kitti test bev map, moderate mean across three classes 66.19% table 1 kitti test 3d map, moderate mean across three classes 59.20% table 2 reported inference speed 62 hz tables 1–2 the detailed runtime breakdown totals 16.2 ms for the analyzed pipeline. these measurements come from a desktop gpu and kitti's front-camera-visible point subset; they are not embedded-vehicle latency guarantees. limitations and failure cases the paper reports false negatives for distant or occluded objects, confusion between pedestrians and cyclists, and confusion with narrow structures such as poles. fixed-size pillars also trade away fine vertical detail, and runtime changes with range, point density, hardware, and batch settings. why it matters pointpillars made a learned bev representation practical with ordinary 2d convolution. later center-based systems reuse pillar or voxel bev encoders while replacing the anchor-heavy detection head, including [[centerpoint]]. see also [[bird's-eye view]] · [[3d object detection]] · [[lidar]] · [[centerpoint]]",
     "backlinks": [
       "000-Index",
       "3D-Object-Detection",
       "Bird's-Eye-View",
       "Home",
-      "LiDAR"
+      "LiDAR",
+      "nuScenes"
     ]
   },
   {
@@ -1682,6 +1805,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1725,6 +1849,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1769,6 +1894,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1807,18 +1933,19 @@
     "id": "SurroundOcc",
     "title": "SurroundOcc",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Yi Wei, Linqing Zhao, Wenzhao Zheng, Zheng Zhu, Jie Zhou, Jiwen Lu",
     "venue": "ICCV 2023",
     "theme": "perception",
-    "task": "multi-camera 3D semantic occupancy prediction",
+    "task": "occupancy",
+    "task_detail": "multi-camera 3D semantic occupancy prediction",
     "modalities": [
       "camera"
     ],
     "datasets": [
       "nuScenes"
     ],
-    "code": "",
-    "eval_protocol": "",
+    "code": "https://github.com/weiyithu/SurroundOcc",
+    "eval_protocol": "offline",
     "results": [],
     "project": "",
     "tags": [
@@ -1834,7 +1961,7 @@
       "Bird's-Eye-View",
       "Temporal-Fusion"
     ],
-    "citation_count": 0,
+    "citation_count": 534,
     "created": "2026-12-24",
     "arxiv": "2303.09551",
     "technical_report": "",
@@ -1856,6 +1983,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1899,6 +2027,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1946,6 +2075,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -1988,19 +2118,53 @@
     "id": "UniAD",
     "title": "UniAD",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Yihan Hu, Jiazhi Yang, Li Chen, Keyu Li, Chonghao Sima, Xizhou Zhu, Siqi Chai, Senyao Du, Tianwei Lin, Wenhai Wang, Lewei Lu, Xiaosong Jia, Qiang Liu, Jifeng Dai, Yu Qiao, Hongyang Li",
     "venue": "CVPR 2023",
     "theme": "end-to-end-driving",
-    "task": "planning-oriented unified autonomous driving",
+    "task": "end-to-end-driving",
+    "task_detail": "planning-oriented unified autonomous driving",
     "modalities": [
       "camera"
     ],
     "datasets": [
       "nuScenes"
     ],
-    "code": "",
+    "code": "https://github.com/OpenDriveLab/UniAD",
     "eval_protocol": "open-loop",
-    "results": [],
+    "results": [
+      {
+        "benchmark": "nuScenes",
+        "split": "val",
+        "metric": "Planning L2 (average over 1s, 2s, 3s)",
+        "value": 1.03,
+        "unit": "m",
+        "direction": "lower",
+        "protocol": "open-loop",
+        "backbone": "",
+        "page": 7,
+        "table": "7",
+        "evidence": "UniAD 0.48 0.96 1.65 1.03 0.05 0.17 0.71 0.31",
+        "context_evidence": "Table 7. Planning.",
+        "source": "arXiv:2212.10156, Table 7; manually verified against PDF",
+        "review_status": "verified"
+      },
+      {
+        "benchmark": "nuScenes",
+        "split": "val",
+        "metric": "Planning collision rate (average over 1s, 2s, 3s)",
+        "value": 0.0031,
+        "unit": "ratio",
+        "direction": "lower",
+        "protocol": "open-loop",
+        "backbone": "",
+        "page": 7,
+        "table": "7",
+        "evidence": "UniAD 0.48 0.96 1.65 1.03 0.05 0.17 0.71 0.31",
+        "context_evidence": "Table 7. Planning.",
+        "source": "arXiv:2212.10156, Table 7; 0.31% converted to ratio; manually verified",
+        "review_status": "verified"
+      }
+    ],
     "project": "",
     "tags": [
       "end-to-end-driving",
@@ -2010,44 +2174,84 @@
     "tldr": "Coordinate tracking, mapping, motion forecasting, occupancy, and planning through shared query-based representations with planning as the final objective.",
     "aliases": [],
     "links": [
+      "VAD",
+      "NAVSIM",
       "End-to-End-Driving",
-      "Bird's-Eye-View",
+      "BEVFormer",
       "Trajectory-Prediction",
       "Occupancy-Grid",
       "Open-Loop-Evaluation"
     ],
-    "citation_count": 0,
+    "citation_count": 2000,
     "created": "2026-12-24",
     "arxiv": "2212.10156",
     "technical_report": "",
     "source_type": "",
     "cited_by_details": null,
-    "html": "<h2>The Driving Problem</h2>\n<p>A stack of independently optimized modules can lose information and optimize surrogate objectives that do not directly serve planning.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>planning-oriented unified autonomous driving</strong> using <strong>camera</strong>. The reported evaluation uses <strong>nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Coordinate tracking, mapping, motion forecasting, occupancy, and planning through shared query-based representations with planning as the final objective.</p>\n<h2>How It Works</h2>\n<p>Camera features form BEV representations. Queries carry agent and map information through successive task modules, and occupancy and motion estimates inform the ego planner.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates each task on nuScenes and analyzes how intermediate modules contribute to the planning-oriented system.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2212.10156\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Most reported evaluation is open-loop, so trajectory error alone does not establish closed-loop safety. The unified architecture is complex and training requires many annotations.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[End-to-End Driving]] · [[Bird's-Eye View]] · [[Trajectory Prediction]] · [[Occupancy Grid]] · [[Open-Loop Evaluation]]</p>",
-    "search_text": "the driving problem a stack of independently optimized modules can lose information and optimize surrogate objectives that do not directly serve planning. inputs and outputs the method addresses planning-oriented unified autonomous driving using camera . the reported evaluation uses nuscenes . architecture intuition coordinate tracking, mapping, motion forecasting, occupancy, and planning through shared query-based representations with planning as the final objective. how it works camera features form bev representations. queries carry agent and map information through successive task modules, and occupancy and motion estimates inform the ego planner. training and evaluation the paper evaluates each task on nuscenes and analyzes how intermediate modules contribute to the planning-oriented system. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases most reported evaluation is open-loop, so trajectory error alone does not establish closed-loop safety. the unified architecture is complex and training requires many annotations. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[end-to-end driving]] · [[bird's-eye view]] · [[trajectory prediction]] · [[occupancy grid]] · [[open-loop evaluation]]",
+    "html": "<h2>The Driving Problem</h2>\n<p>A conventional stack optimizes detection, mapping, forecasting, and planning separately. Errors compound at module boundaries, and improving an intermediate metric does not necessarily improve the ego plan.</p>\n<h2>Inputs and Outputs</h2>\n<p>Input: surround-camera images and temporal history. Intermediate outputs include tracks, map elements, future agent motion, and occupancy. Final output: an ego trajectory. The paper evaluates all modules on the nuScenes validation set.</p>\n<h2>Architecture Intuition</h2>\n<p>Keep explicit driving tasks, but pass structured queries between them so downstream modules can use rich intermediate representations rather than only boxes or rasterized labels.</p>\n<pre><code class=\"language-text\">Camera stream → BEV encoder\n                  ├─ TrackFormer → agent queries\n                  ├─ MapFormer → map queries\n                  ├─ MotionFormer → future agent trajectories\n                  ├─ OccFormer → occupancy\n                  └─ ego query + scene context → planner\n</code></pre>\n<h2>How It Works</h2>\n<p>A BEV encoder produces shared spatial features. TrackFormer maintains agent identities, MapFormer represents road elements, and MotionFormer models agent-goal and agent-agent interaction. OccFormer predicts future occupied space. The planner's ego query attends to these signals and produces waypoints while planning-oriented objectives and constraints shape training.</p>\n<p>The important distinction is that UniAD is not a single black-box sensor-to-control network. It preserves inspectable task interfaces while training them as one planning-oriented system.</p>\n<h2>Training and Evaluation</h2>\n<p>Training jointly supervises detection, tracking, online mapping, motion forecasting, occupancy, and planning. The paper reports modular metrics for each task and ablates how preceding tasks affect planning. Planning displacement and collision rates are measured at 1, 2, and 3 seconds and averaged over that horizon.</p>\n<h2>Key Results</h2>\n<table>\n<thead>\n<tr>\n<th>nuScenes validation planning metric</th>\n<th>UniAD</th>\n<th>Source</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>L2 at 1s / 2s / 3s</td>\n<td>0.48 / 0.96 / 1.65 m</td>\n<td>Table 7</td>\n</tr>\n<tr>\n<td>Average L2</td>\n<td><strong>1.03 m</strong></td>\n<td>Table 7</td>\n</tr>\n<tr>\n<td>Collision rate at 1s / 2s / 3s</td>\n<td>0.05 / 0.17 / 0.71%</td>\n<td>Table 7</td>\n</tr>\n<tr>\n<td>Average collision rate</td>\n<td><strong>0.31%</strong></td>\n<td>Table 7</td>\n</tr>\n</tbody>\n</table>\n<p>The same paper reports <strong>0.71 m minADE</strong> and <strong>1.02 m minFDE</strong> for motion forecasting in Table 5. These are open-loop log-replay measurements; they do not show how other agents would react to the ego policy.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Joint training requires many task annotations and a complex optimization setup. Open-loop evaluation cannot reveal error accumulation or interaction effects. The supplementary analysis identifies difficult long-tail scenes, including large trucks and trailers, where mistakes in earlier modules can still affect the plan.</p>\n<h2>Why It Matters</h2>\n<p>UniAD made planning the organizing objective for a complete camera-based driving architecture. [[VAD]] retains that orientation while replacing dense occupancy and rasterized map computation with vectorized scene queries; [[NAVSIM]] later provides a more behavior-oriented way to compare such planners.</p>\n<h2>See Also</h2>\n<p>[[End-to-End Driving]] · [[BEVFormer]] · [[Trajectory Prediction]] · [[Occupancy Grid]] · [[Open-Loop Evaluation]] · [[VAD]]</p>",
+    "search_text": "the driving problem a conventional stack optimizes detection, mapping, forecasting, and planning separately. errors compound at module boundaries, and improving an intermediate metric does not necessarily improve the ego plan. inputs and outputs input: surround-camera images and temporal history. intermediate outputs include tracks, map elements, future agent motion, and occupancy. final output: an ego trajectory. the paper evaluates all modules on the nuscenes validation set. architecture intuition keep explicit driving tasks, but pass structured queries between them so downstream modules can use rich intermediate representations rather than only boxes or rasterized labels. camera stream → bev encoder ├─ trackformer → agent queries ├─ mapformer → map queries ├─ motionformer → future agent trajectories ├─ occformer → occupancy └─ ego query + scene context → planner how it works a bev encoder produces shared spatial features. trackformer maintains agent identities, mapformer represents road elements, and motionformer models agent-goal and agent-agent interaction. occformer predicts future occupied space. the planner's ego query attends to these signals and produces waypoints while planning-oriented objectives and constraints shape training. the important distinction is that uniad is not a single black-box sensor-to-control network. it preserves inspectable task interfaces while training them as one planning-oriented system. training and evaluation training jointly supervises detection, tracking, online mapping, motion forecasting, occupancy, and planning. the paper reports modular metrics for each task and ablates how preceding tasks affect planning. planning displacement and collision rates are measured at 1, 2, and 3 seconds and averaged over that horizon. key results nuscenes validation planning metric uniad source l2 at 1s / 2s / 3s 0.48 / 0.96 / 1.65 m table 7 average l2 1.03 m table 7 collision rate at 1s / 2s / 3s 0.05 / 0.17 / 0.71% table 7 average collision rate 0.31% table 7 the same paper reports 0.71 m minade and 1.02 m minfde for motion forecasting in table 5. these are open-loop log-replay measurements; they do not show how other agents would react to the ego policy. limitations and failure cases joint training requires many task annotations and a complex optimization setup. open-loop evaluation cannot reveal error accumulation or interaction effects. the supplementary analysis identifies difficult long-tail scenes, including large trucks and trailers, where mistakes in earlier modules can still affect the plan. why it matters uniad made planning the organizing objective for a complete camera-based driving architecture. [[vad]] retains that orientation while replacing dense occupancy and rasterized map computation with vectorized scene queries; [[navsim]] later provides a more behavior-oriented way to compare such planners. see also [[end-to-end driving]] · [[bevformer]] · [[trajectory prediction]] · [[occupancy grid]] · [[open-loop evaluation]] · [[vad]]",
     "backlinks": [
       "000-Index",
+      "BEVFormer",
       "End-to-End-Driving",
       "Home",
-      "Open-Loop-Evaluation"
+      "NAVSIM",
+      "Open-Loop-Evaluation",
+      "VAD",
+      "nuScenes"
     ]
   },
   {
     "id": "VAD",
     "title": "VAD",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Bo Jiang, Shaoyu Chen, Qing Xu, Bencheng Liao, Jiajie Chen, Helong Zhou, Qian Zhang, Wenyu Liu, Chang Huang, Xinggang Wang",
     "venue": "ICCV 2023",
     "theme": "end-to-end-driving",
-    "task": "vectorized end-to-end driving",
+    "task": "end-to-end-driving",
+    "task_detail": "vectorized end-to-end driving",
     "modalities": [
       "camera"
     ],
     "datasets": [
       "nuScenes"
     ],
-    "code": "",
-    "eval_protocol": "open-loop",
-    "results": [],
+    "code": "https://github.com/hustvl/VAD",
+    "eval_protocol": "both",
+    "results": [
+      {
+        "benchmark": "nuScenes",
+        "split": "val",
+        "metric": "Planning L2 (average over 1s, 2s, 3s)",
+        "value": 0.72,
+        "unit": "m",
+        "direction": "lower",
+        "protocol": "open-loop",
+        "backbone": "ResNet50",
+        "page": 6,
+        "table": "1",
+        "evidence": "VAD-Base 0.41 0.70 1.05 0.72 0.07 0.17 0.41 0.22 224.3 4.5",
+        "context_evidence": "Table 1. Open-loop planning performance.",
+        "source": "arXiv:2303.12077, Table 1; manually verified against PDF",
+        "review_status": "verified"
+      },
+      {
+        "benchmark": "nuScenes",
+        "split": "val",
+        "metric": "Planning collision rate (average over 1s, 2s, 3s)",
+        "value": 0.0022,
+        "unit": "ratio",
+        "direction": "lower",
+        "protocol": "open-loop",
+        "backbone": "ResNet50",
+        "page": 6,
+        "table": "1",
+        "evidence": "VAD-Base 0.41 0.70 1.05 0.72 0.07 0.17 0.41 0.22 224.3 4.5",
+        "context_evidence": "Table 1. Open-loop planning performance.",
+        "source": "arXiv:2303.12077, Table 1; 0.22% converted to ratio; manually verified",
+        "review_status": "verified"
+      }
+    ],
     "project": "",
     "tags": [
       "end-to-end-driving",
@@ -2057,22 +2261,28 @@
     "tldr": "Represent agents and map elements as vectors and use their interactions to constrain and guide ego trajectory planning.",
     "aliases": [],
     "links": [
+      "UniAD",
       "End-to-End-Driving",
       "Trajectory-Planning",
       "HD-Map",
-      "Open-Loop-Evaluation"
+      "Open-Loop-Evaluation",
+      "CARLA"
     ],
-    "citation_count": 0,
+    "citation_count": 1095,
     "created": "2026-12-24",
     "arxiv": "2303.12077",
     "technical_report": "",
     "source_type": "",
     "cited_by_details": null,
-    "html": "<h2>The Driving Problem</h2>\n<p>Rasterized scene representations can be expensive and may discard precise geometry needed for agent interaction and planning.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>vectorized end-to-end driving</strong> using <strong>camera</strong>. The reported evaluation uses <strong>nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Represent agents and map elements as vectors and use their interactions to constrain and guide ego trajectory planning.</p>\n<h2>How It Works</h2>\n<p>Vectorized queries model agent motion and map structure. Interaction losses and planning constraints discourage trajectories inconsistent with other agents, boundaries, and road direction.</p>\n<h2>Training and Evaluation</h2>\n<p>The work evaluates planning and intermediate perception tasks on nuScenes and examines vectorization and safety-oriented constraints.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2303.12077\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Open-loop metrics do not capture errors induced by the planner's own actions. Vectorized map and agent outputs still depend on accurate upstream perception.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[End-to-End Driving]] · [[Trajectory Planning]] · [[HD Map]] · [[Open-Loop Evaluation]]</p>",
-    "search_text": "the driving problem rasterized scene representations can be expensive and may discard precise geometry needed for agent interaction and planning. inputs and outputs the method addresses vectorized end-to-end driving using camera . the reported evaluation uses nuscenes . architecture intuition represent agents and map elements as vectors and use their interactions to constrain and guide ego trajectory planning. how it works vectorized queries model agent motion and map structure. interaction losses and planning constraints discourage trajectories inconsistent with other agents, boundaries, and road direction. training and evaluation the work evaluates planning and intermediate perception tasks on nuscenes and examines vectorization and safety-oriented constraints. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases open-loop metrics do not capture errors induced by the planner's own actions. vectorized map and agent outputs still depend on accurate upstream perception. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[end-to-end driving]] · [[trajectory planning]] · [[hd map]] · [[open-loop evaluation]]",
+    "html": "<h2>The Driving Problem</h2>\n<p>Dense occupancy and semantic maps are costly to compute, and a grid cell does not explicitly represent an agent instance or a lane polyline. Planning needs those structured objects to reason about collision, road boundaries, and direction.</p>\n<h2>Inputs and Outputs</h2>\n<p>Input: multi-camera images and two seconds of history. Output: vectorized agent motion, map polylines, and a three-second ego trajectory. VAD evaluates open-loop planning on nuScenes and closed-loop driving in CARLA Town05.</p>\n<h2>Architecture Intuition</h2>\n<p>Represent the scene as instances instead of pixels. Agent vectors describe possible futures, map vectors describe road structure, and an ego vector describes the plan. Their geometry can then be used directly in planning constraints.</p>\n<pre><code class=\"language-text\">Camera features → BEV queries\n                   ├─ agent queries → motion vectors\n                   ├─ map queries → map polylines\n                   └─ ego query → trajectory\n                                      ↑\n                collision / boundary / direction constraints\n</code></pre>\n<h2>How It Works</h2>\n<p>Agent and map decoders produce instance-level vectors. The planning module models ego-agent and ego-map interaction. Auxiliary losses penalize ego-agent collision, boundary overstepping, and wrong-way lane direction, alongside scene-learning and imitation losses.</p>\n<p>VAD-Base uses 200×200 BEV queries, 100 map-vector queries with 20 points each, and 300 agent queries. VAD-Tiny reduces the BEV grid and decoder depth for faster inference.</p>\n<h2>Training and Evaluation</h2>\n<p>The model uses ResNet50 by default and is trained for 60 epochs on eight RTX 3090 GPUs. Open-loop evaluation disables ego-status input for comparison with [[UniAD]]. Closed-loop evaluation reports Driving Score and Route Completion on CARLA Town05, so these results answer a different question from nuScenes displacement error.</p>\n<h2>Key Results</h2>\n<table>\n<thead>\n<tr>\n<th>VAD-Base result</th>\n<th>Value</th>\n<th>Source</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>nuScenes average planning L2</td>\n<td><strong>0.72 m</strong></td>\n<td>Table 1</td>\n</tr>\n<tr>\n<td>nuScenes average collision rate</td>\n<td><strong>0.22%</strong></td>\n<td>Table 1</td>\n</tr>\n<tr>\n<td>VAD-Base inference speed</td>\n<td>4.5 FPS, 224.3 ms</td>\n<td>Table 1</td>\n</tr>\n<tr>\n<td>VAD-Tiny inference speed</td>\n<td>16.8 FPS, 59.5 ms</td>\n<td>Table 1</td>\n</tr>\n<tr>\n<td>CARLA Town05 Short Driving Score / Route Completion</td>\n<td>64.29 / 87.26</td>\n<td>Table 4</td>\n</tr>\n</tbody>\n</table>\n<p>VAD and UniAD latency were measured on different GPUs—RTX 3090 and A100 respectively—so the reported speed ratio combines architecture and hardware effects.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Vector quality bounds planning quality: missing agents or incorrect lane polylines can invalidate constraints. Open-loop collision estimates do not capture reactive behavior, and the Town05 results cover a limited simulated distribution. Comparing variants also requires checking whether ego-status information and backbone settings match.</p>\n<h2>Why It Matters</h2>\n<p>VAD shows that a planning-oriented system can use compact geometric instances rather than dense scene rasters. Its explicit constraints connect learned representations to quantities a planner must respect, bridging [[UniAD]] and later vectorized planners.</p>\n<h2>See Also</h2>\n<p>[[UniAD]] · [[End-to-End Driving]] · [[Trajectory Planning]] · [[HD Map]] · [[Open-Loop Evaluation]] · [[CARLA]]</p>",
+    "search_text": "the driving problem dense occupancy and semantic maps are costly to compute, and a grid cell does not explicitly represent an agent instance or a lane polyline. planning needs those structured objects to reason about collision, road boundaries, and direction. inputs and outputs input: multi-camera images and two seconds of history. output: vectorized agent motion, map polylines, and a three-second ego trajectory. vad evaluates open-loop planning on nuscenes and closed-loop driving in carla town05. architecture intuition represent the scene as instances instead of pixels. agent vectors describe possible futures, map vectors describe road structure, and an ego vector describes the plan. their geometry can then be used directly in planning constraints. camera features → bev queries ├─ agent queries → motion vectors ├─ map queries → map polylines └─ ego query → trajectory ↑ collision / boundary / direction constraints how it works agent and map decoders produce instance-level vectors. the planning module models ego-agent and ego-map interaction. auxiliary losses penalize ego-agent collision, boundary overstepping, and wrong-way lane direction, alongside scene-learning and imitation losses. vad-base uses 200×200 bev queries, 100 map-vector queries with 20 points each, and 300 agent queries. vad-tiny reduces the bev grid and decoder depth for faster inference. training and evaluation the model uses resnet50 by default and is trained for 60 epochs on eight rtx 3090 gpus. open-loop evaluation disables ego-status input for comparison with [[uniad]]. closed-loop evaluation reports driving score and route completion on carla town05, so these results answer a different question from nuscenes displacement error. key results vad-base result value source nuscenes average planning l2 0.72 m table 1 nuscenes average collision rate 0.22% table 1 vad-base inference speed 4.5 fps, 224.3 ms table 1 vad-tiny inference speed 16.8 fps, 59.5 ms table 1 carla town05 short driving score / route completion 64.29 / 87.26 table 4 vad and uniad latency were measured on different gpus—rtx 3090 and a100 respectively—so the reported speed ratio combines architecture and hardware effects. limitations and failure cases vector quality bounds planning quality: missing agents or incorrect lane polylines can invalidate constraints. open-loop collision estimates do not capture reactive behavior, and the town05 results cover a limited simulated distribution. comparing variants also requires checking whether ego-status information and backbone settings match. why it matters vad shows that a planning-oriented system can use compact geometric instances rather than dense scene rasters. its explicit constraints connect learned representations to quantities a planner must respect, bridging [[uniad]] and later vectorized planners. see also [[uniad]] · [[end-to-end driving]] · [[trajectory planning]] · [[hd map]] · [[open-loop evaluation]] · [[carla]]",
     "backlinks": [
       "000-Index",
-      "Home"
+      "BEVFormer",
+      "CARLA",
+      "Home",
+      "NAVSIM",
+      "UniAD"
     ]
   },
   {
@@ -2083,6 +2293,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -2112,6 +2323,7 @@
     "backlinks": [
       "000-Index",
       "Collision-Rate",
+      "NAVSIM",
       "Open-Loop-Evaluation",
       "PDM"
     ]
@@ -2124,6 +2336,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -2163,10 +2376,11 @@
     "id": "Wayformer",
     "title": "Wayformer",
     "note_type": "paper",
-    "authors": "",
+    "authors": "Nigamaa Nayakanti, Rami Al-Rfou, Aurick Zhou, Kratarth Goel, Khaled S. Refaat, Benjamin Sapp",
     "venue": "ICRA 2023",
     "theme": "prediction",
-    "task": "multi-agent motion forecasting",
+    "task": "motion-prediction",
+    "task_detail": "multi-agent motion forecasting",
     "modalities": [
       "agent-tracks",
       "hd-map"
@@ -2175,7 +2389,7 @@
       "Waymo Open Motion Dataset"
     ],
     "code": "",
-    "eval_protocol": "",
+    "eval_protocol": "offline",
     "results": [],
     "project": "",
     "tags": [
@@ -2190,7 +2404,7 @@
       "Multimodal-Prediction",
       "HD-Map"
     ],
-    "citation_count": 0,
+    "citation_count": 539,
     "created": "2026-12-24",
     "arxiv": "2207.05844",
     "technical_report": "",
@@ -2210,10 +2424,11 @@
     "id": "Waymo-Open-Dataset",
     "title": "Waymo Open Dataset",
     "note_type": "dataset",
-    "authors": "",
+    "authors": "Pei Sun, Henrik Kretzschmar, Xerxes Dotiwalla, Aurelien Chouard, Vijaysai Patnaik, Paul Tsui, James Guo, Yin Zhou, Yuning Chai, Benjamin Caine, Vijay Vasudevan, Wei Han, Jiquan Ngiam, Hang Zhao, Aleksei Timofeev, Scott Ettinger, Maxim Krivokon, Amy Gao, Aditya Joshi, Sheng Zhao, Shuyang Cheng, Yu Zhang, Jonathon Shlens, Zhifeng Chen, Dragomir Anguelov",
     "venue": "CVPR 2019",
     "theme": "datasets-benchmarks",
-    "task": "large-scale multimodal driving dataset",
+    "task": "dataset",
+    "task_detail": "large-scale multimodal driving dataset",
     "modalities": [
       "camera",
       "lidar"
@@ -2221,8 +2436,8 @@
     "datasets": [
       "Waymo Open Dataset"
     ],
-    "code": "",
-    "eval_protocol": "",
+    "code": "https://github.com/waymo-research/waymo-open-dataset",
+    "eval_protocol": "offline",
     "results": [],
     "project": "",
     "tags": [
@@ -2238,7 +2453,7 @@
       "Trajectory-Prediction",
       "Sensor-Calibration"
     ],
-    "citation_count": 0,
+    "citation_count": 4978,
     "created": "2026-12-24",
     "arxiv": "1912.04838",
     "technical_report": "",
@@ -2259,6 +2474,7 @@
     "venue": "",
     "theme": "foundations",
     "task": "",
+    "task_detail": "",
     "modalities": [],
     "datasets": [],
     "code": "",
@@ -2298,10 +2514,11 @@
     "id": "nuPlan",
     "title": "nuPlan",
     "note_type": "benchmark",
-    "authors": "",
+    "authors": "Holger Caesar, Juraj Kabzan, Kok Seang Tan, Whye Kit Fong, Eric Wolff, Alex Lang, Luke Fletcher, Oscar Beijbom, Sammy Omari",
     "venue": "arXiv",
     "theme": "datasets-benchmarks",
-    "task": "closed-loop planning dataset and benchmark",
+    "task": "benchmark",
+    "task_detail": "closed-loop planning dataset and benchmark",
     "modalities": [
       "lidar",
       "camera",
@@ -2311,7 +2528,7 @@
     "datasets": [
       "nuPlan"
     ],
-    "code": "",
+    "code": "https://github.com/motional/nuplan-devkit",
     "eval_protocol": "both",
     "results": [],
     "project": "",
@@ -2327,7 +2544,7 @@
       "Open-Loop-Evaluation",
       "Trajectory-Planning"
     ],
-    "citation_count": 0,
+    "citation_count": 844,
     "created": "2026-12-24",
     "arxiv": "2106.11810",
     "technical_report": "",
@@ -2337,17 +2554,19 @@
     "search_text": "the driving problem detection-style datasets and displacement errors cannot fully evaluate how a planner behaves when its actions change the future scene. inputs and outputs the method addresses closed-loop planning dataset and benchmark using lidar, camera, hd-map, agent-tracks . the reported evaluation uses nuplan . architecture intuition provide a large real-world planning dataset together with a simulation framework for open-loop and closed-loop evaluation. how it works recorded driving scenes and maps feed a planning interface. simulation replays or reacts to the ego plan and scores progress, safety, comfort, and rule behavior. training and evaluation the benchmark distinguishes open-loop imitation metrics from non-reactive and reactive closed-loop simulation, each with its own protocol. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases log-replay and simulated reactions are approximations. scores depend on the scenario sampler, metric weights, and simulation version. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[closed-loop evaluation]] · [[open-loop evaluation]] · [[trajectory planning]]",
     "backlinks": [
       "000-Index",
-      "Home"
+      "Home",
+      "nuScenes"
     ]
   },
   {
     "id": "nuScenes",
     "title": "nuScenes",
     "note_type": "dataset",
-    "authors": "",
+    "authors": "Holger Caesar, Varun Bankiti, Alex H. Lang, Sourabh Vora, Venice Erin Liong, Qiang Xu, Anush Krishnan, Yu Pan, Giancarlo Baldan, Oscar Beijbom",
     "venue": "CVPR 2019",
     "theme": "datasets-benchmarks",
-    "task": "multimodal driving dataset and detection benchmark",
+    "task": "dataset",
+    "task_detail": "multimodal driving dataset and detection benchmark",
     "modalities": [
       "camera",
       "lidar",
@@ -2357,8 +2576,8 @@
     "datasets": [
       "nuScenes"
     ],
-    "code": "",
-    "eval_protocol": "",
+    "code": "https://github.com/nutonomy/nuscenes-devkit",
+    "eval_protocol": "offline",
     "results": [],
     "project": "",
     "tags": [
@@ -2369,19 +2588,24 @@
     "tldr": "Provide a multimodal dataset with six cameras, five radars, one LiDAR, calibrated poses, maps, and annotated 3D objects.",
     "aliases": [],
     "links": [
+      "PointPillars",
+      "BEVFormer",
+      "UniAD",
+      "NAVSIM",
+      "nuPlan",
       "Sensor-Calibration",
       "3D-Object-Detection",
       "Multi-Object-Tracking",
       "Coordinate-Frames"
     ],
-    "citation_count": 0,
+    "citation_count": 10122,
     "created": "2026-12-24",
     "arxiv": "1903.11027",
     "technical_report": "",
     "source_type": "",
     "cited_by_details": null,
-    "html": "<h2>The Driving Problem</h2>\n<p>Progress in full-stack perception requires synchronized data from complementary sensors in varied urban scenes.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>multimodal driving dataset and detection benchmark</strong> using <strong>camera, lidar, radar, hd-map</strong>. The reported evaluation uses <strong>nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Provide a multimodal dataset with six cameras, five radars, one LiDAR, calibrated poses, maps, and annotated 3D objects.</p>\n<h2>How It Works</h2>\n<p>Short annotated scenes are sampled from longer drives. Official development tools define coordinate transforms, annotations, tasks, and benchmark protocols.</p>\n<h2>Training and Evaluation</h2>\n<p>nuScenes defines detection and tracking metrics, including center-distance errors and task-specific composite scores; later extensions support prediction, mapping, and planning research.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/1903.11027\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Geography, weather, annotation choices, and scene frequency shape the distribution. Leaderboard gains do not guarantee robust real-world deployment.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Sensor Calibration]] · [[3D Object Detection]] · [[Multi-Object Tracking]] · [[Coordinate Frames]]</p>",
-    "search_text": "the driving problem progress in full-stack perception requires synchronized data from complementary sensors in varied urban scenes. inputs and outputs the method addresses multimodal driving dataset and detection benchmark using camera, lidar, radar, hd-map . the reported evaluation uses nuscenes . architecture intuition provide a multimodal dataset with six cameras, five radars, one lidar, calibrated poses, maps, and annotated 3d objects. how it works short annotated scenes are sampled from longer drives. official development tools define coordinate transforms, annotations, tasks, and benchmark protocols. training and evaluation nuscenes defines detection and tracking metrics, including center-distance errors and task-specific composite scores; later extensions support prediction, mapping, and planning research. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases geography, weather, annotation choices, and scene frequency shape the distribution. leaderboard gains do not guarantee robust real-world deployment. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[sensor calibration]] · [[3d object detection]] · [[multi-object tracking]] · [[coordinate frames]]",
+    "html": "<h2>The Driving Problem</h2>\n<p>Camera-only datasets omit direct range measurements, while early LiDAR datasets provide limited surround coverage and object diversity. Multimodal perception research needs synchronized sensors, calibrated geometry, and consistent 3D annotations.</p>\n<h2>Inputs and Outputs</h2>\n<p>nuScenes provides <strong>6 cameras, 5 radars, and 1 LiDAR</strong>, all with 360-degree coverage, plus GPS/IMU, ego poses, maps, calibration, and object annotations. The original release contains <strong>1,000 scenes of 20 seconds each</strong>, with 3D boxes for <strong>23 classes and 8 attributes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Treat the dataset as synchronized scenes rather than isolated images. Every method consumes a particular sensor subset and temporal window, then transforms measurements through shared coordinate frames.</p>\n<pre><code class=\"language-text\">Camera / LiDAR / radar streams + calibration + ego pose\n                       ↓\n             Annotated 20-second scenes\n                       ↓\n       Detection / tracking / prediction / mapping tasks\n</code></pre>\n<h2>How It Works</h2>\n<p>Keyframes link sensor packets, ego pose, and 3D annotations. The development kit defines transformations among sensor, ego, and global coordinates and exposes train/validation/test splits and official metrics. Annotated scenes were selected for traffic density, rare classes, dangerous situations, maneuvers, weather, and lighting diversity.</p>\n<p>The cameras capture at 12 Hz with 1600×900 resolution. The 32-beam LiDAR captures at 20 Hz, and the five 77 GHz FMCW radars provide range and velocity measurements. Sensor timestamps and calibration are therefore part of the data, not implementation details.</p>\n<h2>Training and Evaluation</h2>\n<p>Detection mAP uses center distance on the ground plane instead of 3D IoU. NDS combines mAP with translation, scale, orientation, velocity, and attribute errors. Tracking and later task extensions have their own metrics, so “nuScenes performance” is incomplete without the task, split, sensor modalities, and benchmark version.</p>\n<h2>Key Results</h2>\n<p>The dataset contains approximately <strong>1.4M 3D bounding boxes</strong> and <strong>40k annotated keyframes</strong>. Its significance is the shared multimodal evaluation protocol: [[PointPillars]] represents LiDAR detection, [[BEVFormer]] camera-only BEV perception, and [[UniAD]] planning-oriented multi-task learning.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Collection locations, weather distribution, sensor configuration, scene selection, and annotation conventions shape what models learn. Short scenes limit long-horizon evaluation, and open-loop planning metrics do not capture reactive behavior. A leaderboard improvement need not transfer to another fleet or operational domain.</p>\n<h2>Why It Matters</h2>\n<p>nuScenes became a common interface between perception, prediction, and planning research. Its calibrated multimodal scenes enabled direct comparison across architectures, while [[NAVSIM]] and [[nuPlan]] address additional behavior-evaluation questions.</p>\n<h2>See Also</h2>\n<p>[[Sensor Calibration]] · [[3D Object Detection]] · [[Multi-Object Tracking]] · [[Coordinate Frames]] · [[BEVFormer]]</p>",
+    "search_text": "the driving problem camera-only datasets omit direct range measurements, while early lidar datasets provide limited surround coverage and object diversity. multimodal perception research needs synchronized sensors, calibrated geometry, and consistent 3d annotations. inputs and outputs nuscenes provides 6 cameras, 5 radars, and 1 lidar , all with 360-degree coverage, plus gps/imu, ego poses, maps, calibration, and object annotations. the original release contains 1,000 scenes of 20 seconds each , with 3d boxes for 23 classes and 8 attributes . architecture intuition treat the dataset as synchronized scenes rather than isolated images. every method consumes a particular sensor subset and temporal window, then transforms measurements through shared coordinate frames. camera / lidar / radar streams + calibration + ego pose ↓ annotated 20-second scenes ↓ detection / tracking / prediction / mapping tasks how it works keyframes link sensor packets, ego pose, and 3d annotations. the development kit defines transformations among sensor, ego, and global coordinates and exposes train/validation/test splits and official metrics. annotated scenes were selected for traffic density, rare classes, dangerous situations, maneuvers, weather, and lighting diversity. the cameras capture at 12 hz with 1600×900 resolution. the 32-beam lidar captures at 20 hz, and the five 77 ghz fmcw radars provide range and velocity measurements. sensor timestamps and calibration are therefore part of the data, not implementation details. training and evaluation detection map uses center distance on the ground plane instead of 3d iou. nds combines map with translation, scale, orientation, velocity, and attribute errors. tracking and later task extensions have their own metrics, so “nuscenes performance” is incomplete without the task, split, sensor modalities, and benchmark version. key results the dataset contains approximately 1.4m 3d bounding boxes and 40k annotated keyframes . its significance is the shared multimodal evaluation protocol: [[pointpillars]] represents lidar detection, [[bevformer]] camera-only bev perception, and [[uniad]] planning-oriented multi-task learning. limitations and failure cases collection locations, weather distribution, sensor configuration, scene selection, and annotation conventions shape what models learn. short scenes limit long-horizon evaluation, and open-loop planning metrics do not capture reactive behavior. a leaderboard improvement need not transfer to another fleet or operational domain. why it matters nuscenes became a common interface between perception, prediction, and planning research. its calibrated multimodal scenes enabled direct comparison across architectures, while [[navsim]] and [[nuplan]] address additional behavior-evaluation questions. see also [[sensor calibration]] · [[3d object detection]] · [[multi-object tracking]] · [[coordinate frames]] · [[bevformer]]",
     "backlinks": [
       "000-Index",
       "Coordinate-Frames",
