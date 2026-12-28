@@ -1,17 +1,27 @@
 ---
-title: "Learning from All Vehicles"
+title: Learning from All Vehicles
 note_type: paper
+authors: Dian Chen, Philipp Krähenbühl
 year: 2022
-venue: "CVPR 2022"
-arxiv: "2203.11934"
+venue: CVPR 2022
+arxiv: '2203.11934'
 created: 2026-12-24
 theme: end-to-end-driving
-task: "closed-loop imitation learning"
-modalities: [camera, lidar]
-datasets: [CARLA]
-tags: [end-to-end-driving, autonomous-driving]
-citation_count: 0
-tldr: "Learn from trajectories and sensor views associated with every vehicle in the simulator, greatly expanding supervision."
+task: end-to-end-driving
+task_detail: closed-loop imitation learning
+modalities:
+- camera
+- lidar
+datasets:
+- CARLA
+code: https://github.com/dotchen/LAV
+eval_protocol: closed-loop
+tags:
+- end-to-end-driving
+- autonomous-driving
+citation_count: 305
+tldr: Learn from trajectories and sensor views associated with every vehicle in the simulator, greatly
+  expanding supervision.
 ---
 
 ## The Driving Problem

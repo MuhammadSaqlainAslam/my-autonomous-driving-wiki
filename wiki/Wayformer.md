@@ -1,17 +1,26 @@
 ---
-title: "Wayformer"
+title: Wayformer
 note_type: paper
+authors: Nigamaa Nayakanti, Rami Al-Rfou, Aurick Zhou, Kratarth Goel, Khaled S. Refaat, Benjamin Sapp
 year: 2022
-venue: "ICRA 2023"
-arxiv: "2207.05844"
+venue: ICRA 2023
+arxiv: '2207.05844'
 created: 2026-12-24
 theme: prediction
-task: "multi-agent motion forecasting"
-modalities: [agent-tracks, hd-map]
-datasets: [Waymo Open Motion Dataset]
-tags: [prediction, autonomous-driving]
-citation_count: 0
-tldr: "Factor attention across scene dimensions so interaction modeling remains expressive without one monolithic attention computation."
+task: motion-prediction
+task_detail: multi-agent motion forecasting
+modalities:
+- agent-tracks
+- hd-map
+datasets:
+- Waymo Open Motion Dataset
+eval_protocol: offline
+tags:
+- prediction
+- autonomous-driving
+citation_count: 539
+tldr: Factor attention across scene dimensions so interaction modeling remains expressive without one
+  monolithic attention computation.
 ---
 
 ## The Driving Problem

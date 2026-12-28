@@ -1,17 +1,26 @@
 ---
-title: "ChauffeurNet"
+title: ChauffeurNet
 note_type: paper
+authors: Mayank Bansal, Alex Krizhevsky, Abhijit Ogale
 year: 2018
-venue: "arXiv"
-arxiv: "1812.03079"
+venue: arXiv
+arxiv: '1812.03079'
 created: 2026-12-24
 theme: end-to-end-driving
-task: "imitation-learning driving policy"
-modalities: [rendered-scene, route]
-datasets: [proprietary driving data]
-tags: [end-to-end-driving, autonomous-driving]
-citation_count: 0
-tldr: "Train a mid-level policy on a top-down scene representation with targeted perturbations and auxiliary reasoning losses."
+task: end-to-end-driving
+task_detail: imitation-learning driving policy
+modalities:
+- rendered-scene
+- route
+datasets:
+- proprietary driving data
+eval_protocol: both
+tags:
+- end-to-end-driving
+- autonomous-driving
+citation_count: 972
+tldr: Train a mid-level policy on a top-down scene representation with targeted perturbations and auxiliary
+  reasoning losses.
 ---
 
 ## The Driving Problem

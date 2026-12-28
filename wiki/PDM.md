@@ -1,17 +1,26 @@
 ---
-title: "PDM"
+title: PDM
 note_type: paper
+authors: Daniel Dauner, Marcel Hallgarten, Andreas Geiger, Kashyap Chitta
 year: 2023
-venue: "CoRL 2023"
-arxiv: "2306.07962"
+venue: CoRL 2023
+arxiv: '2306.07962'
 created: 2026-12-24
 theme: planning-control
-task: "closed-loop trajectory planning"
-modalities: [perception-state, hd-map]
-datasets: [nuPlan]
-tags: [planning-control, autonomous-driving]
-citation_count: 0
-tldr: "Combine a learned proposal and selection mechanism with rule-based trajectory refinement and evaluate the resulting planner in simulation."
+task: planning
+task_detail: closed-loop trajectory planning
+modalities:
+- perception-state
+- hd-map
+datasets:
+- nuPlan
+eval_protocol: both
+tags:
+- planning-control
+- autonomous-driving
+citation_count: 465
+tldr: Combine a learned proposal and selection mechanism with rule-based trajectory refinement and evaluate
+  the resulting planner in simulation.
 ---
 
 ## The Driving Problem

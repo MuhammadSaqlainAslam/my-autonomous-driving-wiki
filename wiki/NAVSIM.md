@@ -1,51 +1,76 @@
 ---
-title: "NAVSIM"
+title: NAVSIM
 note_type: benchmark
+authors: Daniel Dauner, Marcel Hallgarten, Tianyu Li, Xinshuo Weng, Zhiyu Huang, Zetong Yang, Hongyang
+  Li, Igor Gilitschenski, Boris Ivanovic, Marco Pavone, Andreas Geiger, Kashyap Chitta
 year: 2024
-venue: "NeurIPS 2024 Datasets and Benchmarks"
-arxiv: "2406.15349"
+venue: NeurIPS 2024 Datasets and Benchmarks
+arxiv: '2406.15349'
 created: 2026-12-24
 theme: datasets-benchmarks
-task: "non-reactive pseudo-closed-loop planning evaluation"
-modalities: [camera, lidar, agent-tracks]
-datasets: [NAVSIM, OpenScene]
-tags: [datasets-benchmarks, autonomous-driving]
-citation_count: 0
-tldr: "Evaluate short-horizon plans with a non-reactive simulator and a score combining progress, collisions, drivable area, time-to-collision, and comfort."
+task: benchmark
+task_detail: non-reactive pseudo-closed-loop planning evaluation
+modalities:
+- camera
+- lidar
+- agent-tracks
+datasets:
+- NAVSIM
+- OpenScene
+code: https://github.com/autonomousvision/navsim
+eval_protocol: closed-loop
+tags:
+- datasets-benchmarks
+- autonomous-driving
+citation_count: 710
+tldr: Evaluate short-horizon plans with a non-reactive simulator and a score combining progress, collisions,
+  drivable area, time-to-collision, and comfort.
 ---
 
 ## The Driving Problem
 
-Open-loop error ignores closed-loop behavior, while full reactive simulation is expensive and can be difficult to reproduce.
+Displacement to a human trajectory is easy to compute but poorly describes whether a proposed plan is safe, legal, comfortable, or makes progress. Reactive simulation captures more behavior but is expensive and sensitive to simulator fidelity.
 
 ## Inputs and Outputs
 
-The method addresses **non-reactive pseudo-closed-loop planning evaluation** using **camera, lidar, agent-tracks**. The reported evaluation uses **NAVSIM, OpenScene**.
+An agent receives sensor history and scene information and returns an ego trajectory. NAVSIM simulates that trajectory for **4 seconds at 10 Hz**, then reports subscores and an aggregate PDM Score (PDMS).
 
 ## Architecture Intuition
 
-Evaluate short-horizon plans with a non-reactive simulator and a score combining progress, collisions, drivable area, time-to-collision, and comfort.
+Keep other agents on their recorded behavior, but simulate the consequences of the ego plan. This makes evaluation reproducible while scoring driving outcomes rather than similarity to one human action.
+
+```text
+Proposed ego trajectory
+        ↓ LQR steering / acceleration
+Kinematic bicycle rollout at 10 Hz for 4 s
+        ↓
+NC · DAC · TTC · comfort · progress → PDMS
+```
 
 ## How It Works
 
-Methods consume sensor and scene inputs and output a planned trajectory. NAVSIM rolls out the ego proposal under a simplified environment model and computes the PDM-style score.
+An LQR controller converts the trajectory into steering and acceleration, and a kinematic bicycle model propagates the ego vehicle. The environment is non-reactive: other agents do not change their recorded future in response to ego behavior.
+
+Subscores include no at-fault collision (NC), drivable-area compliance (DAC), time-to-collision (TTC), comfort, and ego progress. NAVSIM combines them into PDMS in the range [0, 1]. Report the benchmark version, navsplit, sensor configuration, and any privileged inputs alongside this number.
 
 ## Training and Evaluation
 
-The benchmark reports component metrics and an aggregate driving score under a specified split and sensor setup.
+NAVSIM is an evaluation framework, not a single learned planner. The paper compares ego-status, camera, LiDAR-camera, and rule-based agents and studies how open-loop scores correlate with closed-loop behavior. These baselines expose cases where a model can imitate recorded motion yet receive a weak driving score.
 
 ## Key Results
 
-Consult the [original paper](https://arxiv.org/abs/2406.15349) for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.
+On the paper's Navtest table, ego-status MLP reaches **65.6 PDMS**, while the evaluated sensor agents exceed **83 PDMS**. TransFuser and PARA-Drive reach **84.0**, camera-only LTF reaches **83.8**, and [[UniAD]] reaches **83.4**. Human performance is substantially higher at **94.8 PDMS**.
+
+These are benchmark results from the paper's stated configuration, not a permanent leaderboard. Later NAVSIM versions and splits require separate tables.
 
 ## Limitations and Failure Cases
 
-Non-reactive agents do not respond to ego behavior. The pseudo-simulation metric is a proxy, not a substitute for interactive or real-world validation.
+Non-reactive agents cannot respond to dangerous ego behavior, and a four-second kinematic rollout omits longer-horizon recovery and detailed vehicle dynamics. PDMS is a weighted proxy whose components and thresholds matter; a high score does not establish real-road safety.
 
 ## Why It Matters
 
-This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.
+NAVSIM moved comparison beyond open-loop L2 while staying cheaper and more reproducible than fully reactive simulation. It is useful for evaluating systems such as [[VAD]] and [[PDM]], provided results are labeled non-reactive rather than presented as full closed-loop evidence.
 
 ## See Also
 
-[[Closed-Loop Evaluation]] · [[Open-Loop Evaluation]] · [[Collision Rate]] · [[Trajectory Planning]]
+[[Closed-Loop Evaluation]] · [[Open-Loop Evaluation]] · [[Collision Rate]] · [[Trajectory Planning]] · [[Vehicle Dynamics]]

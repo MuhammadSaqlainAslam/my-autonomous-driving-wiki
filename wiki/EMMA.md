@@ -1,17 +1,29 @@
 ---
-title: "EMMA"
+title: EMMA
 note_type: paper
+authors: Jyh-Jing Hwang, Runsheng Xu, Hubert Lin, Wei-Chih Hung, Jingwei Ji, Kristy Choi, Di Huang, Tong
+  He, Paul Covington, Benjamin Sapp, Yin Zhou, James Guo, Dragomir Anguelov, Mingxing Tan
 year: 2024
-venue: "arXiv"
-arxiv: "2410.23262"
+venue: arXiv
+arxiv: '2410.23262'
 created: 2026-12-24
 theme: vlm-vla-driving
-task: "end-to-end multimodal driving with a language model"
-modalities: [camera, text, route]
-datasets: [Waymo Open Dataset, nuScenes]
-tags: [vlm-vla-driving, autonomous-driving]
-citation_count: 0
-tldr: "Represent driving inputs and outputs in a multimodal language-model interface and train one model for several driving tasks."
+task: end-to-end-driving
+task_detail: end-to-end multimodal driving with a language model
+modalities:
+- camera
+- text
+- route
+datasets:
+- Waymo Open Dataset
+- nuScenes
+eval_protocol: open-loop
+tags:
+- vlm-vla-driving
+- autonomous-driving
+citation_count: 334
+tldr: Represent driving inputs and outputs in a multimodal language-model interface and train one model
+  for several driving tasks.
 ---
 
 ## The Driving Problem

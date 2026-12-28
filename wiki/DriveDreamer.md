@@ -1,17 +1,29 @@
 ---
-title: "DriveDreamer"
+title: DriveDreamer
 note_type: paper
+authors: Xiaofeng Wang, Zheng Zhu, Guan Huang, Xinze Chen, Jiagang Zhu, Jiwen Lu
 year: 2023
-venue: "ECCV 2024"
-arxiv: "2309.09777"
+venue: ECCV 2024
+arxiv: '2309.09777'
 created: 2026-12-24
 theme: world-models
-task: "controllable driving video generation"
-modalities: [video, hd-map, 3d-boxes, action]
-datasets: [nuScenes]
-tags: [world-models, autonomous-driving]
-citation_count: 0
-tldr: "Condition driving-video diffusion on structured traffic constraints and actions, then extend generation to future prediction."
+task: video-generation
+task_detail: controllable driving video generation
+modalities:
+- video
+- hd-map
+- 3d-boxes
+- action
+datasets:
+- nuScenes
+code: https://github.com/JeffWang987/DriveDreamer
+eval_protocol: offline
+tags:
+- world-models
+- autonomous-driving
+citation_count: 352
+tldr: Condition driving-video diffusion on structured traffic constraints and actions, then extend generation
+  to future prediction.
 ---
 
 ## The Driving Problem

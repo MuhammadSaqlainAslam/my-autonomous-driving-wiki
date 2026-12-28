@@ -2,6 +2,7 @@
 """Build notes.json from wiki/*.md for the graph viewer."""
 
 import json
+import math
 import re
 import subprocess
 import sys
@@ -15,7 +16,7 @@ README_PATH = ROOT_DIR / "README.md"
 
 def ensure_deps():
     missing = []
-    for pkg in ("yaml", "markdown"):
+    for pkg in ("yaml", "markdown", "bleach"):
         try:
             __import__(pkg)
         except ImportError:
@@ -226,6 +227,27 @@ def restore_math(html, placeholders):
     return html
 
 
+def sanitize_html(html):
+    """Allow research-note formatting while stripping executable content."""
+    import bleach
+
+    tags = {
+        "h1", "h2", "h3", "h4", "h5", "h6", "p", "br", "hr",
+        "ul", "ol", "li", "strong", "em", "b", "i", "u", "s",
+        "code", "pre", "blockquote", "div", "span", "sup", "sub",
+        "table", "thead", "tbody", "tfoot", "tr", "th", "td", "a",
+    }
+    attributes = {
+        "a": ["href", "title", "class"],
+        "div": ["class"], "span": ["class"], "code": ["class"],
+        "th": ["colspan", "rowspan"], "td": ["colspan", "rowspan"],
+    }
+    return bleach.clean(
+        html, tags=tags, attributes=attributes,
+        protocols={"http", "https", "mailto"}, strip=True, strip_comments=True,
+    )
+
+
 def preprocess_obsidian(text):
     """Apply all Obsidian-specific transforms before markdown rendering."""
     # Strip Dataview blocks (replace with a placeholder line we'll swap later).
@@ -300,9 +322,9 @@ RESULT_DIRECTIONS = {"higher", "lower"}
 def normalize_results(raw, note_id=""):
     """Validate the `results:` frontmatter list.
 
-    Each entry needs benchmark, metric and a numeric value. Malformed entries
-    are dropped (with a warning) so the leaderboard never shows made-up or
-    half-parsed numbers. Returns (rows, warnings).
+    Each entry needs a finite value, complete ranking context, and source evidence.
+    Malformed entries are dropped with a warning. Automatically extracted rows
+    remain pending until a human verifies them. Returns (rows, warnings).
     """
     rows, warnings = [], []
     if raw in (None, "", []):
@@ -320,23 +342,45 @@ def normalize_results(raw, note_id=""):
         except (TypeError, ValueError):
             warnings.append(f"{note_id}: results[{i}] value is not numeric")
             continue
-        if not benchmark or not metric:
-            warnings.append(f"{note_id}: results[{i}] needs benchmark and metric")
+        split = str(item.get("split", "")).strip()
+        if not benchmark or not metric or not split:
+            warnings.append(f"{note_id}: results[{i}] needs benchmark, split, and metric")
             continue
-        direction = str(item.get("direction", "higher")).strip().lower()
+        if not math.isfinite(value):
+            warnings.append(f"{note_id}: results[{i}] value must be finite")
+            continue
+        direction = str(item.get("direction", "")).strip().lower()
+        protocol = str(item.get("protocol", "")).strip().lower()
         if direction not in RESULT_DIRECTIONS:
             warnings.append(f"{note_id}: results[{i}] direction must be higher|lower")
             continue
+        if protocol not in {"open-loop", "closed-loop", "offline"}:
+            warnings.append(f"{note_id}: results[{i}] has invalid or missing protocol")
+            continue
+        evidence = str(item.get("evidence", "")).strip()
+        source = str(item.get("source", "")).strip()
+        if not evidence or not source:
+            warnings.append(f"{note_id}: results[{i}] needs evidence and source")
+            continue
+        review_status = str(item.get("review_status", "verified")).strip().lower()
+        if review_status not in {"pending", "verified"}:
+            warnings.append(f"{note_id}: results[{i}] review_status must be pending|verified")
+            continue
         rows.append({
             "benchmark": benchmark,
-            "split": str(item.get("split", "")).strip(),
+            "split": split,
             "metric": metric,
             "value": value,
-            "unit": str(item.get("unit", "")).strip(),
+            "unit": str(item.get("unit", "ratio")).strip() or "ratio",
             "direction": direction,
-            "protocol": str(item.get("protocol", "")).strip().lower(),
+            "protocol": protocol,
             "backbone": str(item.get("backbone", "")).strip(),
-            "source": str(item.get("source", "")).strip(),
+            "page": item.get("page") if isinstance(item.get("page"), int) else None,
+            "table": str(item.get("table", "")).strip(),
+            "evidence": evidence,
+            "context_evidence": str(item.get("context_evidence", "")).strip(),
+            "source": source,
+            "review_status": review_status,
         })
     return rows, warnings
 
@@ -453,6 +497,8 @@ def build(update_readme=True):
         html = html.replace(ph_dv, DATAVIEW_NOTICE)
         html = html.replace(ph_mm, MERMAID_NOTICE)
 
+        html = sanitize_html(html)
+
         # Restore the raw LaTeX so KaTeX can render it on the client.
         html = restore_math(html, math_placeholders)
 
@@ -482,6 +528,7 @@ def build(update_readme=True):
             "venue": str(meta.get("venue", "")),
             "theme": str(meta.get("theme", "")),
             "task": str(meta.get("task", "")),
+            "task_detail": str(meta.get("task_detail", "")),
             "modalities": meta.get("modalities", []) if isinstance(meta.get("modalities", []), list) else [],
             "datasets": meta.get("datasets", []) if isinstance(meta.get("datasets", []), list) else [],
             "code": str(meta.get("code", "")),
@@ -514,7 +561,7 @@ def build(update_readme=True):
         n["backlinks"] = backlink_map.get(n["id"], [])
 
     out_path = DOCS_DIR / "notes.json"
-    out_path.write_text(json.dumps(notes, indent=2, ensure_ascii=False), encoding="utf-8")
+    out_path.write_text(json.dumps(notes, indent=2, ensure_ascii=False, allow_nan=False), encoding="utf-8")
     print(f"Processed {len(notes)} notes → {out_path}")
     results_rows = [
         {"note_id": n["id"], "title": n["title"], "year": n["year"],
@@ -522,7 +569,7 @@ def build(update_readme=True):
         for n in notes for r in n["results"]
     ]
     (DOCS_DIR / "results.json").write_text(
-        json.dumps(results_rows, indent=2, ensure_ascii=False), encoding="utf-8"
+        json.dumps(results_rows, indent=2, ensure_ascii=False, allow_nan=False), encoding="utf-8"
     )
     print(f"Collected {len(results_rows)} benchmark results → {DOCS_DIR / 'results.json'}")
     meta_path = DOCS_DIR / "meta.json"

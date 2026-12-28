@@ -1,17 +1,26 @@
 ---
-title: "BEVFusion"
+title: BEVFusion
 note_type: paper
+authors: Zhijian Liu, Haotian Tang, Alexander Amini, Xinyu Yang, Huizi Mao, Daniela Rus, Song Han
 year: 2022
-venue: "ICRA 2023"
-arxiv: "2205.13542"
+venue: ICRA 2023
+arxiv: '2205.13542'
 created: 2026-12-24
 theme: sensor-fusion
-task: "multi-sensor BEV perception"
-modalities: [camera, lidar]
-datasets: [nuScenes]
-tags: [sensor-fusion, autonomous-driving]
-citation_count: 0
-tldr: "Transform both sensor streams into a shared bird's-eye representation before task-specific fusion."
+task: sensor-fusion
+task_detail: multi-sensor BEV perception
+modalities:
+- camera
+- lidar
+datasets:
+- nuScenes
+code: https://github.com/mit-han-lab/bevfusion
+eval_protocol: offline
+tags:
+- sensor-fusion
+- autonomous-driving
+citation_count: 2023
+tldr: Transform both sensor streams into a shared bird's-eye representation before task-specific fusion.
 ---
 
 ## The Driving Problem

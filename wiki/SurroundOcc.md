@@ -1,17 +1,26 @@
 ---
-title: "SurroundOcc"
+title: SurroundOcc
 note_type: paper
+authors: Yi Wei, Linqing Zhao, Wenzhao Zheng, Zheng Zhu, Jie Zhou, Jiwen Lu
 year: 2023
-venue: "ICCV 2023"
-arxiv: "2303.09551"
+venue: ICCV 2023
+arxiv: '2303.09551'
 created: 2026-12-24
 theme: perception
-task: "multi-camera 3D semantic occupancy prediction"
-modalities: [camera]
-datasets: [nuScenes]
-tags: [perception, autonomous-driving, multi-camera]
-citation_count: 0
-tldr: "Predict dense semantic occupancy from surround-view images using multi-scale 3D features."
+task: occupancy
+task_detail: multi-camera 3D semantic occupancy prediction
+modalities:
+- camera
+datasets:
+- nuScenes
+code: https://github.com/weiyithu/SurroundOcc
+eval_protocol: offline
+tags:
+- perception
+- autonomous-driving
+- multi-camera
+citation_count: 534
+tldr: Predict dense semantic occupancy from surround-view images using multi-scale 3D features.
 ---
 
 ## The Driving Problem

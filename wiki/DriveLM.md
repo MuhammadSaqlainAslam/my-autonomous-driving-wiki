@@ -1,17 +1,29 @@
 ---
-title: "DriveLM"
+title: DriveLM
 note_type: paper
+authors: Chonghao Sima, Katrin Renz, Kashyap Chitta, Li Chen, Hanxue Zhang, Chengen Xie, Jens Beißwenger,
+  Ping Luo, Andreas Geiger, Hongyang Li
 year: 2023
-venue: "ECCV 2024"
-arxiv: "2312.14150"
+venue: ECCV 2024
+arxiv: '2312.14150'
 created: 2026-12-24
 theme: vlm-vla-driving
-task: "language-based driving reasoning"
-modalities: [camera, text]
-datasets: [nuScenes, DriveLM-nuScenes]
-tags: [vlm-vla-driving, autonomous-driving]
-citation_count: 0
-tldr: "Represent driving reasoning as graph-structured visual question answering over scene context and planning decisions."
+task: driving-reasoning
+task_detail: language-based driving reasoning
+modalities:
+- camera
+- text
+datasets:
+- nuScenes
+- DriveLM-nuScenes
+code: https://github.com/OpenDriveLab/DriveLM
+eval_protocol: offline
+tags:
+- vlm-vla-driving
+- autonomous-driving
+citation_count: 897
+tldr: Represent driving reasoning as graph-structured visual question answering over scene context and
+  planning decisions.
 ---
 
 ## The Driving Problem

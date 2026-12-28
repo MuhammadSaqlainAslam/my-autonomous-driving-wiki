@@ -79,9 +79,10 @@ A citation count of zero means that the first citation refresh has not run yet.
 ### Benchmark Leaderboard and Driving Filters
 
 - `leaderboard.html` ranks reported results per benchmark, split, metric and protocol, respecting whether higher or lower is better
-- Optional note frontmatter feeds it: `eval_protocol: open-loop|closed-loop|both` and a `results:` list
-  (`benchmark`, `split`, `metric`, `value`, `direction`, `protocol`, `backbone`); `build.py` validates entries, drops malformed ones, and writes `docs/results.json`
-- `python3 agent.py extract-results [Note Title]` proposes results from each paper's PDF, then keeps a row only if its quoted evidence appears verbatim in the paper and contains the number
+- Optional note frontmatter feeds it: `eval_protocol: open-loop|closed-loop|both|offline` and a `results:` list
+  (`benchmark`, `split`, `metric`, `value`, `unit`, `direction`, `protocol`, `backbone`, `evidence`, `source`); `build.py` validates entries, rejects malformed or non-finite values, and writes `docs/results.json`
+- `python3 agent.py extract-results [Note Title]` proposes results from each paper's PDF, then requires quoted result and context passages plus an own-method anchor. Percentages become ratios; automatic rows remain marked for human review
+- Rankings default to one benchmark, split, metric, protocol, and unit. Evidence quotations are available in the table
 - Browse view adds facet filters for modality, dataset, theme, task, evaluation protocol, and public code
 
 ### Reading Progress and Timeline
@@ -317,7 +318,7 @@ Serve through HTTP instead of opening the HTML files directly so the browser can
 
 ```bash
 python3 -m unittest discover -s tests -v
-node --test tests/browse_state.test.mjs tests/ui_controls.test.mjs tests/note_page.test.mjs tests/graph_controls.test.mjs
+node --test tests/browse_state.test.mjs tests/ui_controls.test.mjs tests/note_page.test.mjs tests/graph_controls.test.mjs tests/leaderboard.test.mjs
 python3 build.py
 git diff --exit-code
 ```

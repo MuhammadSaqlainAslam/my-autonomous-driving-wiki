@@ -1,17 +1,27 @@
 ---
-title: "DETR3D"
+title: DETR3D
 note_type: paper
+authors: Yue Wang, Vitor Guizilini, Tianyuan Zhang, Yilun Wang, Hang Zhao, Justin Solomon
 year: 2021
-venue: "CoRL 2021"
-arxiv: "2110.06922"
+venue: CoRL 2021
+arxiv: '2110.06922'
 created: 2026-12-24
 theme: perception
-task: "camera-only 3D object detection"
-modalities: [camera]
-datasets: [nuScenes, Waymo Open Dataset]
-tags: [perception, autonomous-driving, camera-only]
-citation_count: 0
-tldr: "Use learned 3D object queries that sample multi-view image features through camera geometry."
+task: 3d-detection
+task_detail: camera-only 3D object detection
+modalities:
+- camera
+datasets:
+- nuScenes
+- Waymo Open Dataset
+code: https://github.com/WangYueFt/detr3d
+eval_protocol: offline
+tags:
+- perception
+- autonomous-driving
+- camera-only
+citation_count: 1321
+tldr: Use learned 3D object queries that sample multi-view image features through camera geometry.
 ---
 
 ## The Driving Problem

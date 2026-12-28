@@ -1,6 +1,7 @@
 import io
 import json
 import sys
+import subprocess
 import tempfile
 import types
 import unittest
@@ -119,6 +120,32 @@ class AgentTestCase(unittest.TestCase):
 
         self.assertEqual(len(calls), 2)
         self.assertEqual(result["Paper.md"]["citation_count"], 2)
+
+    def test_extract_results_dry_run_does_not_download_missing_pdf(self):
+        (self.wiki / "Paper.md").write_text(
+            "---\ntitle: Paper\narxiv: 1234.5678\n---\nBody\n", encoding="utf-8"
+        )
+        with mock.patch.object(agent, "RAW", self.wiki), \
+                mock.patch.dict(sys.modules, {"fitz": types.ModuleType("fitz")}), \
+                mock.patch.object(agent, "download_pdf") as download:
+            result = agent.extract_results_mode(dry_run=True)
+        download.assert_not_called()
+        self.assertIn("dry-run did not download", result["skipped"][0])
+
+    def test_agent_requires_clean_worktree(self):
+        completed = types.SimpleNamespace(stdout=" M README.md\n")
+        with mock.patch.object(subprocess, "run", return_value=completed):
+            with self.assertRaises(RuntimeError):
+                agent.ensure_clean_worktree()
+
+    def test_git_publish_stages_only_agent_outputs(self):
+        results = {"added": ["Paper.md"]}
+        flags = {"dry_run": False, "no_push": True, "push": False}
+        with mock.patch("subprocess.run") as run:
+            agent._git_publish(results, "topic", flags)
+        commands = [call.args[0] for call in run.call_args_list]
+        stage = next(command for command in commands if command[:2] == ["git", "add"])
+        self.assertEqual(stage, ["git", "add", "--", "wiki", "docs", "README.md", "agent_log.json"])
 
     def test_client_selection_is_lazy_and_supports_both_providers(self):
         created = []

@@ -70,6 +70,7 @@
       <label>Split <select id="f-split"></select></label>
       <label>Metric <select id="f-metric"></select></label>
       <label>Protocol <select id="f-protocol"></select></label>
+      <label>Unit <select id="f-unit"></select></label>
     </div>
     <div id="out"></div>
     <p class="note" id="foot"></p>
@@ -92,7 +93,7 @@
       const b = sel('f-benchmark').value;
       const inBench = rows.filter(r => r.benchmark === b);
       if (changed === 'benchmark' || !sel('f-split').options.length) {
-        fill(sel('f-split'), uniq(inBench.map(r => r.split)), 'All splits');
+        fill(sel('f-split'), uniq(inBench.map(r => r.split)));
       }
       const s = sel('f-split').value;
       const inSplit = inBench.filter(r => !s || r.split === s);
@@ -101,18 +102,30 @@
       }
       const m = sel('f-metric').value;
       const inMetric = inSplit.filter(r => r.metric === m);
-      if (changed !== 'protocol') fill(sel('f-protocol'), uniq(inMetric.map(r => r.protocol)), 'All protocols');
+      if (changed !== 'protocol') fill(sel('f-protocol'), uniq(inMetric.map(r => r.protocol)));
       const p = sel('f-protocol').value;
-      render(inMetric.filter(r => !p || r.protocol === p));
+      const inProtocol = inMetric.filter(r => !p || r.protocol === p);
+      if (changed !== 'unit') fill(sel('f-unit'), uniq(inProtocol.map(r => r.unit)));
+      const u = sel('f-unit').value;
+      render(inProtocol.filter(r => !u || r.unit === u));
+    }
+
+    function sortLeaderboardRows(list) {
+      const directions = new Set(list.map(r => r.direction));
+      if (directions.size > 1) throw new Error('Mixed ranking directions in one leaderboard group');
+      const lower = list.length && list[0].direction === 'lower';
+      return [...list].sort((a, c) => lower ? a.value - c.value : c.value - a.value);
     }
 
     function render(list) {
       if (!list.length) { out.innerHTML = '<div class="empty">No results for this selection.</div>'; return; }
-      const lower = list[0].direction === 'lower';
-      const sorted = [...list].sort((a, c) => lower ? a.value - c.value : c.value - a.value);
+      let sorted;
+      try { sorted = sortLeaderboardRows(list); }
+      catch (error) { out.innerHTML = `<div class="empty">${esc(error.message)}. Select a more specific metric.</div>`; return; }
+      const lower = sorted[0].direction === 'lower';
       const unit = sorted[0].unit ? ` (${esc(sorted[0].unit)})` : '';
       out.innerHTML = `<table><thead><tr>
-          <th>#</th><th>Method</th><th>Value${unit}</th><th>Backbone</th><th>Split</th><th>Protocol</th><th>Year</th><th>Venue</th><th>Code</th>
+          <th>#</th><th>Method</th><th>Value${unit}</th><th>Backbone</th><th>Split</th><th>Protocol</th><th>Evidence</th><th>Year</th><th>Venue</th><th>Code</th>
         </tr></thead><tbody>` + sorted.map((r, i) => `<tr class="${i === 0 ? 'best' : ''}">
           <td class="rank">${i + 1}</td>
           <td><a href="note.html?id=${encodeURIComponent(r.note_id)}">${esc(r.title)}</a></td>
@@ -120,12 +133,14 @@
           <td>${esc(r.backbone || '—')}</td>
           <td>${esc(r.split || '—')}</td>
           <td>${r.protocol ? `<span class="badge">${esc(r.protocol)}</span>` : '—'}</td>
+          <td title="${esc(r.evidence || '')}">${esc(r.table ? 'Table ' + r.table + ', p.' + (r.page || '—') : (r.source || '—'))}${r.review_status === 'pending' ? ' <span class="badge">review</span>' : ''}</td>
           <td>${esc(r.year || '—')}</td>
           <td>${esc(r.venue || '—')}</td>
           <td>${/^https?:\/\//.test(r.code) ? `<a href="${esc(r.code)}" target="_blank" rel="noopener">code ↗</a>` : '—'}</td>
         </tr>`).join('') + '</tbody></table>';
-      sel('foot').textContent = lower
-        ? 'Lower is better for this metric.' : 'Higher is better for this metric.';
+      sel('foot').textContent = (lower
+        ? 'Lower is better for this metric. ' : 'Higher is better for this metric. ') +
+        'Ratios are normalized to the 0–1 scale. Hover Evidence for the source quotation.';
     }
 
     async function init() {
@@ -143,6 +158,7 @@
       sel('f-split').addEventListener('change', () => refresh('split'));
       sel('f-metric').addEventListener('change', () => refresh('metric'));
       sel('f-protocol').addEventListener('change', () => refresh('protocol'));
+      sel('f-unit').addEventListener('change', () => refresh('unit'));
     }
     sel('theme-toggle').addEventListener('click', () => {
       const cur = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';

@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "timestamp": "2026-12-28T10:55:31.401259",
+    "mode": "update-citations",
+    "topic": null,
+    "added": [
+      "BEVFormer.md",
+      "EMMA.md",
+      "PDM.md",
+      "UniAD.md",
+      "PointPillars.md",
+      "VAD.md",
+      "Learning from All Vehicles.md",
+      "CenterPoint.md",
+      "nuScenes.md",
+      "nuPlan.md",
+      "ChauffeurNet.md",
+      "Waymo Open Dataset.md",
+      "CARLA.md",
+      "DETR3D.md",
+      "GAIA-1.md",
+      "Wayformer.md",
+      "Motion Transformer.md",
+      "DriveLM.md",
+      "BEVFusion.md",
+      "NAVSIM.md",
+      "SurroundOcc.md",
+      "DriveDreamer.md",
+      "GameFormer.md"
+    ],
+    "skipped": []
+  }
+]

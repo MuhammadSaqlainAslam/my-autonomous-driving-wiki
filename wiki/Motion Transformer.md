@@ -1,17 +1,28 @@
 ---
-title: "Motion Transformer"
+title: Motion Transformer
 note_type: paper
+authors: Shaoshuai Shi, Li Jiang, Dengxin Dai, Bernt Schiele
 year: 2022
-venue: "NeurIPS 2022"
-arxiv: "2209.13508"
+venue: NeurIPS 2022
+arxiv: '2209.13508'
 created: 2026-12-24
 theme: prediction
-task: "multimodal motion prediction"
-modalities: [agent-tracks, hd-map]
-datasets: [Waymo Open Motion Dataset, Argoverse]
-tags: [prediction, autonomous-driving]
-citation_count: 0
-tldr: "Combine a global scene encoder with iterative motion-query refinement and contrastive training for plausible futures."
+task: motion-prediction
+task_detail: multimodal motion prediction
+modalities:
+- agent-tracks
+- hd-map
+datasets:
+- Waymo Open Motion Dataset
+- Argoverse
+code: https://github.com/sshaoshuai/MTR
+eval_protocol: offline
+tags:
+- prediction
+- autonomous-driving
+citation_count: 622
+tldr: Combine a global scene encoder with iterative motion-query refinement and contrastive training for
+  plausible futures.
 ---
 
 ## The Driving Problem

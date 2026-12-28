@@ -1,17 +1,28 @@
 ---
-title: "GAIA-1"
+title: GAIA-1
 note_type: paper
+authors: Anthony Hu, Lloyd Russell, Hudson Yeo, Zak Murez, George Fedoseev, Alex Kendall, Jamie Shotton,
+  Gianluca Corrado
 year: 2023
-venue: "arXiv"
-arxiv: "2309.17080"
+venue: arXiv
+arxiv: '2309.17080'
 created: 2026-12-24
 theme: world-models
-task: "generative driving world model"
-modalities: [video, text, action]
-datasets: [proprietary driving data]
-tags: [world-models, autonomous-driving]
-citation_count: 0
-tldr: "Learn a generative model that predicts future driving video conditioned on past context, text, and vehicle actions."
+task: video-generation
+task_detail: generative driving world model
+modalities:
+- video
+- text
+- action
+datasets:
+- proprietary driving data
+eval_protocol: offline
+tags:
+- world-models
+- autonomous-driving
+citation_count: 896
+tldr: Learn a generative model that predicts future driving video conditioned on past context, text, and
+  vehicle actions.
 ---
 
 ## The Driving Problem

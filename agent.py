@@ -958,7 +958,11 @@ def extract_results_mode(only: str = None, dry_run: bool = False) -> dict:
         arxiv_id = str(meta.get("arxiv") or "").strip()
         if not arxiv_id or meta.get("results"):
             continue
-        pdf = download_pdf(arxiv_id, f"{note.stem.replace(' ', '_')}.pdf")
+        filename = f"{note.stem.replace(' ', '_')}.pdf"
+        if dry_run and not (RAW / filename).exists():
+            skipped.append(f"{note.stem}: no local PDF; dry-run did not download")
+            continue
+        pdf = download_pdf(arxiv_id, filename)
         if pdf["status"] == "error":
             skipped.append(f"{note.stem}: download failed ({pdf['error']})")
             continue
@@ -969,7 +973,14 @@ def extract_results_mode(only: str = None, dry_run: bool = False) -> dict:
             messages=[{"role": "user", "content": rx.PROMPT + text[:60_000]}],
         )
         raw = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
-        kept, rejected = rx.verify_candidates(rx.parse_candidates(raw), text)
+        aliases = meta.get("aliases", [])
+        if isinstance(aliases, str):
+            aliases = [aliases]
+        method_terms = [note.stem, str(meta.get("title", "")), *aliases,
+                        "ours", "our method", "our approach"]
+        kept, rejected = rx.verify_candidates(
+            rx.parse_candidates(raw), text, method_terms=method_terms
+        )
         for cand, why in rejected:
             skipped.append(f"{note.stem}: dropped {cand.get('metric', '?')} ({why})")
         if kept and not dry_run and rx.write_results(note, kept):
@@ -1179,6 +1190,20 @@ def _parse_args(argv):
     return mode, topic, min_citations, flags
 
 
+def ensure_clean_worktree():
+    """Fail before an agent run if unrelated Git changes already exist."""
+    import subprocess
+
+    status = subprocess.run(
+        ["git", "status", "--porcelain"], cwd=VAULT,
+        check=True, capture_output=True, text=True,
+    ).stdout.strip()
+    if status:
+        raise RuntimeError(
+            "Agent requires a clean Git worktree. Commit or stash existing changes first."
+        )
+
+
 def _git_publish(results, mode, flags):
     """Rebuild + commit; push only when allowed.
 
@@ -1211,7 +1236,11 @@ def _git_publish(results, mode, flags):
     if mode != "update-citations":
         subprocess.run(["python3", "build_wiki.py"], cwd=VAULT, check=True)
     subprocess.run(["python3", "build.py"], cwd=VAULT, check=True)
-    subprocess.run(["git", "add", "."], cwd=VAULT, check=True)
+    subprocess.run(
+        ["git", "add", "--", "wiki", "docs", "README.md", "agent_log.json"],
+        cwd=VAULT,
+        check=True,
+    )
     commit_msg = (
         f"Auto-update citations — {len(results['added'])} papers"
         if mode == "update-citations"
@@ -1243,6 +1272,8 @@ if __name__ == "__main__":
     print("-" * 60)
 
     dry_run = flags["dry_run"] or os.environ.get("AGENT_DRY_RUN", "").lower() in {"1", "true", "yes"}
+    if not dry_run and mode not in {"conference", "audit-citations"}:
+        ensure_clean_worktree()
     results = run_agent(mode=mode, topic=topic, min_citations=min_citations,
                         dry_run=dry_run)
     if not dry_run:

@@ -19,7 +19,9 @@ An independent Obsidian-based autonomous-driving research wiki. Content covers p
 
 Supported note types: `paper`, `concept`, `dataset`, `benchmark`, `simulator`, `system`, `reference`, `navigation`.
 
-Paper frontmatter should include `theme`, `task`, `modalities`, `datasets`, `arxiv`, `year`, `venue`, `tags`, and `tldr`. Keep theme values aligned with `THEME_ORDER` in `docs/index.html` and category maps in `docs/graph.html`.
+Paper frontmatter should include `theme`, `task`, `task_detail`, `modalities`, `datasets`, `arxiv`, `year`, `venue`, `tags`, and `tldr`. Keep `task` on the controlled taxonomy and theme values aligned with `THEME_ORDER` in `docs/index.html` and category maps in `docs/graph.html`.
+
+Benchmark rows require benchmark, split, metric, finite value, unit, direction, protocol, evidence, and source. Automatic extraction must include an own-method result passage and a dataset/split/metric context passage; automatic rows stay `pending` until human review. Percentages are normalized to ratios. Leaderboards rank only within one split, protocol, and unit.
 
 ## Content rules
 
@@ -35,4 +37,4 @@ node --test tests/*.test.mjs
 python3 -m http.server 8000
 ```
 
-After any content change, run `build.py` and inspect the affected article. After site changes, run all Python and JavaScript tests. Credentials belong in `.env`, never tracked files.
+After any content change, run `build.py` and inspect the affected article. After site changes, run all Python and JavaScript tests. Generated HTML is sanitized with a Bleach allowlist; update its tests when adding formatting. Agent dry-runs must not download or modify files, and automated commits require a clean worktree. Credentials belong in `.env`, never tracked files.

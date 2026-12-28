@@ -1,18 +1,30 @@
 ---
-title: "nuPlan"
+title: nuPlan
 note_type: benchmark
+authors: Holger Caesar, Juraj Kabzan, Kok Seang Tan, Whye Kit Fong, Eric Wolff, Alex Lang, Luke Fletcher,
+  Oscar Beijbom, Sammy Omari
 year: 2021
-venue: "arXiv"
-arxiv: "2106.11810"
+venue: arXiv
+arxiv: '2106.11810'
 created: 2026-12-24
 theme: datasets-benchmarks
-task: "closed-loop planning dataset and benchmark"
-modalities: [lidar, camera, hd-map, agent-tracks]
-datasets: [nuPlan]
+task: benchmark
+task_detail: closed-loop planning dataset and benchmark
+modalities:
+- lidar
+- camera
+- hd-map
+- agent-tracks
+datasets:
+- nuPlan
+code: https://github.com/motional/nuplan-devkit
 eval_protocol: both
-tags: [datasets-benchmarks, autonomous-driving]
-citation_count: 0
-tldr: "Provide a large real-world planning dataset together with a simulation framework for open-loop and closed-loop evaluation."
+tags:
+- datasets-benchmarks
+- autonomous-driving
+citation_count: 844
+tldr: Provide a large real-world planning dataset together with a simulation framework for open-loop and
+  closed-loop evaluation.
 ---
 
 ## The Driving Problem

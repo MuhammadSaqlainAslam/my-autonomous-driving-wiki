@@ -1,17 +1,30 @@
 ---
-title: "Waymo Open Dataset"
+title: Waymo Open Dataset
 note_type: dataset
+authors: Pei Sun, Henrik Kretzschmar, Xerxes Dotiwalla, Aurelien Chouard, Vijaysai Patnaik, Paul Tsui,
+  James Guo, Yin Zhou, Yuning Chai, Benjamin Caine, Vijay Vasudevan, Wei Han, Jiquan Ngiam, Hang Zhao,
+  Aleksei Timofeev, Scott Ettinger, Maxim Krivokon, Amy Gao, Aditya Joshi, Sheng Zhao, Shuyang Cheng,
+  Yu Zhang, Jonathon Shlens, Zhifeng Chen, Dragomir Anguelov
 year: 2019
-venue: "CVPR 2019"
-arxiv: "1912.04838"
+venue: CVPR 2019
+arxiv: '1912.04838'
 created: 2026-12-24
 theme: datasets-benchmarks
-task: "large-scale multimodal driving dataset"
-modalities: [camera, lidar]
-datasets: [Waymo Open Dataset]
-tags: [datasets-benchmarks, autonomous-driving]
-citation_count: 0
-tldr: "Release driving scenes with multiple cameras and LiDAR sensors, 3D labels, camera labels, and benchmark tooling; later releases add motion and other tasks."
+task: dataset
+task_detail: large-scale multimodal driving dataset
+modalities:
+- camera
+- lidar
+datasets:
+- Waymo Open Dataset
+code: https://github.com/waymo-research/waymo-open-dataset
+eval_protocol: offline
+tags:
+- datasets-benchmarks
+- autonomous-driving
+citation_count: 4978
+tldr: Release driving scenes with multiple cameras and LiDAR sensors, 3D labels, camera labels, and benchmark
+  tooling; later releases add motion and other tasks.
 ---
 
 ## The Driving Problem

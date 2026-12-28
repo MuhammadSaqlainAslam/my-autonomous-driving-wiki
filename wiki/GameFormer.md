@@ -1,17 +1,28 @@
 ---
-title: "GameFormer"
+title: GameFormer
 note_type: paper
+authors: Zhiyu Huang, Haochen Liu, Chen Lv
 year: 2023
-venue: "ICCV 2023"
-arxiv: "2303.05760"
+venue: ICCV 2023
+arxiv: '2303.05760'
 created: 2026-12-24
 theme: prediction
-task: "interaction-aware joint motion prediction"
-modalities: [agent-tracks, hd-map]
-datasets: [Waymo Open Motion Dataset, nuScenes]
-tags: [prediction, autonomous-driving]
-citation_count: 0
-tldr: "Model prediction as iterative interaction among agents, with each agent refining its future in response to the others."
+task: motion-prediction
+task_detail: interaction-aware joint motion prediction
+modalities:
+- agent-tracks
+- hd-map
+datasets:
+- Waymo Open Motion Dataset
+- nuScenes
+code: https://github.com/MCZhi/GameFormer
+eval_protocol: offline
+tags:
+- prediction
+- autonomous-driving
+citation_count: 309
+tldr: Model prediction as iterative interaction among agents, with each agent refining its future in response
+  to the others.
 ---
 
 ## The Driving Problem

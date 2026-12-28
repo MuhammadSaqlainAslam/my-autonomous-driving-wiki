@@ -1,17 +1,28 @@
 ---
-title: "CenterPoint"
+title: CenterPoint
 note_type: paper
+authors: Tianwei Yin, Xingyi Zhou, Philipp Krähenbühl
 year: 2020
-venue: "CVPR 2021"
-arxiv: "2006.11275"
+venue: CVPR 2021
+arxiv: '2006.11275'
 created: 2026-12-24
 theme: perception
-task: "3D detection and tracking"
-modalities: [lidar, radar]
-datasets: [nuScenes, Waymo Open Dataset]
-tags: [perception, autonomous-driving, 3d]
-citation_count: 0
-tldr: "Represent objects by their centers and predict center heatmaps, box attributes, and velocities."
+task: 3d-detection
+task_detail: 3D detection and tracking
+modalities:
+- lidar
+- radar
+datasets:
+- nuScenes
+- Waymo Open Dataset
+code: https://github.com/tianweiy/CenterPoint
+eval_protocol: offline
+tags:
+- perception
+- autonomous-driving
+- 3d
+citation_count: 2667
+tldr: Represent objects by their centers and predict center heatmaps, box attributes, and velocities.
 ---
 
 ## The Driving Problem
