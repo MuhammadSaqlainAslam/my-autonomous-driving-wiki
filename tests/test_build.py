@@ -37,7 +37,10 @@ class BuildTestCase(unittest.TestCase):
         readme = (
             "1 paper, reference, and research notes + 1 concept/glossary notes (2 total)\n"
             "with 1 backlinks\nshows ← 1, meaning 1 other notes\n"
+            "| Paper | Year | ~Citations | Source |\n"
             "| Paper | 2024 | ~1 | [arXiv:2312.00752](https://arxiv.org/abs/2312.00752) |\n"
+            "| Paper | Year | Focus | Source |\n"
+            "| Paper | 2024 | Architecture research | [arXiv:2312.00752](https://arxiv.org/abs/2312.00752) |\n"
         )
         notes = [
             {"tags": [], "backlinks": ["a", "b"], "arxiv": "2312.00752", "citation_count": 1234},
@@ -48,6 +51,7 @@ class BuildTestCase(unittest.TestCase):
         self.assertIn("with 2 backlinks", updated)
         self.assertIn("shows ← 2, meaning 2 other notes", updated)
         self.assertIn("| ~1,234 |", updated)
+        self.assertIn("| Architecture research |", updated)
 
     def test_build_reproduces_committed_notes(self):
         with tempfile.TemporaryDirectory(

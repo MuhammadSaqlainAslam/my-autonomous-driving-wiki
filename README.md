@@ -1,87 +1,210 @@
 # Autonomous Driving Wiki
 
-An intuition-first, cross-linked knowledge base for autonomous-driving research: papers, systems, datasets, benchmarks, and core concepts.
+**HHRI-AI Autonomous Driving Research Wiki**
 
-This is an independent project built from the wiki engine in [my-llm-wiki](https://github.com/MuhammadSaqlainAslam/my-llm-wiki). Its content, metadata, discovery topics, comparison fields, and reading paths focus on autonomous driving.
+An intuition-first research knowledge base for autonomous driving — papers, systems, datasets, benchmarks, concepts, and cross-linked explanations.
 
-## What is included
+- **Live Demo:** https://muhammadsaqlainaslam.github.io/my-autonomous-driving-wiki/
+- **Institute:** [Artificial Intelligence Research Center, Hon Hai Research Institute](https://hhri.foxconn.com/en)
+- **Original wiki engine:** [my-llm-wiki](https://github.com/MuhammadSaqlainAslam/my-llm-wiki)
 
-- **23 curated starter papers and systems** covering 3D perception, sensor fusion, prediction, planning, end-to-end driving, simulation, datasets, world models, and language-based driving
-- **26 concept notes** with cross-links to concrete papers
-- Four reading paths plus a dataset and evaluation path in `wiki/Home.md`
-- Full-text search, tags, timelines, reading progress, backlinks, and paper comparison
-- Interactive D3 knowledge graph colored by driving theme
-- Citation Explorer with Semantic Scholar updates
-- Agent-assisted arXiv, GitHub, blog, and conference discovery
-- Static GitHub Pages deployment with validation
+## Overview
 
-Starter notes summarize architectures and evaluation protocols without copying benchmark tables. Exact results should be read in the linked source paper. A citation count of zero means the first citation refresh has not run yet.
+This is an independent autonomous-driving knowledge base built from academic papers, technical reports, datasets, benchmarks, and concept glossaries. Notes use Obsidian-compatible Markdown with YAML frontmatter and `[[wikilinks]]`, creating a navigable graph across the complete driving stack:
 
-## Themes
+```text
+Sensors → Perception → Prediction → Planning → Control
+                    ↘ Simulation / Evaluation / Safety ↙
+```
 
-1. Foundations
-2. 3D Perception
-3. Sensor Fusion
-4. Prediction
-5. Planning & Control
-6. End-to-End Driving
-7. World Models
-8. VLM / VLA Driving
-9. Maps & Localization
-10. Simulation
-11. Datasets & Benchmarks
-12. Safety & Deployment
+The writing philosophy is intuition-first: begin with the concrete driving problem, explain the system before the mathematics, identify inputs and outputs, and connect benchmark results to their dataset, split, metric, and evaluation protocol.
 
-## Repository structure
+The site provides full-text search, theme navigation, timelines, reading progress, backlinks, driving-specific paper comparisons, a Citation Explorer, and an interactive D3 knowledge graph. A research agent discovers new work from arXiv, GitHub, research blogs, and major robotics, vision, and machine-learning conferences.
+
+## Live Web Demo Features
+
+### Browse and Search
+
+- Full-text search across titles, tags, summaries, and note bodies
+- Papers-only, all-notes, and full-text search modes
+- Multi-tag filtering and title/year/citation sorting
+- Theme navigation across the autonomous-driving stack
+- Permanent article URLs such as `note.html?id=UniAD`
+- Responsive desktop and mobile layouts
+- System, dark, and light appearance modes
+
+### Knowledge Graph
+
+- Interactive D3.js force-directed graph
+- Nodes sized by citation count or wiki backlinks
+- Colors assigned by driving theme
+- Paper, concept, dataset, benchmark, simulator, system, and reference filters
+- Focused and full-graph modes
+- Clickable notes, arXiv links, tooltips, zoom, and pan controls
+
+### Driving-Specific Paper Comparison
+
+Select two or three papers to compare:
+
+- Core innovation
+- Driving task
+- Input sensors
+- Architecture and pipeline
+- Datasets
+- Evaluation protocol
+- Reported results
+- Runtime and latency
+- Limitations and failure cases
+- Publication year and citations
+
+### Citation Explorer
+
+- Citation counts sourced from Semantic Scholar
+- Ranked papers and citation bars
+- Links to original arXiv sources
+- Related notes resolved through wikilinks
+- Monthly deterministic citation refresh through GitHub Actions
+
+A citation count of zero means that the first citation refresh has not run yet.
+
+### Reading Progress and Timeline
+
+- Unread, Reading, and Done states saved locally in the browser
+- Reading-progress filters and completion bar
+- Chronological timeline beginning with the foundational driving datasets and systems
+- Persistent browsing preferences without an account
+
+## Wiki Contents
+
+The starter vault contains **52 notes**:
+
+- **23 papers, datasets, benchmarks, and systems**
+- **26 concept and glossary notes**
+- **3 navigation and citation-reference notes**
+
+### Perception and Sensor Fusion
+
+| Work | Year | Focus | Source |
+|---|---:|---|---|
+| PointPillars | 2019 | LiDAR 3D detection | [arXiv:1812.05784](https://arxiv.org/abs/1812.05784) |
+| CenterPoint | 2020 | Center-based detection and tracking | [arXiv:2006.11275](https://arxiv.org/abs/2006.11275) |
+| DETR3D | 2021 | Camera-only 3D detection | [arXiv:2110.06922](https://arxiv.org/abs/2110.06922) |
+| BEVFormer | 2022 | Spatial-temporal BEV representation | [arXiv:2203.17270](https://arxiv.org/abs/2203.17270) |
+| BEVFusion | 2022 | Camera-LiDAR BEV fusion | [arXiv:2205.13542](https://arxiv.org/abs/2205.13542) |
+| SurroundOcc | 2023 | Multi-camera semantic occupancy | [arXiv:2303.09551](https://arxiv.org/abs/2303.09551) |
+
+### Prediction and Planning
+
+| Work | Year | Focus | Source |
+|---|---:|---|---|
+| Wayformer | 2022 | Motion forecasting with attention | [arXiv:2207.05844](https://arxiv.org/abs/2207.05844) |
+| Motion Transformer | 2022 | Multimodal motion prediction | [arXiv:2209.13508](https://arxiv.org/abs/2209.13508) |
+| GameFormer | 2023 | Interaction-aware joint prediction | [arXiv:2303.05760](https://arxiv.org/abs/2303.05760) |
+| PDM | 2023 | Closed-loop trajectory planning | [arXiv:2306.07962](https://arxiv.org/abs/2306.07962) |
+
+### End-to-End Driving
+
+| Work | Year | Focus | Source |
+|---|---:|---|---|
+| ChauffeurNet | 2018 | Imitation with synthesized perturbations | [arXiv:1812.03079](https://arxiv.org/abs/1812.03079) |
+| Learning from All Vehicles | 2022 | Multi-vehicle expert supervision | [arXiv:2203.11934](https://arxiv.org/abs/2203.11934) |
+| UniAD | 2022 | Planning-oriented unified driving | [arXiv:2212.10156](https://arxiv.org/abs/2212.10156) |
+| VAD | 2023 | Vectorized end-to-end driving | [arXiv:2303.12077](https://arxiv.org/abs/2303.12077) |
+
+### Simulation, Datasets, and Benchmarks
+
+| Work | Year | Focus | Source |
+|---|---:|---|---|
+| CARLA | 2017 | Open urban driving simulator | [arXiv:1711.03938](https://arxiv.org/abs/1711.03938) |
+| nuScenes | 2019 | Multimodal driving dataset | [arXiv:1903.11027](https://arxiv.org/abs/1903.11027) |
+| Waymo Open Dataset | 2019 | Large-scale camera-LiDAR dataset | [arXiv:1912.04838](https://arxiv.org/abs/1912.04838) |
+| nuPlan | 2021 | Closed-loop planning benchmark | [arXiv:2106.11810](https://arxiv.org/abs/2106.11810) |
+| NAVSIM | 2024 | Non-reactive pseudo-closed-loop evaluation | [arXiv:2406.15349](https://arxiv.org/abs/2406.15349) |
+
+### World Models and Language-Based Driving
+
+| Work | Year | Focus | Source |
+|---|---:|---|---|
+| GAIA-1 | 2023 | Generative driving world model | [arXiv:2309.17080](https://arxiv.org/abs/2309.17080) |
+| DriveDreamer | 2023 | Controllable driving-video generation | [arXiv:2309.09777](https://arxiv.org/abs/2309.09777) |
+| DriveLM | 2023 | Graph-structured driving reasoning | [arXiv:2312.14150](https://arxiv.org/abs/2312.14150) |
+| EMMA | 2024 | End-to-end multimodal driving model | [arXiv:2410.23262](https://arxiv.org/abs/2410.23262) |
+
+### Concept Glossary
+
+Concept notes cover:
+
+- **Geometry:** coordinate frames, camera geometry, calibration, ego motion
+- **Perception:** 3D detection, BEV, LiDAR, occupancy, sensor and temporal fusion
+- **Prediction:** tracking, trajectory prediction, multimodal prediction
+- **Planning:** trajectory planning, vehicle dynamics, collision rate
+- **Evaluation:** open-loop and closed-loop evaluation, scenario generation, simulation-to-reality gap
+- **Learning:** imitation learning, covariate shift, end-to-end driving
+- **Emerging systems:** world models and vision-language-action models
+
+## Reading Paths
+
+`wiki/Home.md` provides guided paths for:
+
+1. Modern BEV perception
+2. Prediction and planning
+3. End-to-end driving
+4. World models and language-based driving
+5. Datasets and evaluation
+
+Each path connects concepts to the papers and systems that use them.
+
+## Repository Structure
 
 ```text
 my-autonomous-driving-wiki/
-├── wiki/                    # Obsidian-compatible Markdown vault
-│   ├── Home.md              # Concept map and reading paths
-│   ├── 000 Index.md         # Full content index
-│   ├── Citation Map.md      # Sources and citation conventions
-│   └── *.md                 # Papers, concepts, datasets, and systems
-├── raw/                     # Source PDFs, normally gitignored
-├── docs/                    # Static website and generated JSON
-├── build.py                 # Markdown → searchable site data
-├── build_wiki.py            # PDF → structured note using Claude
-├── agent.py                 # Research discovery and citation maintenance
-├── tests/                   # Python and JavaScript validation
-└── .github/workflows/       # Test, deploy, and monthly citation jobs
+├── wiki/                          # Obsidian-compatible Markdown vault
+│   ├── Home.md                    # Concept map and reading paths
+│   ├── 000 Index.md               # Full content index
+│   ├── Citation Map.md            # Source links and citation conventions
+│   └── *.md                       # Papers, concepts, datasets, and systems
+├── raw/                           # Local source PDFs; gitignored
+├── docs/                          # Static website
+│   ├── index.html                 # Browse, search, compare, citations
+│   ├── graph.html                 # D3 knowledge graph
+│   ├── note.html                  # Permanent article pages
+│   ├── notes.json                 # Generated structured note data
+│   └── meta.json                  # Generated update metadata
+├── build.py                       # Markdown → docs/notes.json compiler
+├── build_wiki.py                  # PDF → note using Claude
+├── agent.py                       # Research and citation agent
+├── agent_log.json                 # Agent activity log
+├── requirements.txt               # Python dependencies
+├── tests/                         # Python and JavaScript tests
+├── skills/wiki-agent/             # Wiki maintenance skill
+├── .claude/commands/              # Agent slash commands
+├── .github/workflows/             # Validation, deployment, citations
+└── README.md
 ```
 
-## Run locally
+## Content Workflow
 
-Python 3.10+ and Node.js are recommended.
-
-```bash
-python3 -m pip install -r requirements.txt
-python3 build.py
-python3 -m http.server 8000
+```text
+Source PDFs in raw/
+      ↓
+build_wiki.py — Claude extracts and summarizes
+      ↓
+wiki/*.md — structured, cross-linked notes
+      ↓
+Human verification of sources, links, and reported results
+      ↓
+build.py — Markdown → docs/notes.json
+      ↓
+Python and JavaScript validation
+      ↓
+GitHub Actions → gh-pages branch
+      ↓
+GitHub Pages live demo
 ```
 
-Open:
+## Note Format
 
-- `http://localhost:8000/docs/index.html` — browse and search
-- `http://localhost:8000/docs/graph.html` — knowledge graph
-- `http://localhost:8000/docs/note.html?id=UniAD` — permanent article URL
-
-`build.py` needs only `pyyaml` and `markdown`. The LLM-powered ingestion scripts additionally need `anthropic` and `pymupdf`.
-
-## Validate
-
-```bash
-python3 -m unittest discover -s tests -v
-node --test tests/*.test.mjs
-python3 build.py
-git diff --exit-code
-```
-
-The build warns about unresolved wikilinks. GitHub Actions runs validation before deployment.
-
-## Note format
-
-Papers use YAML frontmatter followed by an intuition-first explanation:
+Paper metadata supports driving-specific search and comparison:
 
 ```yaml
 ---
@@ -101,69 +224,231 @@ tldr: "A planning-oriented architecture connecting perception, prediction, occup
 ---
 ```
 
-Supported `note_type` values are `paper`, `concept`, `dataset`, `benchmark`, `simulator`, `system`, `reference`, and `navigation`.
+Supported note types:
 
-Paper sections cover the driving problem, inputs and outputs, architecture intuition, mechanism, training and evaluation, reported results, limitations, and related concepts. Use `[[Wikilinks]]` that exactly match another note's filename.
+- `paper`
+- `concept`
+- `dataset`
+- `benchmark`
+- `simulator`
+- `system`
+- `reference`
+- `navigation`
 
-## Add a paper manually
+Each paper note covers the driving problem, inputs and outputs, architecture intuition, mechanism, training and evaluation, reported results, limitations, and related concepts. Starter notes link to the original paper for exact benchmark tables rather than copying results without their experimental context.
 
-1. Download the source PDF into `raw/`.
-2. Run `python3 build_wiki.py` to generate a note with Claude.
-3. Verify its title, arXiv ID, links, claims, and every benchmark number against the paper.
-4. Add useful links from `wiki/Home.md` or `wiki/000 Index.md`.
-5. Run `python3 build.py` and inspect the note in the local site.
+## Setup
 
-To process one PDF:
+Python 3.10+ and Node.js 20+ are recommended.
 
 ```bash
-python3 build_wiki.py UniAD.pdf
+python3 -m pip install -r requirements.txt
+python3 build.py
 ```
 
-Credentials are optional for building the static site but required for LLM ingestion:
+`build.py` requires only PyYAML and Markdown. The optional LLM-powered ingestion scripts also require Anthropic and PyMuPDF.
+
+### Credentials and Repository Safety
+
+Credentials are required only for LLM-powered ingestion. They are not needed to build, test, browse, or deploy the static site.
 
 ```bash
 cp .env.example .env
-# Fill in your own values; never commit .env.
+# Enter your own local values in .env.
 ```
 
-## Research agent
+Security rules:
+
+- Never commit `.env`, API keys, GitHub PATs, passwords, or tokens.
+- `.env` is gitignored; `.env.example` contains placeholders only.
+- Do not place credentials in Git remote URLs, workflow files, notes, logs, or screenshots.
+- Use a local credential manager or GitHub CLI for Git authentication.
+- GitHub Actions should use its built-in `${{ secrets.GITHUB_TOKEN }}` or explicitly configured repository secrets.
+- If a credential is exposed, revoke or rotate it immediately.
+
+## Run Locally
+
+```bash
+python3 -m http.server 8000
+```
+
+Open:
+
+- **Browse:** http://localhost:8000/docs/index.html
+- **Knowledge graph:** http://localhost:8000/docs/graph.html
+- **Example article:** http://localhost:8000/docs/note.html?id=UniAD
+
+Serve through HTTP instead of opening the HTML files directly so the browser can fetch `notes.json` without local-file CORS restrictions.
+
+## Validation
+
+```bash
+python3 -m unittest discover -s tests -v
+node --test tests/browse_state.test.mjs tests/ui_controls.test.mjs tests/note_page.test.mjs tests/graph_controls.test.mjs
+python3 build.py
+git diff --exit-code
+```
+
+The build warns about unresolved wikilinks. GitHub Actions runs the same validation before deployment.
+
+## How to Add a New Paper
+
+1. Download the source PDF into `raw/`.
+2. Run the note converter:
+
+   ```bash
+   python3 build_wiki.py UniAD.pdf
+   ```
+
+3. Verify the title, arXiv ID, authors, claims, repositories, and benchmark numbers against the source.
+4. Add relevant wikilinks and update `wiki/Home.md` or `wiki/000 Index.md` when appropriate.
+5. Rebuild and validate:
+
+   ```bash
+   python3 build.py
+   python3 -m unittest discover -s tests -v
+   node --test tests/*.test.mjs
+   ```
+
+6. Review the generated note in the local site before committing.
+
+## Agentic Ingestion
+
+### Topic Search
 
 ```bash
 python3 agent.py topic "occupancy prediction"
+```
+
+Searches arXiv, GitHub, and blogs for a requested topic. Candidates must score at least 7/10 for relevance.
+
+### Daily Monitor
+
+```bash
 python3 agent.py daily
+```
+
+Sweeps recent arXiv papers and watched GitHub repositories.
+
+### Citation Tracking
+
+```bash
 python3 agent.py citations
+```
+
+Finds highly cited work citing selected foundational driving papers.
+
+### Conference Review
+
+```bash
 python3 agent.py conference
+```
+
+Produces a report-only candidate list from CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, ICRA, IROS, RSS, CoRL, IV, and ITSC.
+
+### Update Citation Counts
+
+```bash
 python3 agent.py update-citations
+```
+
+Deterministically refreshes Semantic Scholar citation counts without an LLM. The monthly workflow runs this command automatically.
+
+### Audit Citation Metadata
+
+```bash
 python3 agent.py audit-citations
 ```
 
-The relevance filter favors direct autonomous-driving contributions, recognized driving benchmarks, reusable methods, closed-loop evaluation, and public code or data. Content scoring below 7/10 is skipped.
+Checks cited-paper arXiv IDs and titles for mismatches. This mode is report-only.
 
-Discovery covers `cs.CV`, `cs.RO`, `cs.AI`, and `cs.LG`, plus CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, ICRA, IROS, RSS, CoRL, IV, and ITSC.
+### Git Safety
 
-LLM-driven modes create local commits only after adding content. Use `--dry-run` to preview, `--no-push` to retain the default local-only behavior, or `--push` only when you explicitly want to publish. Citation updates run monthly through GitHub Actions.
-
-## Publish as a new GitHub repository
-
-Create an **empty** GitHub repository named `my-autonomous-driving-wiki` without a README, license, or `.gitignore`. Then run from this directory:
+LLM-driven modes commit locally only after adding content:
 
 ```bash
-git add .
-git commit -m "Initial autonomous driving research wiki"
-git remote add origin https://github.com/YOUR_USERNAME/my-autonomous-driving-wiki.git
-git push -u origin main
+python3 agent.py daily --dry-run   # Preview without writes
+python3 agent.py daily --no-push   # Local commit only
+python3 agent.py daily --push      # Explicitly publish
 ```
 
-In GitHub, open **Settings → Pages** and select **GitHub Actions** as the source. The deployment workflow publishes `docs/` after validation passes.
+Review generated content and commits before publishing.
 
-## Technology
+## Sources Monitored
 
-- Obsidian-compatible Markdown and YAML
-- Python Markdown and PyYAML
-- Vanilla HTML, CSS, and JavaScript
-- D3.js and KaTeX
-- Claude API for optional note generation and discovery
-- arXiv and Semantic Scholar APIs
-- GitHub Pages and GitHub Actions
+| Source | Coverage | Access |
+|---|---|---|
+| arXiv | `cs.CV`, `cs.RO`, `cs.AI`, `cs.LG` | Free API |
+| Semantic Scholar | Citation counts and citing papers | Free API |
+| GitHub | UniAD, DriveLM, CARLA, nuScenes, Waymo, related projects | Free API |
+| Research blogs | Waymo, Wayve, Waabi, NVIDIA | Web fetch |
+| Conferences | Vision, robotics, ML, and intelligent-vehicle venues | arXiv metadata |
 
-Wiki notes are original research summaries for education. Papers remain linked to their original sources.
+## GitHub Pages Configuration
+
+This repository's deployment workflow uses `peaceiris/actions-gh-pages` to publish `docs/` into the **`gh-pages` branch**. Configure Pages to serve that branch.
+
+### First-Time Setup
+
+1. Open the repository on GitHub.
+2. Select **Actions**.
+3. If GitHub displays an enable-workflows prompt, enable Actions.
+4. Open the latest **Build and Deploy** workflow run and wait for both validation and deployment to succeed.
+5. Confirm that the repository now has a **`gh-pages`** branch.
+6. Open **Settings → Pages**.
+7. Under **Build and deployment → Source**, select **Deploy from a branch**.
+8. Under **Branch**, select:
+   - **Branch:** `gh-pages`
+   - **Folder:** `/(root)`
+9. Select **Save**.
+10. Wait for the Pages deployment to finish, then open:
+
+    https://muhammadsaqlainaslam.github.io/my-autonomous-driving-wiki/
+
+### If Nothing Is Showing
+
+Check these items in order:
+
+1. **No `gh-pages` branch:** the Build and Deploy workflow has not completed successfully. Open **Actions**, inspect the failed step, and rerun it after fixing the failure.
+2. **Pages source is blank:** select **Deploy from a branch**, then `gh-pages` and `/(root)`, and save.
+3. **Wrong branch selected:** select `gh-pages`, not `main`. The `main` branch stores source files; `gh-pages` contains the published site.
+4. **Wrong folder selected:** use `/(root)`, not `/docs`. The workflow already copies the contents of `docs/` into the root of `gh-pages`.
+5. **Deployment still running:** wait for the green Pages deployment status in **Actions** or **Environments → github-pages**.
+6. **404 immediately after setup:** wait a few minutes, then hard-refresh the exact live-demo URL.
+7. **Private repository:** confirm that your GitHub plan supports Pages for private repositories. With GitHub Free, use a public repository.
+8. **Actions disabled or restricted:** open **Settings → Actions → General**, enable Actions, and allow the workflows used by this repository.
+
+### Future Deployments
+
+Every push to `main` runs validation and republishes `docs/` to `gh-pages`. The Pages source only needs to be configured once.
+
+## Tech Stack
+
+| Component | Tool |
+|---|---|
+| Knowledge base | Obsidian-compatible Markdown and YAML |
+| Static-site compiler | Python, Python Markdown, PyYAML |
+| Frontend | Vanilla HTML, CSS, JavaScript |
+| Knowledge graph | D3.js v7 |
+| Mathematics | KaTeX |
+| Note generation | Claude API |
+| PDF extraction | PyMuPDF |
+| Discovery | arXiv, GitHub, research blogs |
+| Citation data | Semantic Scholar |
+| Validation | Python unittest and Node.js test runner |
+| Hosting | GitHub Pages |
+| Automation | GitHub Actions |
+
+## Institute
+
+Designed by the [Artificial Intelligence Research Center, Hon Hai Research Institute](https://hhri.foxconn.com/en).
+
+Wiki notes are original research summaries for research and educational purposes. Papers and datasets remain linked to their original sources.
+
+## Author
+
+**Muhammad Saqlain Aslam**
+
+- GitHub: https://github.com/MuhammadSaqlainAslam
+- Repository: https://github.com/MuhammadSaqlainAslam/my-autonomous-driving-wiki
+- Live Demo: https://muhammadsaqlainaslam.github.io/my-autonomous-driving-wiki/

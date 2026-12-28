@@ -321,10 +321,16 @@ def render_readme_stats(readme, notes):
             )
 
     lines = []
+    citation_table = False
     for line in readme.splitlines():
+        if not line.startswith("|"):
+            citation_table = False
+        cells = line.split("|")
+        is_separator = len(cells) > 3 and re.fullmatch(r"\s*:?-+:?\s*", cells[3])
+        if line.startswith("|") and len(cells) > 3 and "arxiv.org/abs/" not in line and not is_separator:
+            citation_table = "citation" in cells[3].lower()
         match = re.search(r"arxiv\.org/abs/(\d{4}\.\d{4,5})", line)
-        if line.startswith("|") and match and match.group(1) in citations_by_arxiv:
-            cells = line.split("|")
+        if citation_table and match and match.group(1) in citations_by_arxiv:
             count = citations_by_arxiv[match.group(1)]
             curated = " (curated)" if "(curated)" in cells[3] else ""
             cells[3] = f" ~{count:,}{curated} " if count > 0 or curated else " — "
