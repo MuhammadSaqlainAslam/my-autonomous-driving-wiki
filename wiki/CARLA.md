@@ -9,6 +9,7 @@ theme: simulation
 task: "open urban driving simulator"
 modalities: [camera, lidar, semantic-state]
 datasets: [CARLA]
+eval_protocol: closed-loop
 tags: [simulation, autonomous-driving]
 citation_count: 0
 tldr: "Provide an open-source urban simulator with sensor suites, maps, traffic, weather, and programmatic scenario control."

@@ -9,6 +9,7 @@ theme: datasets-benchmarks
 task: "closed-loop planning dataset and benchmark"
 modalities: [lidar, camera, hd-map, agent-tracks]
 datasets: [nuPlan]
+eval_protocol: both
 tags: [datasets-benchmarks, autonomous-driving]
 citation_count: 0
 tldr: "Provide a large real-world planning dataset together with a simulation framework for open-loop and closed-loop evaluation."

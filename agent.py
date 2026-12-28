@@ -939,6 +939,47 @@ def audit_cited_by_details() -> dict:
     }
 
 
+def extract_results_mode(only: str = None, dry_run: bool = False) -> dict:
+    """Fill `results:` frontmatter for paper notes from their arXiv PDFs."""
+    import yaml
+    import results_extractor as rx
+    try:
+        import fitz  # PyMuPDF
+    except ImportError:
+        return {"mode": "extract-results", "topic": None, "added": [], "skipped": [],
+                "message": "pymupdf is required (pip install pymupdf)",
+                "timestamp": datetime.now().isoformat()}
+    added, skipped = [], []
+    for note in sorted(WIKI.glob("*.md")):
+        if only and note.stem.lower() != only.lower():
+            continue
+        m = re.match(r"^---\n(.*?)\n---\n", note.read_text(encoding="utf-8"), re.S)
+        meta = (yaml.safe_load(m.group(1)) or {}) if m else {}
+        arxiv_id = str(meta.get("arxiv") or "").strip()
+        if not arxiv_id or meta.get("results"):
+            continue
+        pdf = download_pdf(arxiv_id, f"{note.stem.replace(' ', '_')}.pdf")
+        if pdf["status"] == "error":
+            skipped.append(f"{note.stem}: download failed ({pdf['error']})")
+            continue
+        with fitz.open(pdf["path"]) as doc:
+            text = "\n".join(page.get_text() for page in doc)
+        resp = get_client().messages.create(
+            model=_MODEL, max_tokens=2000,
+            messages=[{"role": "user", "content": rx.PROMPT + text[:60_000]}],
+        )
+        raw = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
+        kept, rejected = rx.verify_candidates(rx.parse_candidates(raw), text)
+        for cand, why in rejected:
+            skipped.append(f"{note.stem}: dropped {cand.get('metric', '?')} ({why})")
+        if kept and not dry_run and rx.write_results(note, kept):
+            added.append(f"{note.stem}: {len(kept)} verified result(s)")
+        elif kept:
+            added.append(f"{note.stem}: {len(kept)} verified result(s) (dry-run)")
+    return {"mode": "extract-results", "topic": only, "added": added, "skipped": skipped,
+            "timestamp": datetime.now().isoformat()}
+
+
 # ── Main agent loop ────────────────────────────────────────────────────────
 
 def run_agent(mode: str = "daily", topic: str = None, min_citations: int = 100,
@@ -990,6 +1031,10 @@ def run_agent(mode: str = "daily", topic: str = None, min_citations: int = 100,
         return {"mode": mode, "topic": None, "added": [], "skipped": [],
                 "message": message, "flagged_count": len(audit["flagged"]),
                 "timestamp": datetime.now().isoformat()}
+
+    # Hybrid mode: LLM proposes results, code verifies each quote against the paper.
+    if mode == "extract-results":
+        return extract_results_mode(topic, dry_run=dry_run)
 
     if mode == "conference":
         _conference_candidates.clear()

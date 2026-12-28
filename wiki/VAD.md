@@ -9,6 +9,7 @@ theme: end-to-end-driving
 task: "vectorized end-to-end driving"
 modalities: [camera]
 datasets: [nuScenes]
+eval_protocol: open-loop
 tags: [end-to-end-driving, autonomous-driving]
 citation_count: 0
 tldr: "Represent agents and map elements as vectors and use their interactions to constrain and guide ego trajectory planning."

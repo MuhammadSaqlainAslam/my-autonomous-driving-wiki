@@ -37,6 +37,7 @@ test('reset view clears UI state without erasing reading history', () => {
   let query = 'delta', sortBy = 'year', activeTab = 'timeline';
   let progressFilter = 'done', ceQuery = 'perception', ceSelectedId = 'UniAD';
   let ceIncludeUncited = true, searchHighlightMode = true, currentSearchMode = 'fulltext';
+  let facets = {modality: 'lidar', dataset: 'nuScenes', theme: 'perception', protocol: 'open-loop', task: 'x', codeOnly: true};
   const activeTags = new Set(['perception']);
   const compareSet = new Set(['UniAD']);
   const readProgress = {UniAD: 'done'};
@@ -62,6 +63,7 @@ test('reset view clears UI state without erasing reading history', () => {
   assert.equal(currentSearchMode, 'concepts');
   assert.equal(searchEl.value, '');
   assert.equal(activeTags.size, 0);
+  assert.deepEqual(facets, {modality: '', dataset: '', theme: '', protocol: '', task: '', codeOnly: false});
   assert.equal(compareSet.size, 0);
   assert.equal(searchHighlightMode, false);
   assert.equal(readProgress.UniAD, 'done');
@@ -98,4 +100,21 @@ test('Citation Explorer can include uncited papers', () => {
   listeners.change({target: elements['ce-include-uncited']});
   assert.deepEqual(listSizes, [1, 2]);
   assert.match(ceLeft.innerHTML, /All paper notes, including papers without citation data/);
+});
+
+test('driving facets combine with AND semantics', () => {
+  let facets = {modality: '', dataset: '', theme: '', protocol: '', task: '', codeOnly: false};
+  const matchesFacets = eval(`${source('matchesFacets', 'n')}\nmatchesFacets`);
+  const uniad = {modalities: ['camera'], datasets: ['nuScenes'], theme: 'end-to-end-driving',
+    task: 'planning', eval_protocol: 'open-loop', code: 'https://github.com/OpenDriveLab/UniAD'};
+  const pp = {modalities: ['lidar'], datasets: ['nuScenes'], theme: 'perception', task: 'det', code: ''};
+  assert.ok(matchesFacets(uniad) && matchesFacets(pp));
+  facets = {...facets, dataset: 'nuScenes', modality: 'camera'};
+  assert.ok(matchesFacets(uniad));
+  assert.ok(!matchesFacets(pp));
+  facets = {...facets, modality: '', codeOnly: true};
+  assert.ok(matchesFacets(uniad));
+  assert.ok(!matchesFacets(pp));
+  facets = {...facets, codeOnly: false, protocol: 'closed-loop'};
+  assert.ok(!matchesFacets(uniad));
 });

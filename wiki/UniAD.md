@@ -9,6 +9,7 @@ theme: end-to-end-driving
 task: "planning-oriented unified autonomous driving"
 modalities: [camera]
 datasets: [nuScenes]
+eval_protocol: open-loop
 tags: [end-to-end-driving, autonomous-driving]
 citation_count: 0
 tldr: "Coordinate tracking, mapping, motion forecasting, occupancy, and planning through shared query-based representations with planning as the final objective."

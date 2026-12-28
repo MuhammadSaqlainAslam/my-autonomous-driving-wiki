@@ -70,6 +70,51 @@ class BuildTestCase(unittest.TestCase):
         committed = json.loads((ROOT / "docs" / "notes.json").read_text(encoding="utf-8"))
         self.assertEqual(fresh, committed)
 
+    def test_results_validation_drops_malformed_entries(self):
+        raw = [
+            {"benchmark": "nuScenes", "split": "val", "metric": "NDS", "value": "0.569"},
+            {"benchmark": "nuScenes", "metric": "mAP", "value": "n/a"},
+            {"metric": "L2", "value": 1.0},
+            {"benchmark": "nuScenes", "metric": "L2", "value": 1.0, "direction": "smaller"},
+            "bad",
+        ]
+        rows, warnings = build.normalize_results(raw, "X")
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["value"], 0.569)
+        self.assertEqual(rows[0]["direction"], "higher")
+        self.assertEqual(len(warnings), 4)
+        self.assertEqual(build.normalize_results(None, "X"), ([], []))
+
+
+class ResultsExtractorTestCase(unittest.TestCase):
+    PAPER = "Table 1. Our method reaches an NDS of 56.9 on the nuScenes val set."
+
+    def test_only_quoted_numbers_survive(self):
+        import results_extractor as rx
+        good = {"benchmark": "nuScenes", "split": "val", "metric": "NDS", "value_text": "56.9",
+                "direction": "higher", "evidence": "reaches an NDS of 56.9 on the nuScenes val set"}
+        invented = {**good, "value_text": "60.1", "evidence": "reaches an NDS of 60.1 on the nuScenes val set"}
+        wrong_quote = {**good, "evidence": "NDS of 56.9 on the Waymo test set"}
+        kept, rejected = rx.verify_candidates([good, invented, wrong_quote], self.PAPER)
+        self.assertEqual([r["value"] for r in kept], [56.9])
+        self.assertEqual(len(rejected), 2)
+
+    def test_write_results_inserts_frontmatter_once(self):
+        import results_extractor as rx
+        rows = [{"benchmark": "nuScenes", "split": "val", "metric": "L2", "value": 1.03,
+                 "direction": "lower", "protocol": "open-loop", "backbone": "", "source": "x"}]
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "N.md"
+            p.write_text("---\ntitle: N\n---\nbody\n", encoding="utf-8")
+            self.assertTrue(rx.write_results(p, rows))
+            self.assertFalse(rx.write_results(p, rows))
+            text = p.read_text(encoding="utf-8")
+            self.assertIn("eval_protocol: open-loop", text)
+            self.assertTrue(text.endswith("---\nbody\n"))
+            import yaml
+            fm = yaml.safe_load(text.split("---\n")[1])
+            self.assertEqual(fm["results"][0]["value"], 1.03)
+
 
 if __name__ == "__main__":
     unittest.main()

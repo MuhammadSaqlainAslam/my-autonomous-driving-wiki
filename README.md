@@ -76,6 +76,14 @@ Select two or three papers to compare:
 
 A citation count of zero means that the first citation refresh has not run yet.
 
+### Benchmark Leaderboard and Driving Filters
+
+- `leaderboard.html` ranks reported results per benchmark, split, metric and protocol, respecting whether higher or lower is better
+- Optional note frontmatter feeds it: `eval_protocol: open-loop|closed-loop|both` and a `results:` list
+  (`benchmark`, `split`, `metric`, `value`, `direction`, `protocol`, `backbone`); `build.py` validates entries, drops malformed ones, and writes `docs/results.json`
+- `python3 agent.py extract-results [Note Title]` proposes results from each paper's PDF, then keeps a row only if its quoted evidence appears verbatim in the paper and contains the number
+- Browse view adds facet filters for modality, dataset, theme, task, evaluation protocol, and public code
+
 ### Reading Progress and Timeline
 
 - Unread, Reading, and Done states saved locally in the browser

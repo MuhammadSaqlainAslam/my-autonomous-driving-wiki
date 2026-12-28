@@ -293,6 +293,54 @@ def infer_note_type(meta, note_id=""):
     return "reference"
 
 
+EVAL_PROTOCOLS = {"open-loop", "closed-loop", "both", "offline", "none"}
+RESULT_DIRECTIONS = {"higher", "lower"}
+
+
+def normalize_results(raw, note_id=""):
+    """Validate the `results:` frontmatter list.
+
+    Each entry needs benchmark, metric and a numeric value. Malformed entries
+    are dropped (with a warning) so the leaderboard never shows made-up or
+    half-parsed numbers. Returns (rows, warnings).
+    """
+    rows, warnings = [], []
+    if raw in (None, "", []):
+        return rows, warnings
+    if not isinstance(raw, list):
+        return rows, [f"{note_id}: results must be a list"]
+    for i, item in enumerate(raw):
+        if not isinstance(item, dict):
+            warnings.append(f"{note_id}: results[{i}] is not a mapping")
+            continue
+        benchmark = str(item.get("benchmark", "")).strip()
+        metric = str(item.get("metric", "")).strip()
+        try:
+            value = float(item.get("value"))
+        except (TypeError, ValueError):
+            warnings.append(f"{note_id}: results[{i}] value is not numeric")
+            continue
+        if not benchmark or not metric:
+            warnings.append(f"{note_id}: results[{i}] needs benchmark and metric")
+            continue
+        direction = str(item.get("direction", "higher")).strip().lower()
+        if direction not in RESULT_DIRECTIONS:
+            warnings.append(f"{note_id}: results[{i}] direction must be higher|lower")
+            continue
+        rows.append({
+            "benchmark": benchmark,
+            "split": str(item.get("split", "")).strip(),
+            "metric": metric,
+            "value": value,
+            "unit": str(item.get("unit", "")).strip(),
+            "direction": direction,
+            "protocol": str(item.get("protocol", "")).strip().lower(),
+            "backbone": str(item.get("backbone", "")).strip(),
+            "source": str(item.get("source", "")).strip(),
+        })
+    return rows, warnings
+
+
 def render_readme_stats(readme, notes):
     glossary_count = sum("glossary" in n["tags"] for n in notes)
     research_count = len(notes) - glossary_count
@@ -419,6 +467,13 @@ def build(update_readme=True):
                                  .replace('&#39;', "'").replace('&nbsp;', ' ')
         search_text = re.sub(r'\s+', ' ', search_text).strip().lower()
 
+        results, result_warnings = normalize_results(meta.get("results"), file_id(path))
+        for w in result_warnings:
+            print(f"  ⚠️  {w}")
+        eval_protocol = str(meta.get("eval_protocol", "")).strip().lower()
+        if eval_protocol not in EVAL_PROTOCOLS:
+            eval_protocol = ""
+
         notes.append({
             "id": file_id(path),
             "title": meta.get("title") or path.stem,
@@ -430,6 +485,8 @@ def build(update_readme=True):
             "modalities": meta.get("modalities", []) if isinstance(meta.get("modalities", []), list) else [],
             "datasets": meta.get("datasets", []) if isinstance(meta.get("datasets", []), list) else [],
             "code": str(meta.get("code", "")),
+            "eval_protocol": eval_protocol,
+            "results": results,
             "project": str(meta.get("project", "")),
             "tags": [str(t) for t in tags] if tags else [],
             "year": str(meta.get("year", "")),
@@ -459,6 +516,15 @@ def build(update_readme=True):
     out_path = DOCS_DIR / "notes.json"
     out_path.write_text(json.dumps(notes, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Processed {len(notes)} notes → {out_path}")
+    results_rows = [
+        {"note_id": n["id"], "title": n["title"], "year": n["year"],
+         "venue": n["venue"], "code": n["code"], **r}
+        for n in notes for r in n["results"]
+    ]
+    (DOCS_DIR / "results.json").write_text(
+        json.dumps(results_rows, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+    print(f"Collected {len(results_rows)} benchmark results → {DOCS_DIR / 'results.json'}")
     meta_path = DOCS_DIR / "meta.json"
     meta_path.write_text(
         json.dumps(wiki_metadata(notes), indent=2, ensure_ascii=False), encoding="utf-8"

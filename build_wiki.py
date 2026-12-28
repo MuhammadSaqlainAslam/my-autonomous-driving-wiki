@@ -62,6 +62,8 @@ task: <specific driving task>
 modalities: [<camera, lidar, radar, hd-map, ...>]
 datasets: [<evaluation datasets>]
 code: <public repository URL if printed in the source, else omit>
+eval_protocol: <open-loop|closed-loop|both, only if the paper states it, else omit>
+results: <optional YAML list of the paper's OWN printed headline numbers, each with benchmark, split, metric, value, direction (higher|lower), protocol; omit the whole key if unsure, never estimate>
 tags: [<lowercase-hyphenated tags>]
 citation_count: 0
 tldr: <One sentence naming the problem, method, and a reported result when available>

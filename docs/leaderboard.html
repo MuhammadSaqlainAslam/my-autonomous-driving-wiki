@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benchmark Leaderboard — Autonomous Driving Wiki</title>
+  <style>
+    :root, [data-theme="dark"] {
+      --bg:#0d1117; --surface:#161b22; --surface2:#1c232d; --text:#e6edf3;
+      --muted:#8b949e; --border:#30363d; --accent:#a78bfa; --link:#7dd3fc; --good:#34d399;
+    }
+    [data-theme="light"] {
+      --bg:#fff; --surface:#f6f8fa; --surface2:#eef1f4; --text:#1f2328;
+      --muted:#59636e; --border:#d0d7de; --accent:#7c3aed; --link:#0969da; --good:#059669;
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:var(--link); text-decoration:none; } a:hover { text-decoration:underline; }
+    .topbar { position:sticky; top:0; z-index:5; display:flex; align-items:center; gap:18px; padding:12px 24px; background:var(--surface); border-bottom:1px solid var(--border); }
+    .brand { font-weight:650; color:var(--text); white-space:nowrap; }
+    .nav { display:flex; gap:14px; font-size:13px; }
+    .nav a.active { color:var(--text); font-weight:600; }
+    .spacer { flex:1; }
+    .theme-btn { border:1px solid var(--border); background:var(--surface2); color:var(--text); border-radius:7px; padding:6px 10px; cursor:pointer; }
+    main { max-width:1100px; margin:0 auto; padding:32px 24px 70px; }
+    h1 { margin:0 0 6px; font-size:1.6rem; }
+    .lede { color:var(--muted); margin:0 0 22px; max-width:760px; }
+    .controls { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:18px; }
+    .controls label { display:flex; flex-direction:column; font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); gap:4px; }
+    .controls select { min-width:170px; padding:7px 9px; border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:7px; font-size:13px; text-transform:none; letter-spacing:0; font-weight:400; }
+    table { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--border); border-radius:8px; overflow:hidden; }
+    th, td { padding:10px 12px; text-align:left; border-bottom:1px solid var(--border); font-size:14px; }
+    th { background:var(--surface2); color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.05em; }
+    tr:last-child td { border-bottom:0; }
+    td.rank { width:44px; color:var(--muted); }
+    td.value { font-variant-numeric:tabular-nums; font-weight:650; }
+    tr.best td.value { color:var(--good); }
+    .badge { display:inline-flex; padding:2px 8px; border:1px solid var(--border); border-radius:12px; color:var(--muted); font-size:12px; }
+    .empty { padding:36px 28px; background:var(--surface); border:1px dashed var(--border); border-radius:10px; color:var(--muted); }
+    .empty code { background:var(--surface2); padding:2px 6px; border-radius:5px; color:var(--text); }
+    .note { margin-top:14px; color:var(--muted); font-size:13px; }
+    @media (max-width:700px) { .nav { display:none; } table { display:block; overflow-x:auto; } }
+  </style>
+  <script>
+    (function () {
+      const pref = localStorage.getItem('appearance') || 'dark';
+      const eff = pref === 'system' ? (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark') : pref;
+      document.documentElement.dataset.theme = eff;
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">Autonomous Driving Wiki</a>
+    <nav class="nav">
+      <a href="index.html">Browse notes</a>
+      <a href="graph.html">Knowledge graph</a>
+      <a href="leaderboard.html" class="active">Leaderboard</a>
+    </nav>
+    <span class="spacer"></span>
+    <button class="theme-btn" id="theme-toggle" type="button">Theme</button>
+  </header>
+  <main>
+    <h1>Benchmark Leaderboard</h1>
+    <p class="lede">Reported results collected from wiki notes, grouped by benchmark, split and metric.
+      Values come from each paper's own reported numbers; compare entries only within the same
+      benchmark, split and protocol.</p>
+    <div class="controls" id="controls" hidden>
+      <label>Benchmark <select id="f-benchmark"></select></label>
+      <label>Split <select id="f-split"></select></label>
+      <label>Metric <select id="f-metric"></select></label>
+      <label>Protocol <select id="f-protocol"></select></label>
+    </div>
+    <div id="out"></div>
+    <p class="note" id="foot"></p>
+  </main>
+  <script>
+    const esc = v => String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    const out = document.getElementById('out');
+    const sel = id => document.getElementById(id);
+    let rows = [];
+
+    function uniq(list) { return [...new Set(list)].filter(Boolean).sort((a, b) => a.localeCompare(b)); }
+    function fill(el, values, anyLabel) {
+      const prev = el.value;
+      el.innerHTML = (anyLabel ? `<option value="">${anyLabel}</option>` : '') +
+        values.map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join('');
+      if (values.includes(prev) || (anyLabel && prev === '')) el.value = prev;
+    }
+
+    function refresh(changed) {
+      const b = sel('f-benchmark').value;
+      const inBench = rows.filter(r => r.benchmark === b);
+      if (changed === 'benchmark' || !sel('f-split').options.length) {
+        fill(sel('f-split'), uniq(inBench.map(r => r.split)), 'All splits');
+      }
+      const s = sel('f-split').value;
+      const inSplit = inBench.filter(r => !s || r.split === s);
+      if (changed === 'benchmark' || changed === 'split' || !sel('f-metric').options.length) {
+        fill(sel('f-metric'), uniq(inSplit.map(r => r.metric)));
+      }
+      const m = sel('f-metric').value;
+      const inMetric = inSplit.filter(r => r.metric === m);
+      if (changed !== 'protocol') fill(sel('f-protocol'), uniq(inMetric.map(r => r.protocol)), 'All protocols');
+      const p = sel('f-protocol').value;
+      render(inMetric.filter(r => !p || r.protocol === p));
+    }
+
+    function render(list) {
+      if (!list.length) { out.innerHTML = '<div class="empty">No results for this selection.</div>'; return; }
+      const lower = list[0].direction === 'lower';
+      const sorted = [...list].sort((a, c) => lower ? a.value - c.value : c.value - a.value);
+      const unit = sorted[0].unit ? ` (${esc(sorted[0].unit)})` : '';
+      out.innerHTML = `<table><thead><tr>
+          <th>#</th><th>Method</th><th>Value${unit}</th><th>Backbone</th><th>Split</th><th>Protocol</th><th>Year</th><th>Venue</th><th>Code</th>
+        </tr></thead><tbody>` + sorted.map((r, i) => `<tr class="${i === 0 ? 'best' : ''}">
+          <td class="rank">${i + 1}</td>
+          <td><a href="note.html?id=${encodeURIComponent(r.note_id)}">${esc(r.title)}</a></td>
+          <td class="value">${esc(r.value)}</td>
+          <td>${esc(r.backbone || '—')}</td>
+          <td>${esc(r.split || '—')}</td>
+          <td>${r.protocol ? `<span class="badge">${esc(r.protocol)}</span>` : '—'}</td>
+          <td>${esc(r.year || '—')}</td>
+          <td>${esc(r.venue || '—')}</td>
+          <td>${/^https?:\/\//.test(r.code) ? `<a href="${esc(r.code)}" target="_blank" rel="noopener">code ↗</a>` : '—'}</td>
+        </tr>`).join('') + '</tbody></table>';
+      sel('foot').textContent = lower
+        ? 'Lower is better for this metric.' : 'Higher is better for this metric.';
+    }
+
+    async function init() {
+      try { rows = await (await fetch('results.json')).json(); } catch (e) { rows = []; }
+      if (!rows.length) {
+        out.innerHTML = '<div class="empty"><strong>No benchmark results recorded yet.</strong><br>' +
+          'Add a <code>results:</code> list to a note\'s frontmatter (benchmark, split, metric, value, direction) ' +
+          'or run <code>python3 agent.py extract-results</code> to pull them from source papers.</div>';
+        return;
+      }
+      sel('controls').hidden = false;
+      fill(sel('f-benchmark'), uniq(rows.map(r => r.benchmark)));
+      refresh('benchmark');
+      sel('f-benchmark').addEventListener('change', () => refresh('benchmark'));
+      sel('f-split').addEventListener('change', () => refresh('split'));
+      sel('f-metric').addEventListener('change', () => refresh('metric'));
+      sel('f-protocol').addEventListener('change', () => refresh('protocol'));
+    }
+    sel('theme-toggle').addEventListener('click', () => {
+      const cur = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('appearance', cur);
+      document.documentElement.dataset.theme = cur;
+    });
+    init();
+  </script>
+</body>
+</html>
