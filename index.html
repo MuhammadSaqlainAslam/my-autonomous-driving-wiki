@@ -1990,7 +1990,13 @@
       .footer-inner { flex-direction: column; text-align: center; }
       .footer-right { text-align: center; }
     }
-  </style>
+  
+    .facet-bar { display:flex; flex-wrap:wrap; align-items:flex-end; gap:10px; margin:0 0 12px; }
+    .facet { display:flex; flex-direction:column; gap:3px; font-size:10.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+    .facet select { min-width:128px; max-width:190px; padding:5px 7px; border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:7px; font-size:12px; text-transform:none; letter-spacing:0; font-weight:400; }
+    .facet select.on { border-color:var(--accent); }
+    .facet-check { display:flex; align-items:center; gap:6px; padding:6px 8px; border:1px solid var(--border); border-radius:7px; font-size:12px; text-transform:none; letter-spacing:0; font-weight:500; color:var(--text); cursor:pointer; }
+</style>
 </head>
 <body>
 
@@ -2004,6 +2010,7 @@
   <nav class="site-nav">
     <a href="index.html" class="active">Browse notes</a>
     <a href="graph.html">Knowledge graph</a>
+    <a href="leaderboard.html">Leaderboard</a>
   </nav>
 
   <div class="search-wrap">
@@ -2090,6 +2097,7 @@
         All notes — searching titles, tags and summaries
       </p>
 
+      <div class="facet-bar" id="facet-bar" aria-label="Driving filters"></div>
       <div id="result-bar"></div>
       <div id="active-filters"></div>
       <div id="grid">
@@ -2231,6 +2239,7 @@ let byId       = {};
 let byArxiv    = {};
 let query      = '';
 let activeTags = new Set();
+let facets = {modality: '', dataset: '', theme: '', protocol: '', task: '', codeOnly: false};
 let openId     = null;
 let sortBy     = 'title';
 let activeTab  = 'all';
@@ -2532,8 +2541,49 @@ function filteredNotes() {
       if (!n.tags.includes(t)) return false;
     }
     if (progressFilter !== 'all' && getReadStatus(n.id) !== progressFilter) return false;
+    if (!matchesFacets(n)) return false;
     return matchesSearch(n, query);
   });
+}
+
+function matchesFacets(n) {
+  if (facets.modality && !(n.modalities || []).includes(facets.modality)) return false;
+  if (facets.dataset && !(n.datasets || []).includes(facets.dataset)) return false;
+  if (facets.theme && n.theme !== facets.theme) return false;
+  if (facets.task && n.task !== facets.task) return false;
+  if (facets.protocol && n.eval_protocol !== facets.protocol) return false;
+  if (facets.codeOnly && !/^https?:\/\//.test(n.code || '')) return false;
+  return true;
+}
+
+const FACET_DEFS = [
+  {key: 'modality', label: 'Modality', values: n => n.modalities || []},
+  {key: 'dataset',  label: 'Dataset',  values: n => n.datasets || []},
+  {key: 'theme',    label: 'Theme',    values: n => n.theme ? [n.theme] : []},
+  {key: 'task',     label: 'Task',     values: n => n.task ? [n.task] : []},
+  {key: 'protocol', label: 'Evaluation', values: n => n.eval_protocol ? [n.eval_protocol] : []},
+];
+
+function renderFacetBar() {
+  const bar = document.getElementById('facet-bar');
+  if (!bar) return;
+  const parts = [];
+  for (const def of FACET_DEFS) {
+    const values = [...new Set(notes.flatMap(def.values))].sort((a, b) => a.localeCompare(b));
+    if (!values.length) continue;
+    const opts = values.map(v =>
+      `<option value="${escAttr(v)}"${facets[def.key] === v ? ' selected' : ''}>${escHtml(v)}</option>`).join('');
+    parts.push(`<label class="facet">${def.label}<select data-facet="${def.key}"${facets[def.key] ? ' class="on"' : ''}>` +
+      `<option value="">Any</option>${opts}</select></label>`);
+  }
+  if (notes.some(n => /^https?:\/\//.test(n.code || ''))) {
+    parts.push(`<label class="facet-check"><input type="checkbox" data-facet="codeOnly"${facets.codeOnly ? ' checked' : ''}> Has public code</label>`);
+  }
+  bar.innerHTML = parts.join('');
+  bar.querySelectorAll('[data-facet]').forEach(el => el.addEventListener('change', () => {
+    facets[el.dataset.facet] = el.type === 'checkbox' ? el.checked : el.value;
+    render();
+  }));
 }
 
 function sortedNotes(arr) {
@@ -3168,6 +3218,8 @@ function render() {
   agentWrap.classList.toggle('show',    activeTab === 'agent');
   progressSection.classList.toggle('show',
     activeTab !== 'top-cited' && activeTab !== 'agent');
+
+  if (isBrowse) renderFacetBar();
 
   if (activeTab === 'top-cited') {
     renderTopCited();
@@ -3905,6 +3957,7 @@ function clearTags() {
 function resetView() {
   query = '';
   activeTags.clear();
+  facets = {modality: '', dataset: '', theme: '', protocol: '', task: '', codeOnly: false};
   progressFilter = 'all';
   sortBy = 'title';
   activeTab = 'all';
