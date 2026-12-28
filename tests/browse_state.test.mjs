@@ -4,6 +4,7 @@ import test from 'node:test';
 
 const html = fs.readFileSync(new URL('../docs/index.html', import.meta.url), 'utf8');
 const saveSource = html.match(/function saveBrowseState\(\) \{[\s\S]*?\n\}/)[0];
+const restoreSource = html.match(/function restoreViewFromUrl\(\) \{[\s\S]*?\n\}/)[0];
 const initSource = html.match(/async function init\(\) \{[\s\S]*?\n\}/)[0]
   .replace('async function init()', 'async function restoreInit()');
 
@@ -23,7 +24,11 @@ function createHarness(savedState) {
   const headerCount = {textContent: ''};
   const byId = {}, byArxiv = {};
   let notes = [], query = '', sortBy = 'title', activeTab = 'all';
+  let facets = {modality: '', dataset: '', theme: '', protocol: '', task: '', codeOnly: false};
+  let activeTags = new Set();
   let currentSearchMode = 'concepts', renders = 0;
+  const location = {href: 'https://example.test/index.html'};
+  const history = {replaceState() {}};
   const document = {querySelectorAll: selector => selector === '.tab-btn' ? tabs : []};
   const fetch = async () => ({
     json: async () => [{id: 'Note', title: 'Note', tags: [], arxiv: ''}],
@@ -31,6 +36,7 @@ function createHarness(savedState) {
 
   function saveAndInit() {
     const saveBrowseState = eval(`${saveSource}\nsaveBrowseState`);
+    const restoreViewFromUrl = eval(`${restoreSource}\nrestoreViewFromUrl`);
     function setSearchMode(mode) { currentSearchMode = mode; saveBrowseState(); }
     function updateSearchClearBtn() {}
     function updateSearchModeLabels() {}

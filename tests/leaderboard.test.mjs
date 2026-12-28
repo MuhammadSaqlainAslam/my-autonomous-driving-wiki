@@ -33,6 +33,8 @@ test('leaderboard refuses mixed ranking directions', () => {
 
 test('leaderboard exposes unit and evidence controls', () => {
   assert.match(html, /id="f-unit"/);
-  assert.match(html, /title="\$\{esc\(r\.evidence/);
-  assert.match(html, /Ratios are normalized/);
+  assert.match(html, /class="evidence-details"/);
+  assert.match(html, /class="copy-evidence"/);
+  assert.match(html, /class="mobile-nav"/);
+  assert.match(html, /Expand Evidence for the source quotation/);
 });

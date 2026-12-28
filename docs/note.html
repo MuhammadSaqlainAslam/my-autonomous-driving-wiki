@@ -53,12 +53,15 @@
     .backlink-list { display:flex; flex-wrap:wrap; gap:8px; }
     .backlink-list a { padding:5px 9px; background:var(--surface); border:1px solid var(--border); border-radius:6px; font-size:13px; }
     .error { max-width:700px; margin:80px auto; padding:30px; text-align:center; }
+    .mobile-nav { display:none; position:relative; }
+    .mobile-nav summary { border:1px solid var(--border); background:var(--surface2); color:var(--text); border-radius:7px; padding:6px 10px; cursor:pointer; }
+    .mobile-nav div { position:absolute; right:0; z-index:8; min-width:180px; padding:10px; display:grid; gap:8px; background:var(--surface); border:1px solid var(--border); border-radius:8px; }
     @media (max-width:850px) {
       .layout { display:block; padding:24px 18px 50px; }
       .toc { position:static; max-height:none; margin-bottom:28px; padding:12px; background:var(--surface); border:1px solid var(--border); border-radius:8px; }
       .toc a { display:inline-block; border:0; padding:4px 8px 4px 0; margin-right:8px; }
       .toc a.h3 { padding-left:8px; }
-      .topbar { padding:10px 14px; gap:10px; } .brand { font-size:13px; } .nav { display:none; }
+      .topbar { padding:10px 14px; gap:10px; } .brand { font-size:13px; } .nav { display:none; } .mobile-nav { display:block; }
       article table { display:block; overflow-x:auto; }
     }
   </style>
@@ -73,7 +76,8 @@
 <body>
   <header class="topbar">
     <a class="brand" href="index.html">Autonomous Driving Wiki</a>
-    <nav class="nav"><a href="index.html">Browse notes</a><a href="graph.html">Knowledge graph</a><a href="leaderboard.html">Leaderboard</a></nav>
+    <nav class="nav"><a href="index.html">Browse notes</a><a href="graph.html">Knowledge graph</a><a href="pipeline.html">Driving pipeline</a><a href="leaderboard.html">Leaderboard</a></nav>
+    <details class="mobile-nav"><summary>Menu</summary><div><a href="index.html">Browse notes</a><a href="graph.html">Knowledge graph</a><a href="pipeline.html">Driving pipeline</a><a href="leaderboard.html">Leaderboard</a></div></details>
     <span class="spacer"></span>
     <button class="status-btn" id="reading-status" type="button">Unread</button>
     <button class="theme-btn" id="theme-toggle" type="button">Theme</button>
@@ -132,7 +136,9 @@
       ].filter(Boolean).map(value => `<span class="badge">${esc(value)}</span>`).join('');
       document.getElementById('note-actions').innerHTML =
         (note.arxiv ? `<a class="action" href="https://arxiv.org/abs/${esc(note.arxiv)}" target="_blank" rel="noopener">Read on arXiv ↗</a>` : '') +
-        `<a class="action" href="index.html#${esc(note.id)}">Open in browser</a>`;
+        `<a class="action" href="index.html#${esc(note.id)}">Open in browser</a>` +
+        '<button class="action" id="copy-bibtex" type="button">Copy BibTeX</button>' +
+        `<a class="action" href="https://github.com/MuhammadSaqlainAslam/my-autonomous-driving-wiki/issues/new?title=${encodeURIComponent('Correction: ' + note.title)}" target="_blank" rel="noopener">Suggest correction</a>`;
       const body = document.getElementById('note-body');
       body.innerHTML = resolveNoteLinks(note.html || '');
       buildTableOfContents(body, document.getElementById('toc-links'));
@@ -165,6 +171,20 @@
       else readProgress[currentNote.id] = next;
       localStorage.setItem('ad-wiki-reading-progress', JSON.stringify(readProgress));
       updateReadingStatus();
+    });
+    document.getElementById('note-actions').addEventListener('click', event => {
+      if (event.target.id !== 'copy-bibtex' || !currentNote) return;
+      const firstAuthor = (currentNote.authors || currentNote.title).split(',')[0].split(' ').pop();
+      const key = `${firstAuthor}${currentNote.year || ''}${currentNote.arxiv || currentNote.id}`.replace(/[^A-Za-z0-9]/g, '');
+      const fields = [
+        `title = {${currentNote.title}}`,
+        currentNote.authors ? `author = {${currentNote.authors.replace(/,\s*/g, ' and ')}}` : '',
+        currentNote.year ? `year = {${currentNote.year}}` : '',
+        currentNote.venue ? `journal = {${currentNote.venue}}` : '',
+        currentNote.arxiv ? `eprint = {${currentNote.arxiv}}` : '',
+        currentNote.arxiv ? 'archivePrefix = {arXiv}' : '',
+      ].filter(Boolean).join(',\n  ');
+      navigator.clipboard.writeText(`@article{${key},\n  ${fields}\n}`).then(() => { event.target.textContent = 'Copied'; });
     });
     document.getElementById('theme-toggle').addEventListener('click', () => {
       const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';

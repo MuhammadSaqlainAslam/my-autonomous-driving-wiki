@@ -39,7 +39,11 @@ The site provides full-text search, theme navigation, timelines, reading progres
 - Multi-tag filtering and title/year/citation sorting
 - Theme navigation across the autonomous-driving stack
 - Permanent article URLs such as `note.html?id=UniAD`
-- Responsive desktop and mobile layouts
+- Responsive desktop and mobile layouts with keyboard-accessible cards and evidence
+- Collapsible filters, reading progress, and goal-based research paths
+- Shareable URLs for search and filter views
+- CSV and BibTeX exports plus per-paper citation copying
+- Structured driving-pipeline view alongside the citation graph
 - System, dark, and light appearance modes
 
 ### Knowledge Graph
@@ -191,6 +195,8 @@ my-autonomous-driving-wiki/
 ├── docs/                          # Static website
 │   ├── index.html                 # Browse, search, compare, citations
 │   ├── graph.html                 # D3 knowledge graph
+│   ├── pipeline.html              # Structured driving-stack explorer
+│   ├── leaderboard.html           # Evidence-linked benchmark rankings
 │   ├── note.html                  # Permanent article pages
 │   ├── notes.json                 # Generated structured note data
 │   └── meta.json                  # Generated update metadata
@@ -318,7 +324,7 @@ Serve through HTTP instead of opening the HTML files directly so the browser can
 
 ```bash
 python3 -m unittest discover -s tests -v
-node --test tests/browse_state.test.mjs tests/ui_controls.test.mjs tests/note_page.test.mjs tests/graph_controls.test.mjs tests/leaderboard.test.mjs
+node --test tests/browse_state.test.mjs tests/ui_controls.test.mjs tests/note_page.test.mjs tests/graph_controls.test.mjs tests/leaderboard.test.mjs tests/ux_features.test.mjs
 python3 build.py
 git diff --exit-code
 ```
