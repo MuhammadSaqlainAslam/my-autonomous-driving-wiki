@@ -1,12 +1,19 @@
-# Autonomous Driving Wiki
+# HHRI-AI Autonomous Driving Wiki
 
-**HHRI-AI Autonomous Driving Research Wiki**
+> Autonomous driving research knowledge base — papers, systems, datasets, benchmarks, concepts & intuitions
+> Designed by Artificial Intelligence Research Center, Hon Hai Research Institute
 
-An intuition-first research knowledge base for autonomous driving — papers, systems, datasets, benchmarks, concepts, and cross-linked explanations.
+🏛️ **Institute:** https://hhri.foxconn.com/en
+🌐 **Live Demo:** https://MuhammadSaqlainAslam.github.io/my-autonomous-driving-wiki
+🧬 **Wiki engine:** https://github.com/MuhammadSaqlainAslam/my-llm-wiki
 
-- **Live Demo:** https://muhammadsaqlainaslam.github.io/my-autonomous-driving-wiki/
-- **Institute:** [Artificial Intelligence Research Center, Hon Hai Research Institute](https://hhri.foxconn.com/en)
-- **Original wiki engine:** [my-llm-wiki](https://github.com/MuhammadSaqlainAslam/my-llm-wiki)
+[![Wiki Notes](https://img.shields.io/badge/dynamic/json?url=https://MuhammadSaqlainAslam.github.io/my-autonomous-driving-wiki/notes.json&query=$.length&label=wiki+notes&color=7c3aed&style=flat&cacheSeconds=30)](https://MuhammadSaqlainAslam.github.io/my-autonomous-driving-wiki)
+![GitHub last commit](https://img.shields.io/github/last-commit/MuhammadSaqlainAslam/my-autonomous-driving-wiki?color=7c3aed&style=flat)
+![GitHub repo size](https://img.shields.io/github/repo-size/MuhammadSaqlainAslam/my-autonomous-driving-wiki?color=0d9488&style=flat)
+![License](https://img.shields.io/badge/license-MIT-green?style=flat)
+![Live Demo](https://img.shields.io/badge/live-demo-brightgreen?style=flat&logo=github)
+
+---
 
 ## Overview
 
@@ -21,7 +28,9 @@ The writing philosophy is intuition-first: begin with the concrete driving probl
 
 The site provides full-text search, theme navigation, timelines, reading progress, backlinks, driving-specific paper comparisons, a Citation Explorer, and an interactive D3 knowledge graph. A research agent discovers new work from arXiv, GitHub, research blogs, and major robotics, vision, and machine-learning conferences.
 
-## Live Web Demo Features
+---
+
+## 🌐 Live Web Demo Features
 
 ### Browse and Search
 
@@ -74,7 +83,9 @@ A citation count of zero means that the first citation refresh has not run yet.
 - Chronological timeline beginning with the foundational driving datasets and systems
 - Persistent browsing preferences without an account
 
-## Wiki Contents
+---
+
+## 📚 Wiki Contents
 
 The starter vault contains **52 notes**:
 
@@ -142,6 +153,8 @@ Concept notes cover:
 - **Learning:** imitation learning, covariate shift, end-to-end driving
 - **Emerging systems:** world models and vision-language-action models
 
+---
+
 ## Reading Paths
 
 `wiki/Home.md` provides guided paths for:
@@ -153,6 +166,8 @@ Concept notes cover:
 5. Datasets and evaluation
 
 Each path connects concepts to the papers and systems that use them.
+
+---
 
 ## Repository Structure
 
@@ -182,6 +197,8 @@ my-autonomous-driving-wiki/
 └── README.md
 ```
 
+---
+
 ## Content Workflow
 
 ```text
@@ -201,6 +218,8 @@ GitHub Actions → gh-pages branch
       ↓
 GitHub Pages live demo
 ```
+
+---
 
 ## Note Format
 
@@ -237,6 +256,8 @@ Supported note types:
 
 Each paper note covers the driving problem, inputs and outputs, architecture intuition, mechanism, training and evaluation, reported results, limitations, and related concepts. Starter notes link to the original paper for exact benchmark tables rather than copying results without their experimental context.
 
+---
+
 ## Setup
 
 Python 3.10+ and Node.js 20+ are recommended.
@@ -266,6 +287,8 @@ Security rules:
 - GitHub Actions should use its built-in `${{ secrets.GITHUB_TOKEN }}` or explicitly configured repository secrets.
 - If a credential is exposed, revoke or rotate it immediately.
 
+---
+
 ## Run Locally
 
 ```bash
@@ -280,6 +303,8 @@ Open:
 
 Serve through HTTP instead of opening the HTML files directly so the browser can fetch `notes.json` without local-file CORS restrictions.
 
+---
+
 ## Validation
 
 ```bash
@@ -290,6 +315,8 @@ git diff --exit-code
 ```
 
 The build warns about unresolved wikilinks. GitHub Actions runs the same validation before deployment.
+
+---
 
 ## How to Add a New Paper
 
@@ -311,6 +338,8 @@ The build warns about unresolved wikilinks. GitHub Actions runs the same validat
    ```
 
 6. Review the generated note in the local site before committing.
+
+---
 
 ## Agentic Ingestion
 
@@ -374,6 +403,8 @@ python3 agent.py daily --push      # Explicitly publish
 
 Review generated content and commits before publishing.
 
+---
+
 ## Sources Monitored
 
 | Source | Coverage | Access |
@@ -383,6 +414,8 @@ Review generated content and commits before publishing.
 | GitHub | UniAD, DriveLM, CARLA, nuScenes, Waymo, related projects | Free API |
 | Research blogs | Waymo, Wayve, Waabi, NVIDIA | Web fetch |
 | Conferences | Vision, robotics, ML, and intelligent-vehicle venues | arXiv metadata |
+
+---
 
 ## GitHub Pages Configuration
 
@@ -422,6 +455,8 @@ Check these items in order:
 
 Every push to `main` runs validation and republishes `docs/` to `gh-pages`. The Pages source only needs to be configured once.
 
+---
+
 ## Tech Stack
 
 | Component | Tool |
@@ -439,16 +474,21 @@ Every push to `main` runs validation and republishes `docs/` to `gh-pages`. The 
 | Hosting | GitHub Pages |
 | Automation | GitHub Actions |
 
-## Institute
+---
 
-Designed by the [Artificial Intelligence Research Center, Hon Hai Research Institute](https://hhri.foxconn.com/en).
+## 🏛️ Institution
+
+Designed by the **Artificial Intelligence Research Center**
+
+[Hon Hai Research Institute](https://hhri.foxconn.com/en)
 
 Wiki notes are original research summaries for research and educational purposes. Papers and datasets remain linked to their original sources.
+
+---
 
 ## Author
 
 **Muhammad Saqlain Aslam**
-
-- GitHub: https://github.com/MuhammadSaqlainAslam
-- Repository: https://github.com/MuhammadSaqlainAslam/my-autonomous-driving-wiki
-- Live Demo: https://muhammadsaqlainaslam.github.io/my-autonomous-driving-wiki/
+GitHub: https://github.com/MuhammadSaqlainAslam
+Repository: https://github.com/MuhammadSaqlainAslam/my-autonomous-driving-wiki
+Web Demo: https://MuhammadSaqlainAslam.github.io/my-autonomous-driving-wiki
