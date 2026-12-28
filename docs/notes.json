@@ -1,0 +1,2287 @@
+[
+  {
+    "id": "000-Index",
+    "title": "000 Index",
+    "note_type": "navigation",
+    "authors": "",
+    "venue": "",
+    "theme": "",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "index",
+      "meta"
+    ],
+    "year": "",
+    "tldr": "Complete index of autonomous-driving papers, systems, datasets, and concepts.",
+    "aliases": [],
+    "links": [
+      "Home",
+      "PointPillars",
+      "CenterPoint",
+      "DETR3D",
+      "BEVFormer",
+      "BEVFusion",
+      "SurroundOcc",
+      "Wayformer",
+      "Motion-Transformer",
+      "GameFormer",
+      "PDM",
+      "ChauffeurNet",
+      "Learning-from-All-Vehicles",
+      "UniAD",
+      "VAD",
+      "CARLA",
+      "nuScenes",
+      "Waymo-Open-Dataset",
+      "nuPlan",
+      "NAVSIM",
+      "GAIA-1",
+      "DriveDreamer",
+      "DriveLM",
+      "EMMA",
+      "3D-Object-Detection",
+      "Bird's-Eye-View",
+      "LiDAR",
+      "Camera-Geometry",
+      "Sensor-Calibration",
+      "Camera-LiDAR-Fusion",
+      "Temporal-Fusion",
+      "Ego-Motion",
+      "Occupancy-Grid",
+      "Multi-Object-Tracking",
+      "Coordinate-Frames",
+      "Trajectory-Prediction",
+      "Multimodal-Prediction",
+      "HD-Map",
+      "Trajectory-Planning",
+      "Closed-Loop-Evaluation",
+      "Open-Loop-Evaluation",
+      "Collision-Rate",
+      "Vehicle-Dynamics",
+      "Imitation-Learning",
+      "Covariate-Shift",
+      "Simulation-to-Reality-Gap",
+      "Scenario-Generation",
+      "End-to-End-Driving",
+      "World-Model",
+      "Vision-Language-Action-Model",
+      "Citation-Map"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h1>Full Index</h1>\n<p>Return to [[Home]].</p>\n<h2>Perception and sensor fusion</h2>\n<ul>\n<li>[[PointPillars]] — 3D object detection</li>\n<li>[[CenterPoint]] — 3D detection and tracking</li>\n<li>[[DETR3D]] — camera-only 3D object detection</li>\n<li>[[BEVFormer]] — camera-only BEV perception</li>\n<li>[[BEVFusion]] — multi-sensor BEV perception</li>\n<li>[[SurroundOcc]] — multi-camera 3D semantic occupancy prediction</li>\n</ul>\n<h2>Prediction and planning</h2>\n<ul>\n<li>[[Wayformer]] — multi-agent motion forecasting</li>\n<li>[[Motion Transformer]] — multimodal motion prediction</li>\n<li>[[GameFormer]] — interaction-aware joint motion prediction</li>\n<li>[[PDM]] — closed-loop trajectory planning</li>\n</ul>\n<h2>End-to-end driving</h2>\n<ul>\n<li>[[ChauffeurNet]] — imitation-learning driving policy</li>\n<li>[[Learning from All Vehicles]] — closed-loop imitation learning</li>\n<li>[[UniAD]] — planning-oriented unified autonomous driving</li>\n<li>[[VAD]] — vectorized end-to-end driving</li>\n</ul>\n<h2>Simulation, datasets, and benchmarks</h2>\n<ul>\n<li>[[CARLA]] — open urban driving simulator</li>\n<li>[[nuScenes]] — multimodal driving dataset and detection benchmark</li>\n<li>[[Waymo Open Dataset]] — large-scale multimodal driving dataset</li>\n<li>[[nuPlan]] — closed-loop planning dataset and benchmark</li>\n<li>[[NAVSIM]] — non-reactive pseudo-closed-loop planning evaluation</li>\n</ul>\n<h2>World models and language-based driving</h2>\n<ul>\n<li>[[GAIA-1]] — generative driving world model</li>\n<li>[[DriveDreamer]] — controllable driving video generation</li>\n<li>[[DriveLM]] — language-based driving reasoning</li>\n<li>[[EMMA]] — end-to-end multimodal driving with a language model</li>\n</ul>\n<h2>Concepts and glossary</h2>\n<ul>\n<li>[[3D Object Detection]]</li>\n<li>[[Bird's-Eye View]]</li>\n<li>[[LiDAR]]</li>\n<li>[[Camera Geometry]]</li>\n<li>[[Sensor Calibration]]</li>\n<li>[[Camera-LiDAR Fusion]]</li>\n<li>[[Temporal Fusion]]</li>\n<li>[[Ego Motion]]</li>\n<li>[[Occupancy Grid]]</li>\n<li>[[Multi-Object Tracking]]</li>\n<li>[[Coordinate Frames]]</li>\n<li>[[Trajectory Prediction]]</li>\n<li>[[Multimodal Prediction]]</li>\n<li>[[HD Map]]</li>\n<li>[[Trajectory Planning]]</li>\n<li>[[Closed-Loop Evaluation]]</li>\n<li>[[Open-Loop Evaluation]]</li>\n<li>[[Collision Rate]]</li>\n<li>[[Vehicle Dynamics]]</li>\n<li>[[Imitation Learning]]</li>\n<li>[[Covariate Shift]]</li>\n<li>[[Simulation-to-Reality Gap]]</li>\n<li>[[Scenario Generation]]</li>\n<li>[[End-to-End Driving]]</li>\n<li>[[World Model]]</li>\n<li>[[Vision-Language-Action Model]]</li>\n</ul>\n<h2>Citation tracking</h2>\n<p>See [[Citation Map]]. Counts are refreshed from Semantic Scholar; zero means not yet refreshed.</p>",
+    "search_text": "full index return to [[home]]. perception and sensor fusion [[pointpillars]] — 3d object detection [[centerpoint]] — 3d detection and tracking [[detr3d]] — camera-only 3d object detection [[bevformer]] — camera-only bev perception [[bevfusion]] — multi-sensor bev perception [[surroundocc]] — multi-camera 3d semantic occupancy prediction prediction and planning [[wayformer]] — multi-agent motion forecasting [[motion transformer]] — multimodal motion prediction [[gameformer]] — interaction-aware joint motion prediction [[pdm]] — closed-loop trajectory planning end-to-end driving [[chauffeurnet]] — imitation-learning driving policy [[learning from all vehicles]] — closed-loop imitation learning [[uniad]] — planning-oriented unified autonomous driving [[vad]] — vectorized end-to-end driving simulation, datasets, and benchmarks [[carla]] — open urban driving simulator [[nuscenes]] — multimodal driving dataset and detection benchmark [[waymo open dataset]] — large-scale multimodal driving dataset [[nuplan]] — closed-loop planning dataset and benchmark [[navsim]] — non-reactive pseudo-closed-loop planning evaluation world models and language-based driving [[gaia-1]] — generative driving world model [[drivedreamer]] — controllable driving video generation [[drivelm]] — language-based driving reasoning [[emma]] — end-to-end multimodal driving with a language model concepts and glossary [[3d object detection]] [[bird's-eye view]] [[lidar]] [[camera geometry]] [[sensor calibration]] [[camera-lidar fusion]] [[temporal fusion]] [[ego motion]] [[occupancy grid]] [[multi-object tracking]] [[coordinate frames]] [[trajectory prediction]] [[multimodal prediction]] [[hd map]] [[trajectory planning]] [[closed-loop evaluation]] [[open-loop evaluation]] [[collision rate]] [[vehicle dynamics]] [[imitation learning]] [[covariate shift]] [[simulation-to-reality gap]] [[scenario generation]] [[end-to-end driving]] [[world model]] [[vision-language-action model]] citation tracking see [[citation map]]. counts are refreshed from semantic scholar; zero means not yet refreshed.",
+    "backlinks": [
+      "Citation-Map",
+      "Home"
+    ]
+  },
+  {
+    "id": "3D-Object-Detection",
+    "title": "3D Object Detection",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Estimate oriented 3D boxes, classes, and often velocities for road users and obstacles.",
+    "aliases": [],
+    "links": [
+      "PointPillars",
+      "Bird's-Eye-View",
+      "LiDAR"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Estimate oriented 3D boxes, classes, and often velocities for road users and obstacles. Unlike a 2D box, a 3D box gives the planner position, extent, and heading in a shared spatial frame.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[PointPillars]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Bird's-Eye View]] · [[LiDAR]]</p>",
+    "search_text": "intuition estimate oriented 3d boxes, classes, and often velocities for road users and obstacles. unlike a 2d box, a 3d box gives the planner position, extent, and heading in a shared spatial frame. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[pointpillars]] provides a concrete paper or system in which this concept appears. see also [[bird's-eye view]] · [[lidar]]",
+    "backlinks": [
+      "000-Index",
+      "CenterPoint",
+      "DETR3D",
+      "Home",
+      "PointPillars",
+      "Vision-Language-Action-Model",
+      "Waymo-Open-Dataset",
+      "World-Model",
+      "nuScenes"
+    ]
+  },
+  {
+    "id": "BEVFormer",
+    "title": "BEVFormer",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "ECCV 2022",
+    "theme": "perception",
+    "task": "camera-only BEV perception",
+    "modalities": [
+      "camera"
+    ],
+    "datasets": [
+      "nuScenes"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "perception",
+      "autonomous-driving",
+      "camera-only"
+    ],
+    "year": "2022",
+    "tldr": "Learn a bird's-eye grid using spatial cross-attention across cameras and temporal self-attention across previous BEV states.",
+    "aliases": [],
+    "links": [
+      "Bird's-Eye-View",
+      "Temporal-Fusion",
+      "Ego-Motion",
+      "Camera-Geometry"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2203.17270",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Multi-camera perception needs a shared spatial representation and temporal context without relying on LiDAR.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>camera-only BEV perception</strong> using <strong>camera</strong>. The reported evaluation uses <strong>nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Learn a bird's-eye grid using spatial cross-attention across cameras and temporal self-attention across previous BEV states.</p>\n<h2>How It Works</h2>\n<p>BEV queries gather multi-scale features from camera views using projection geometry. Ego-motion aligns historical BEV features, and task heads decode detections and map elements.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates 3D detection and map segmentation on nuScenes and includes ablations of spatial and temporal attention.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2203.17270\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Attention over many cameras and BEV cells is computationally demanding. Misestimated ego-motion or calibration can corrupt spatial and temporal alignment.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Bird's-Eye View]] · [[Temporal Fusion]] · [[Ego Motion]] · [[Camera Geometry]]</p>",
+    "search_text": "the driving problem multi-camera perception needs a shared spatial representation and temporal context without relying on lidar. inputs and outputs the method addresses camera-only bev perception using camera . the reported evaluation uses nuscenes . architecture intuition learn a bird's-eye grid using spatial cross-attention across cameras and temporal self-attention across previous bev states. how it works bev queries gather multi-scale features from camera views using projection geometry. ego-motion aligns historical bev features, and task heads decode detections and map elements. training and evaluation the paper evaluates 3d detection and map segmentation on nuscenes and includes ablations of spatial and temporal attention. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases attention over many cameras and bev cells is computationally demanding. misestimated ego-motion or calibration can corrupt spatial and temporal alignment. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[bird's-eye view]] · [[temporal fusion]] · [[ego motion]] · [[camera geometry]]",
+    "backlinks": [
+      "000-Index",
+      "Ego-Motion",
+      "Home",
+      "Temporal-Fusion"
+    ]
+  },
+  {
+    "id": "BEVFusion",
+    "title": "BEVFusion",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "ICRA 2023",
+    "theme": "sensor-fusion",
+    "task": "multi-sensor BEV perception",
+    "modalities": [
+      "camera",
+      "lidar"
+    ],
+    "datasets": [
+      "nuScenes"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "sensor-fusion",
+      "autonomous-driving"
+    ],
+    "year": "2022",
+    "tldr": "Transform both sensor streams into a shared bird's-eye representation before task-specific fusion.",
+    "aliases": [],
+    "links": [
+      "Camera-LiDAR-Fusion",
+      "Bird's-Eye-View",
+      "Sensor-Calibration",
+      "Temporal-Fusion"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2205.13542",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Camera and LiDAR provide complementary information, but their raw representations have different geometry and density.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>multi-sensor BEV perception</strong> using <strong>camera, lidar</strong>. The reported evaluation uses <strong>nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Transform both sensor streams into a shared bird's-eye representation before task-specific fusion.</p>\n<h2>How It Works</h2>\n<p>A view transform lifts image features into BEV while a point encoder produces LiDAR BEV features. A convolutional fusion module combines them for detection and segmentation.</p>\n<h2>Training and Evaluation</h2>\n<p>The work reports 3D detection and BEV map segmentation on nuScenes, with ablations of the fusion design and efficient view transformation.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2205.13542\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Fusion depends on accurate extrinsic calibration and synchronization. Performance can degrade when one modality is missing or corrupted.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Camera-LiDAR Fusion]] · [[Bird's-Eye View]] · [[Sensor Calibration]] · [[Temporal Fusion]]</p>",
+    "search_text": "the driving problem camera and lidar provide complementary information, but their raw representations have different geometry and density. inputs and outputs the method addresses multi-sensor bev perception using camera, lidar . the reported evaluation uses nuscenes . architecture intuition transform both sensor streams into a shared bird's-eye representation before task-specific fusion. how it works a view transform lifts image features into bev while a point encoder produces lidar bev features. a convolutional fusion module combines them for detection and segmentation. training and evaluation the work reports 3d detection and bev map segmentation on nuscenes, with ablations of the fusion design and efficient view transformation. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases fusion depends on accurate extrinsic calibration and synchronization. performance can degrade when one modality is missing or corrupted. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[camera-lidar fusion]] · [[bird's-eye view]] · [[sensor calibration]] · [[temporal fusion]]",
+    "backlinks": [
+      "000-Index",
+      "Camera-LiDAR-Fusion",
+      "Home"
+    ]
+  },
+  {
+    "id": "Bird's-Eye-View",
+    "title": "Bird's-Eye View",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "A top-down spatial representation in which image or point features occupy ground-plane cells.",
+    "aliases": [],
+    "links": [
+      "PointPillars",
+      "LiDAR",
+      "Camera-Geometry"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>A top-down spatial representation in which image or point features occupy ground-plane cells. It gives multiple sensors and tasks a common geometry for detection, mapping, occupancy, and planning.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[PointPillars]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[LiDAR]] · [[Camera Geometry]]</p>",
+    "search_text": "intuition a top-down spatial representation in which image or point features occupy ground-plane cells. it gives multiple sensors and tasks a common geometry for detection, mapping, occupancy, and planning. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[pointpillars]] provides a concrete paper or system in which this concept appears. see also [[lidar]] · [[camera geometry]]",
+    "backlinks": [
+      "000-Index",
+      "3D-Object-Detection",
+      "BEVFormer",
+      "BEVFusion",
+      "CenterPoint",
+      "Home",
+      "PointPillars",
+      "SurroundOcc",
+      "UniAD",
+      "Vision-Language-Action-Model"
+    ]
+  },
+  {
+    "id": "CARLA",
+    "title": "CARLA",
+    "note_type": "simulator",
+    "authors": "",
+    "venue": "CoRL 2017",
+    "theme": "simulation",
+    "task": "open urban driving simulator",
+    "modalities": [
+      "camera",
+      "lidar",
+      "semantic-state"
+    ],
+    "datasets": [
+      "CARLA"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "simulation",
+      "autonomous-driving"
+    ],
+    "year": "2017",
+    "tldr": "Provide an open-source urban simulator with sensor suites, maps, traffic, weather, and programmatic scenario control.",
+    "aliases": [],
+    "links": [
+      "Closed-Loop-Evaluation",
+      "Scenario-Generation",
+      "Simulation-to-Reality-Gap"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "1711.03938",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Driving research needs controllable, repeatable experiments where rare or dangerous situations can be tested without risking people.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>open urban driving simulator</strong> using <strong>camera, lidar, semantic-state</strong>. The reported evaluation uses <strong>CARLA</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Provide an open-source urban simulator with sensor suites, maps, traffic, weather, and programmatic scenario control.</p>\n<h2>How It Works</h2>\n<p>An Unreal Engine environment exposes vehicle control and sensor measurements through a client-server API, enabling data generation and closed-loop policy evaluation.</p>\n<h2>Training and Evaluation</h2>\n<p>The original work demonstrates imitation and reinforcement-learning baselines under varying environments and conditions.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/1711.03938\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Rendered appearance, agent behavior, and vehicle dynamics differ from reality. A simulator score is meaningful only together with its scenario and metric protocol.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Closed-Loop Evaluation]] · [[Scenario Generation]] · [[Simulation-to-Reality Gap]]</p>",
+    "search_text": "the driving problem driving research needs controllable, repeatable experiments where rare or dangerous situations can be tested without risking people. inputs and outputs the method addresses open urban driving simulator using camera, lidar, semantic-state . the reported evaluation uses carla . architecture intuition provide an open-source urban simulator with sensor suites, maps, traffic, weather, and programmatic scenario control. how it works an unreal engine environment exposes vehicle control and sensor measurements through a client-server api, enabling data generation and closed-loop policy evaluation. training and evaluation the original work demonstrates imitation and reinforcement-learning baselines under varying environments and conditions. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases rendered appearance, agent behavior, and vehicle dynamics differ from reality. a simulator score is meaningful only together with its scenario and metric protocol. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[closed-loop evaluation]] · [[scenario generation]] · [[simulation-to-reality gap]]",
+    "backlinks": [
+      "000-Index",
+      "Home",
+      "Learning-from-All-Vehicles",
+      "Scenario-Generation",
+      "Simulation-to-Reality-Gap"
+    ]
+  },
+  {
+    "id": "Camera-Geometry",
+    "title": "Camera Geometry",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "The projection model relating 3D world points to image pixels through intrinsic and extrinsic parameters.",
+    "aliases": [],
+    "links": [
+      "DETR3D",
+      "Sensor-Calibration",
+      "Camera-LiDAR-Fusion"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>The projection model relating 3D world points to image pixels through intrinsic and extrinsic parameters. Multi-camera 3D methods use it to sample image evidence at spatial hypotheses.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[DETR3D]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Sensor Calibration]] · [[Camera-LiDAR Fusion]]</p>",
+    "search_text": "intuition the projection model relating 3d world points to image pixels through intrinsic and extrinsic parameters. multi-camera 3d methods use it to sample image evidence at spatial hypotheses. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[detr3d]] provides a concrete paper or system in which this concept appears. see also [[sensor calibration]] · [[camera-lidar fusion]]",
+    "backlinks": [
+      "000-Index",
+      "BEVFormer",
+      "Bird's-Eye-View",
+      "DETR3D",
+      "LiDAR"
+    ]
+  },
+  {
+    "id": "Camera-LiDAR-Fusion",
+    "title": "Camera-LiDAR Fusion",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Combine camera appearance with LiDAR geometry at raw, feature, or decision level.",
+    "aliases": [],
+    "links": [
+      "BEVFusion",
+      "Temporal-Fusion",
+      "Ego-Motion"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Combine camera appearance with LiDAR geometry at raw, feature, or decision level. The design must handle different density, field of view, noise, and failure modes.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[BEVFusion]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Temporal Fusion]] · [[Ego Motion]]</p>",
+    "search_text": "intuition combine camera appearance with lidar geometry at raw, feature, or decision level. the design must handle different density, field of view, noise, and failure modes. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[bevfusion]] provides a concrete paper or system in which this concept appears. see also [[temporal fusion]] · [[ego motion]]",
+    "backlinks": [
+      "000-Index",
+      "BEVFusion",
+      "Camera-Geometry",
+      "Sensor-Calibration"
+    ]
+  },
+  {
+    "id": "CenterPoint",
+    "title": "CenterPoint",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "CVPR 2021",
+    "theme": "perception",
+    "task": "3D detection and tracking",
+    "modalities": [
+      "lidar",
+      "radar"
+    ],
+    "datasets": [
+      "nuScenes",
+      "Waymo Open Dataset"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "perception",
+      "autonomous-driving",
+      "3d"
+    ],
+    "year": "2020",
+    "tldr": "Represent objects by their centers and predict center heatmaps, box attributes, and velocities.",
+    "aliases": [],
+    "links": [
+      "Bird's-Eye-View",
+      "3D-Object-Detection",
+      "Multi-Object-Tracking"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2006.11275",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Axis-aligned anchor boxes are a poor match for rotated objects, and a detector becomes more useful when its detections support tracking.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>3D detection and tracking</strong> using <strong>lidar, radar</strong>. The reported evaluation uses <strong>nuScenes, Waymo Open Dataset</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Represent objects by their centers and predict center heatmaps, box attributes, and velocities.</p>\n<h2>How It Works</h2>\n<p>A 3D encoder produces a bird's-eye representation. A center-based head detects peaks and regresses 3D attributes; predicted velocities associate centers into short tracks.</p>\n<h2>Training and Evaluation</h2>\n<p>The work evaluates detection and tracking on nuScenes and Waymo, using each benchmark's official metrics.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2006.11275\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Center peaks and local regression can struggle with crowded or heavily occluded scenes. Tracking quality still depends on detection quality and motion estimates.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Bird's-Eye View]] · [[3D Object Detection]] · [[Multi-Object Tracking]]</p>",
+    "search_text": "the driving problem axis-aligned anchor boxes are a poor match for rotated objects, and a detector becomes more useful when its detections support tracking. inputs and outputs the method addresses 3d detection and tracking using lidar, radar . the reported evaluation uses nuscenes, waymo open dataset . architecture intuition represent objects by their centers and predict center heatmaps, box attributes, and velocities. how it works a 3d encoder produces a bird's-eye representation. a center-based head detects peaks and regresses 3d attributes; predicted velocities associate centers into short tracks. training and evaluation the work evaluates detection and tracking on nuscenes and waymo, using each benchmark's official metrics. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases center peaks and local regression can struggle with crowded or heavily occluded scenes. tracking quality still depends on detection quality and motion estimates. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[bird's-eye view]] · [[3d object detection]] · [[multi-object tracking]]",
+    "backlinks": [
+      "000-Index",
+      "Home",
+      "Multi-Object-Tracking"
+    ]
+  },
+  {
+    "id": "ChauffeurNet",
+    "title": "ChauffeurNet",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "arXiv",
+    "theme": "end-to-end-driving",
+    "task": "imitation-learning driving policy",
+    "modalities": [
+      "rendered-scene",
+      "route"
+    ],
+    "datasets": [
+      "proprietary driving data"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "end-to-end-driving",
+      "autonomous-driving"
+    ],
+    "year": "2018",
+    "tldr": "Train a mid-level policy on a top-down scene representation with targeted perturbations and auxiliary reasoning losses.",
+    "aliases": [],
+    "links": [
+      "Imitation-Learning",
+      "Covariate-Shift",
+      "Trajectory-Planning"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "1812.03079",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Pure behavioral cloning can learn average demonstrations yet fail after small errors move the vehicle away from the training distribution.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>imitation-learning driving policy</strong> using <strong>rendered-scene, route</strong>. The reported evaluation uses <strong>proprietary driving data</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Train a mid-level policy on a top-down scene representation with targeted perturbations and auxiliary reasoning losses.</p>\n<h2>How It Works</h2>\n<p>The network consumes rendered agents, map, traffic controls, and route, then predicts waypoints and auxiliary outputs. Chauffeur-style perturbations expose the learner to recovery situations.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper studies real and simulated driving, perturbation robustness, and difficult traffic situations using the authors' internal evaluation setup.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/1812.03079\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>A privileged scene renderer hides some perception difficulty. Proprietary data and evaluation make direct comparison and reproduction difficult.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Imitation Learning]] · [[Covariate Shift]] · [[Trajectory Planning]]</p>",
+    "search_text": "the driving problem pure behavioral cloning can learn average demonstrations yet fail after small errors move the vehicle away from the training distribution. inputs and outputs the method addresses imitation-learning driving policy using rendered-scene, route . the reported evaluation uses proprietary driving data . architecture intuition train a mid-level policy on a top-down scene representation with targeted perturbations and auxiliary reasoning losses. how it works the network consumes rendered agents, map, traffic controls, and route, then predicts waypoints and auxiliary outputs. chauffeur-style perturbations expose the learner to recovery situations. training and evaluation the paper studies real and simulated driving, perturbation robustness, and difficult traffic situations using the authors' internal evaluation setup. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases a privileged scene renderer hides some perception difficulty. proprietary data and evaluation make direct comparison and reproduction difficult. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[imitation learning]] · [[covariate shift]] · [[trajectory planning]]",
+    "backlinks": [
+      "000-Index",
+      "Covariate-Shift",
+      "Home",
+      "Imitation-Learning"
+    ]
+  },
+  {
+    "id": "Citation-Map",
+    "title": "Citation Map",
+    "note_type": "reference",
+    "authors": "",
+    "venue": "",
+    "theme": "",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "reference",
+      "citations"
+    ],
+    "year": "",
+    "tldr": "Citation tracking conventions and source links for the autonomous-driving collection.",
+    "aliases": [],
+    "links": [
+      "000-Index"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h1>Citation Map</h1>\n<p>Citation counts are sourced from Semantic Scholar by <code>python3 agent.py update-citations</code>. A zero means the note has not yet been refreshed. The site's Citation Explorer can include these uncited papers.</p>\n<table>\n<thead>\n<tr>\n<th>Work</th>\n<th style=\"text-align: right;\">Year</th>\n<th>Source</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>PointPillars</td>\n<td style=\"text-align: right;\">2019</td>\n<td><a href=\"https://arxiv.org/abs/1812.05784\">arXiv:1812.05784</a></td>\n</tr>\n<tr>\n<td>CenterPoint</td>\n<td style=\"text-align: right;\">2020</td>\n<td><a href=\"https://arxiv.org/abs/2006.11275\">arXiv:2006.11275</a></td>\n</tr>\n<tr>\n<td>DETR3D</td>\n<td style=\"text-align: right;\">2021</td>\n<td><a href=\"https://arxiv.org/abs/2110.06922\">arXiv:2110.06922</a></td>\n</tr>\n<tr>\n<td>BEVFormer</td>\n<td style=\"text-align: right;\">2022</td>\n<td><a href=\"https://arxiv.org/abs/2203.17270\">arXiv:2203.17270</a></td>\n</tr>\n<tr>\n<td>BEVFusion</td>\n<td style=\"text-align: right;\">2022</td>\n<td><a href=\"https://arxiv.org/abs/2205.13542\">arXiv:2205.13542</a></td>\n</tr>\n<tr>\n<td>SurroundOcc</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.09551\">arXiv:2303.09551</a></td>\n</tr>\n<tr>\n<td>Wayformer</td>\n<td style=\"text-align: right;\">2022</td>\n<td><a href=\"https://arxiv.org/abs/2207.05844\">arXiv:2207.05844</a></td>\n</tr>\n<tr>\n<td>Motion Transformer</td>\n<td style=\"text-align: right;\">2022</td>\n<td><a href=\"https://arxiv.org/abs/2209.13508\">arXiv:2209.13508</a></td>\n</tr>\n<tr>\n<td>GameFormer</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.05760\">arXiv:2303.05760</a></td>\n</tr>\n<tr>\n<td>PDM</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2306.07962\">arXiv:2306.07962</a></td>\n</tr>\n<tr>\n<td>ChauffeurNet</td>\n<td style=\"text-align: right;\">2018</td>\n<td><a href=\"https://arxiv.org/abs/1812.03079\">arXiv:1812.03079</a></td>\n</tr>\n<tr>\n<td>Learning from All Vehicles</td>\n<td style=\"text-align: right;\">2022</td>\n<td><a href=\"https://arxiv.org/abs/2203.11934\">arXiv:2203.11934</a></td>\n</tr>\n<tr>\n<td>UniAD</td>\n<td style=\"text-align: right;\">2022</td>\n<td><a href=\"https://arxiv.org/abs/2212.10156\">arXiv:2212.10156</a></td>\n</tr>\n<tr>\n<td>VAD</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.12077\">arXiv:2303.12077</a></td>\n</tr>\n<tr>\n<td>CARLA</td>\n<td style=\"text-align: right;\">2017</td>\n<td><a href=\"https://arxiv.org/abs/1711.03938\">arXiv:1711.03938</a></td>\n</tr>\n<tr>\n<td>nuScenes</td>\n<td style=\"text-align: right;\">2019</td>\n<td><a href=\"https://arxiv.org/abs/1903.11027\">arXiv:1903.11027</a></td>\n</tr>\n<tr>\n<td>Waymo Open Dataset</td>\n<td style=\"text-align: right;\">2019</td>\n<td><a href=\"https://arxiv.org/abs/1912.04838\">arXiv:1912.04838</a></td>\n</tr>\n<tr>\n<td>nuPlan</td>\n<td style=\"text-align: right;\">2021</td>\n<td><a href=\"https://arxiv.org/abs/2106.11810\">arXiv:2106.11810</a></td>\n</tr>\n<tr>\n<td>NAVSIM</td>\n<td style=\"text-align: right;\">2024</td>\n<td><a href=\"https://arxiv.org/abs/2406.15349\">arXiv:2406.15349</a></td>\n</tr>\n<tr>\n<td>GAIA-1</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2309.17080\">arXiv:2309.17080</a></td>\n</tr>\n<tr>\n<td>DriveDreamer</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2309.09777\">arXiv:2309.09777</a></td>\n</tr>\n<tr>\n<td>DriveLM</td>\n<td style=\"text-align: right;\">2023</td>\n<td><a href=\"https://arxiv.org/abs/2312.14150\">arXiv:2312.14150</a></td>\n</tr>\n<tr>\n<td>EMMA</td>\n<td style=\"text-align: right;\">2024</td>\n<td><a href=\"https://arxiv.org/abs/2410.23262\">arXiv:2410.23262</a></td>\n</tr>\n</tbody>\n</table>\n<p>Return to [[000 Index]].</p>",
+    "search_text": "citation map citation counts are sourced from semantic scholar by python3 agent.py update-citations . a zero means the note has not yet been refreshed. the site's citation explorer can include these uncited papers. work year source pointpillars 2019 arxiv:1812.05784 centerpoint 2020 arxiv:2006.11275 detr3d 2021 arxiv:2110.06922 bevformer 2022 arxiv:2203.17270 bevfusion 2022 arxiv:2205.13542 surroundocc 2023 arxiv:2303.09551 wayformer 2022 arxiv:2207.05844 motion transformer 2022 arxiv:2209.13508 gameformer 2023 arxiv:2303.05760 pdm 2023 arxiv:2306.07962 chauffeurnet 2018 arxiv:1812.03079 learning from all vehicles 2022 arxiv:2203.11934 uniad 2022 arxiv:2212.10156 vad 2023 arxiv:2303.12077 carla 2017 arxiv:1711.03938 nuscenes 2019 arxiv:1903.11027 waymo open dataset 2019 arxiv:1912.04838 nuplan 2021 arxiv:2106.11810 navsim 2024 arxiv:2406.15349 gaia-1 2023 arxiv:2309.17080 drivedreamer 2023 arxiv:2309.09777 drivelm 2023 arxiv:2312.14150 emma 2024 arxiv:2410.23262 return to [[000 index]].",
+    "backlinks": [
+      "000-Index"
+    ]
+  },
+  {
+    "id": "Closed-Loop-Evaluation",
+    "title": "Closed-Loop Evaluation",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Feed the policy's chosen action back into the environment and evaluate the resulting trajectory.",
+    "aliases": [],
+    "links": [
+      "GameFormer",
+      "Open-Loop-Evaluation",
+      "Collision-Rate"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Feed the policy's chosen action back into the environment and evaluate the resulting trajectory. It exposes recovery, interaction, and error accumulation that log replay hides.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[GameFormer]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Open-Loop Evaluation]] · [[Collision Rate]]</p>",
+    "search_text": "intuition feed the policy's chosen action back into the environment and evaluate the resulting trajectory. it exposes recovery, interaction, and error accumulation that log replay hides. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[gameformer]] provides a concrete paper or system in which this concept appears. see also [[open-loop evaluation]] · [[collision rate]]",
+    "backlinks": [
+      "000-Index",
+      "CARLA",
+      "DriveLM",
+      "GAIA-1",
+      "GameFormer",
+      "HD-Map",
+      "Home",
+      "Learning-from-All-Vehicles",
+      "NAVSIM",
+      "PDM",
+      "Trajectory-Planning",
+      "nuPlan"
+    ]
+  },
+  {
+    "id": "Collision-Rate",
+    "title": "Collision Rate",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "The fraction or frequency of evaluated scenarios with a collision.",
+    "aliases": [],
+    "links": [
+      "NAVSIM",
+      "Vehicle-Dynamics",
+      "Imitation-Learning"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>The fraction or frequency of evaluated scenarios with a collision. Report its scenario set, time horizon, contact definition, and aggregation because a single number hides these choices.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[NAVSIM]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Vehicle Dynamics]] · [[Imitation Learning]]</p>",
+    "search_text": "intuition the fraction or frequency of evaluated scenarios with a collision. report its scenario set, time horizon, contact definition, and aggregation because a single number hides these choices. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[navsim]] provides a concrete paper or system in which this concept appears. see also [[vehicle dynamics]] · [[imitation learning]]",
+    "backlinks": [
+      "000-Index",
+      "Closed-Loop-Evaluation",
+      "NAVSIM",
+      "Open-Loop-Evaluation"
+    ]
+  },
+  {
+    "id": "Coordinate-Frames",
+    "title": "Coordinate Frames",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Named reference systems such as sensor, ego, local map, and global coordinates.",
+    "aliases": [],
+    "links": [
+      "nuScenes",
+      "Trajectory-Prediction",
+      "Multimodal-Prediction"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Named reference systems such as sensor, ego, local map, and global coordinates. Every geometric value should carry an explicit frame and timestamp before transformation.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[nuScenes]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Trajectory Prediction]] · [[Multimodal Prediction]]</p>",
+    "search_text": "intuition named reference systems such as sensor, ego, local map, and global coordinates. every geometric value should carry an explicit frame and timestamp before transformation. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[nuscenes]] provides a concrete paper or system in which this concept appears. see also [[trajectory prediction]] · [[multimodal prediction]]",
+    "backlinks": [
+      "000-Index",
+      "Multi-Object-Tracking",
+      "Occupancy-Grid",
+      "nuScenes"
+    ]
+  },
+  {
+    "id": "Covariate-Shift",
+    "title": "Covariate Shift",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "A mismatch between training and deployment inputs.",
+    "aliases": [],
+    "links": [
+      "ChauffeurNet",
+      "Simulation-to-Reality-Gap",
+      "Scenario-Generation"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>A mismatch between training and deployment inputs. In driving, small policy errors can create new states, which induce further errors in a closed loop.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[ChauffeurNet]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Simulation-to-Reality Gap]] · [[Scenario Generation]]</p>",
+    "search_text": "intuition a mismatch between training and deployment inputs. in driving, small policy errors can create new states, which induce further errors in a closed loop. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[chauffeurnet]] provides a concrete paper or system in which this concept appears. see also [[simulation-to-reality gap]] · [[scenario generation]]",
+    "backlinks": [
+      "000-Index",
+      "ChauffeurNet",
+      "Home",
+      "Imitation-Learning",
+      "Learning-from-All-Vehicles",
+      "Vehicle-Dynamics"
+    ]
+  },
+  {
+    "id": "DETR3D",
+    "title": "DETR3D",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "CoRL 2021",
+    "theme": "perception",
+    "task": "camera-only 3D object detection",
+    "modalities": [
+      "camera"
+    ],
+    "datasets": [
+      "nuScenes",
+      "Waymo Open Dataset"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "perception",
+      "autonomous-driving",
+      "camera-only"
+    ],
+    "year": "2021",
+    "tldr": "Use learned 3D object queries that sample multi-view image features through camera geometry.",
+    "aliases": [],
+    "links": [
+      "3D-Object-Detection",
+      "Camera-Geometry",
+      "Sensor-Calibration"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2110.06922",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Camera-only 3D detection must associate features across views without explicitly constructing a dense depth map or voxel grid.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>camera-only 3D object detection</strong> using <strong>camera</strong>. The reported evaluation uses <strong>nuScenes, Waymo Open Dataset</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Use learned 3D object queries that sample multi-view image features through camera geometry.</p>\n<h2>How It Works</h2>\n<p>Queries reference 3D locations. The model projects references into each camera, gathers image features, and refines queries iteratively before predicting boxes.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper reports multi-camera 3D detection on nuScenes and Waymo and analyzes the contribution of its geometric sampling and iterative refinement.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2110.06922\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Calibration and camera overlap matter. Sparse query sampling can miss small or distant objects, and occlusion limits the evidence available to a query.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[3D Object Detection]] · [[Camera Geometry]] · [[Sensor Calibration]]</p>",
+    "search_text": "the driving problem camera-only 3d detection must associate features across views without explicitly constructing a dense depth map or voxel grid. inputs and outputs the method addresses camera-only 3d object detection using camera . the reported evaluation uses nuscenes, waymo open dataset . architecture intuition use learned 3d object queries that sample multi-view image features through camera geometry. how it works queries reference 3d locations. the model projects references into each camera, gathers image features, and refines queries iteratively before predicting boxes. training and evaluation the paper reports multi-camera 3d detection on nuscenes and waymo and analyzes the contribution of its geometric sampling and iterative refinement. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases calibration and camera overlap matter. sparse query sampling can miss small or distant objects, and occlusion limits the evidence available to a query. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[3d object detection]] · [[camera geometry]] · [[sensor calibration]]",
+    "backlinks": [
+      "000-Index",
+      "Camera-Geometry",
+      "Home",
+      "Sensor-Calibration"
+    ]
+  },
+  {
+    "id": "DriveDreamer",
+    "title": "DriveDreamer",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "ECCV 2024",
+    "theme": "world-models",
+    "task": "controllable driving video generation",
+    "modalities": [
+      "video",
+      "hd-map",
+      "3d-boxes",
+      "action"
+    ],
+    "datasets": [
+      "nuScenes"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "world-models",
+      "autonomous-driving"
+    ],
+    "year": "2023",
+    "tldr": "Condition driving-video diffusion on structured traffic constraints and actions, then extend generation to future prediction.",
+    "aliases": [],
+    "links": [
+      "World-Model",
+      "Scenario-Generation",
+      "HD-Map"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2309.09777",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Generated driving data becomes more useful when its road structure, traffic participants, and ego actions can be controlled explicitly.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>controllable driving video generation</strong> using <strong>video, hd-map, 3d-boxes, action</strong>. The reported evaluation uses <strong>nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Condition driving-video diffusion on structured traffic constraints and actions, then extend generation to future prediction.</p>\n<h2>How It Works</h2>\n<p>Structured scene information is encoded into a diffusion model. A multi-stage pipeline improves temporal consistency and supports action-conditioned future frames.</p>\n<h2>Training and Evaluation</h2>\n<p>The work evaluates generated video quality and explores whether generated samples support downstream driving perception.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2309.09777\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Flicker and object inconsistency can violate scene structure. Improvements on a downstream model require carefully separated real and generated training data.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[World Model]] · [[Scenario Generation]] · [[HD Map]]</p>",
+    "search_text": "the driving problem generated driving data becomes more useful when its road structure, traffic participants, and ego actions can be controlled explicitly. inputs and outputs the method addresses controllable driving video generation using video, hd-map, 3d-boxes, action . the reported evaluation uses nuscenes . architecture intuition condition driving-video diffusion on structured traffic constraints and actions, then extend generation to future prediction. how it works structured scene information is encoded into a diffusion model. a multi-stage pipeline improves temporal consistency and supports action-conditioned future frames. training and evaluation the work evaluates generated video quality and explores whether generated samples support downstream driving perception. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases flicker and object inconsistency can violate scene structure. improvements on a downstream model require carefully separated real and generated training data. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[world model]] · [[scenario generation]] · [[hd map]]",
+    "backlinks": [
+      "000-Index",
+      "Home"
+    ]
+  },
+  {
+    "id": "DriveLM",
+    "title": "DriveLM",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "ECCV 2024",
+    "theme": "vlm-vla-driving",
+    "task": "language-based driving reasoning",
+    "modalities": [
+      "camera",
+      "text"
+    ],
+    "datasets": [
+      "nuScenes",
+      "DriveLM-nuScenes"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "vlm-vla-driving",
+      "autonomous-driving"
+    ],
+    "year": "2023",
+    "tldr": "Represent driving reasoning as graph-structured visual question answering over scene context and planning decisions.",
+    "aliases": [],
+    "links": [
+      "Vision-Language-Action-Model",
+      "End-to-End-Driving",
+      "Closed-Loop-Evaluation"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2312.14150",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>A driving system may need to explain perception, prediction, and planning relationships that a single trajectory score does not capture.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>language-based driving reasoning</strong> using <strong>camera, text</strong>. The reported evaluation uses <strong>nuScenes, DriveLM-nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Represent driving reasoning as graph-structured visual question answering over scene context and planning decisions.</p>\n<h2>How It Works</h2>\n<p>The method links questions and answers about objects, interactions, and plans, and adapts a vision-language model to this driving-specific supervision.</p>\n<h2>Training and Evaluation</h2>\n<p>The work introduces language annotations and evaluates generated answers with language and task-oriented metrics.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2312.14150\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Fluent explanations can be inconsistent with the underlying scene or policy. Language metrics alone do not demonstrate improved closed-loop safety.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Vision-Language-Action Model]] · [[End-to-End Driving]] · [[Closed-Loop Evaluation]]</p>",
+    "search_text": "the driving problem a driving system may need to explain perception, prediction, and planning relationships that a single trajectory score does not capture. inputs and outputs the method addresses language-based driving reasoning using camera, text . the reported evaluation uses nuscenes, drivelm-nuscenes . architecture intuition represent driving reasoning as graph-structured visual question answering over scene context and planning decisions. how it works the method links questions and answers about objects, interactions, and plans, and adapts a vision-language model to this driving-specific supervision. training and evaluation the work introduces language annotations and evaluates generated answers with language and task-oriented metrics. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases fluent explanations can be inconsistent with the underlying scene or policy. language metrics alone do not demonstrate improved closed-loop safety. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[vision-language-action model]] · [[end-to-end driving]] · [[closed-loop evaluation]]",
+    "backlinks": [
+      "000-Index",
+      "Home",
+      "Vision-Language-Action-Model"
+    ]
+  },
+  {
+    "id": "EMMA",
+    "title": "EMMA",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "arXiv",
+    "theme": "vlm-vla-driving",
+    "task": "end-to-end multimodal driving with a language model",
+    "modalities": [
+      "camera",
+      "text",
+      "route"
+    ],
+    "datasets": [
+      "Waymo Open Dataset",
+      "nuScenes"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "vlm-vla-driving",
+      "autonomous-driving"
+    ],
+    "year": "2024",
+    "tldr": "Represent driving inputs and outputs in a multimodal language-model interface and train one model for several driving tasks.",
+    "aliases": [],
+    "links": [
+      "Vision-Language-Action-Model",
+      "End-to-End-Driving",
+      "Trajectory-Planning"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2410.23262",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Different driving tasks use separate representations and heads, limiting shared reasoning and transfer across perception, planning, and explanation.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>end-to-end multimodal driving with a language model</strong> using <strong>camera, text, route</strong>. The reported evaluation uses <strong>Waymo Open Dataset, nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Represent driving inputs and outputs in a multimodal language-model interface and train one model for several driving tasks.</p>\n<h2>How It Works</h2>\n<p>Images and textual task context enter a multimodal model that generates trajectories, scene descriptions, and other structured outputs through a unified sequence interface.</p>\n<h2>Training and Evaluation</h2>\n<p>The report evaluates motion planning, perception, and road-graph tasks and studies cross-task transfer and chain-of-thought supervision.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2410.23262\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Autoregressive output latency, geometric precision, and safety validation are important constraints. Strong benchmark results do not alone establish deployability.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Vision-Language-Action Model]] · [[End-to-End Driving]] · [[Trajectory Planning]]</p>",
+    "search_text": "the driving problem different driving tasks use separate representations and heads, limiting shared reasoning and transfer across perception, planning, and explanation. inputs and outputs the method addresses end-to-end multimodal driving with a language model using camera, text, route . the reported evaluation uses waymo open dataset, nuscenes . architecture intuition represent driving inputs and outputs in a multimodal language-model interface and train one model for several driving tasks. how it works images and textual task context enter a multimodal model that generates trajectories, scene descriptions, and other structured outputs through a unified sequence interface. training and evaluation the report evaluates motion planning, perception, and road-graph tasks and studies cross-task transfer and chain-of-thought supervision. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases autoregressive output latency, geometric precision, and safety validation are important constraints. strong benchmark results do not alone establish deployability. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[vision-language-action model]] · [[end-to-end driving]] · [[trajectory planning]]",
+    "backlinks": [
+      "000-Index",
+      "Home"
+    ]
+  },
+  {
+    "id": "Ego-Motion",
+    "title": "Ego Motion",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "The ego vehicle's change of pose between observations.",
+    "aliases": [],
+    "links": [
+      "BEVFormer",
+      "Occupancy-Grid",
+      "Multi-Object-Tracking"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>The ego vehicle's change of pose between observations. Compensating for it separates sensor movement from the movement of other road users.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[BEVFormer]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Occupancy Grid]] · [[Multi-Object Tracking]]</p>",
+    "search_text": "intuition the ego vehicle's change of pose between observations. compensating for it separates sensor movement from the movement of other road users. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[bevformer]] provides a concrete paper or system in which this concept appears. see also [[occupancy grid]] · [[multi-object tracking]]",
+    "backlinks": [
+      "000-Index",
+      "BEVFormer",
+      "Camera-LiDAR-Fusion",
+      "Temporal-Fusion"
+    ]
+  },
+  {
+    "id": "End-to-End-Driving",
+    "title": "End-to-End Driving",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Optimize a connected mapping from sensor inputs to planning or control outputs.",
+    "aliases": [],
+    "links": [
+      "UniAD",
+      "World-Model",
+      "Vision-Language-Action-Model"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Optimize a connected mapping from sensor inputs to planning or control outputs. Intermediate tasks may remain explicit, providing supervision and interpretable representations.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[UniAD]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[World Model]] · [[Vision-Language-Action Model]]</p>",
+    "search_text": "intuition optimize a connected mapping from sensor inputs to planning or control outputs. intermediate tasks may remain explicit, providing supervision and interpretable representations. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[uniad]] provides a concrete paper or system in which this concept appears. see also [[world model]] · [[vision-language-action model]]",
+    "backlinks": [
+      "000-Index",
+      "DriveLM",
+      "EMMA",
+      "Scenario-Generation",
+      "Simulation-to-Reality-Gap",
+      "UniAD",
+      "VAD"
+    ]
+  },
+  {
+    "id": "GAIA-1",
+    "title": "GAIA-1",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "arXiv",
+    "theme": "world-models",
+    "task": "generative driving world model",
+    "modalities": [
+      "video",
+      "text",
+      "action"
+    ],
+    "datasets": [
+      "proprietary driving data"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "world-models",
+      "autonomous-driving"
+    ],
+    "year": "2023",
+    "tldr": "Learn a generative model that predicts future driving video conditioned on past context, text, and vehicle actions.",
+    "aliases": [],
+    "links": [
+      "World-Model",
+      "Scenario-Generation",
+      "Closed-Loop-Evaluation"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2309.17080",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>A driving simulator needs diverse, controllable futures that preserve visual and behavioral consistency.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>generative driving world model</strong> using <strong>video, text, action</strong>. The reported evaluation uses <strong>proprietary driving data</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Learn a generative model that predicts future driving video conditioned on past context, text, and vehicle actions.</p>\n<h2>How It Works</h2>\n<p>The system combines a learned video representation with autoregressive sequence modeling and video generation, using conditioning to control scene content and ego behavior.</p>\n<h2>Training and Evaluation</h2>\n<p>The report presents generated driving sequences and qualitative controllability, with examples of scene, action, and text conditioning.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2309.17080\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Visual plausibility does not guarantee geometric or physical correctness. Proprietary training data and limited standardized metrics complicate comparison.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[World Model]] · [[Scenario Generation]] · [[Closed-Loop Evaluation]]</p>",
+    "search_text": "the driving problem a driving simulator needs diverse, controllable futures that preserve visual and behavioral consistency. inputs and outputs the method addresses generative driving world model using video, text, action . the reported evaluation uses proprietary driving data . architecture intuition learn a generative model that predicts future driving video conditioned on past context, text, and vehicle actions. how it works the system combines a learned video representation with autoregressive sequence modeling and video generation, using conditioning to control scene content and ego behavior. training and evaluation the report presents generated driving sequences and qualitative controllability, with examples of scene, action, and text conditioning. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases visual plausibility does not guarantee geometric or physical correctness. proprietary training data and limited standardized metrics complicate comparison. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[world model]] · [[scenario generation]] · [[closed-loop evaluation]]",
+    "backlinks": [
+      "000-Index",
+      "Home",
+      "World-Model"
+    ]
+  },
+  {
+    "id": "GameFormer",
+    "title": "GameFormer",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "ICCV 2023",
+    "theme": "prediction",
+    "task": "interaction-aware joint motion prediction",
+    "modalities": [
+      "agent-tracks",
+      "hd-map"
+    ],
+    "datasets": [
+      "Waymo Open Motion Dataset",
+      "nuScenes"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "prediction",
+      "autonomous-driving"
+    ],
+    "year": "2023",
+    "tldr": "Model prediction as iterative interaction among agents, with each agent refining its future in response to the others.",
+    "aliases": [],
+    "links": [
+      "Trajectory-Prediction",
+      "Multimodal-Prediction",
+      "Closed-Loop-Evaluation"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2303.05760",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Independent marginal forecasts can overlook how one agent's chosen action changes another agent's response.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>interaction-aware joint motion prediction</strong> using <strong>agent-tracks, hd-map</strong>. The reported evaluation uses <strong>Waymo Open Motion Dataset, nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Model prediction as iterative interaction among agents, with each agent refining its future in response to the others.</p>\n<h2>How It Works</h2>\n<p>An encoder represents the scene, and repeated decoder stages update agent futures using cross-agent interaction before producing joint predictions.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper studies joint prediction and interaction on motion-forecasting datasets using benchmark trajectory metrics.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2303.05760\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>A learned response model is only an approximation of human decision-making. Joint futures are harder to evaluate than marginal trajectories.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Trajectory Prediction]] · [[Multimodal Prediction]] · [[Closed-Loop Evaluation]]</p>",
+    "search_text": "the driving problem independent marginal forecasts can overlook how one agent's chosen action changes another agent's response. inputs and outputs the method addresses interaction-aware joint motion prediction using agent-tracks, hd-map . the reported evaluation uses waymo open motion dataset, nuscenes . architecture intuition model prediction as iterative interaction among agents, with each agent refining its future in response to the others. how it works an encoder represents the scene, and repeated decoder stages update agent futures using cross-agent interaction before producing joint predictions. training and evaluation the paper studies joint prediction and interaction on motion-forecasting datasets using benchmark trajectory metrics. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases a learned response model is only an approximation of human decision-making. joint futures are harder to evaluate than marginal trajectories. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[trajectory prediction]] · [[multimodal prediction]] · [[closed-loop evaluation]]",
+    "backlinks": [
+      "000-Index",
+      "Closed-Loop-Evaluation",
+      "Home"
+    ]
+  },
+  {
+    "id": "HD-Map",
+    "title": "HD Map",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "A structured prior describing lanes, boundaries, topology, and traffic controls.",
+    "aliases": [],
+    "links": [
+      "Wayformer",
+      "Trajectory-Planning",
+      "Closed-Loop-Evaluation"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>A structured prior describing lanes, boundaries, topology, and traffic controls. Online mapping reduces dependence on a stale prior but must infer geometry from current sensors.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[Wayformer]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Trajectory Planning]] · [[Closed-Loop Evaluation]]</p>",
+    "search_text": "intuition a structured prior describing lanes, boundaries, topology, and traffic controls. online mapping reduces dependence on a stale prior but must infer geometry from current sensors. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[wayformer]] provides a concrete paper or system in which this concept appears. see also [[trajectory planning]] · [[closed-loop evaluation]]",
+    "backlinks": [
+      "000-Index",
+      "DriveDreamer",
+      "Motion-Transformer",
+      "Multimodal-Prediction",
+      "Trajectory-Prediction",
+      "VAD",
+      "Wayformer"
+    ]
+  },
+  {
+    "id": "Home",
+    "title": "Autonomous Driving Wiki",
+    "note_type": "navigation",
+    "authors": "",
+    "venue": "",
+    "theme": "",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "index",
+      "meta"
+    ],
+    "year": "",
+    "tldr": "Reading paths and a concept map for autonomous-driving research.",
+    "aliases": [],
+    "links": [
+      "LiDAR",
+      "3D-Object-Detection",
+      "PointPillars",
+      "CenterPoint",
+      "Bird's-Eye-View",
+      "DETR3D",
+      "BEVFormer",
+      "BEVFusion",
+      "Occupancy-Grid",
+      "SurroundOcc",
+      "Trajectory-Prediction",
+      "Wayformer",
+      "Motion-Transformer",
+      "GameFormer",
+      "Trajectory-Planning",
+      "PDM",
+      "nuPlan",
+      "NAVSIM",
+      "Imitation-Learning",
+      "Covariate-Shift",
+      "ChauffeurNet",
+      "Learning-from-All-Vehicles",
+      "UniAD",
+      "VAD",
+      "Closed-Loop-Evaluation",
+      "World-Model",
+      "GAIA-1",
+      "DriveDreamer",
+      "Vision-Language-Action-Model",
+      "DriveLM",
+      "EMMA",
+      "nuScenes",
+      "Waymo-Open-Dataset",
+      "CARLA",
+      "Open-Loop-Evaluation",
+      "Simulation-to-Reality-Gap",
+      "000-Index"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h1>Autonomous Driving Wiki</h1>\n<p>An intuition-first knowledge base for the full driving stack. Start with a driving problem, understand the representation and system pipeline, then inspect the evaluation protocol and reported numbers.</p>\n<h2>System Map</h2>\n<p><strong>Sensors → Perception → Prediction → Planning → Control</strong></p>\n<p>Simulation, datasets, world models, and safety evaluation connect every stage.</p>\n<h2>Reading Paths</h2>\n<h3>1. Modern BEV perception</h3>\n<p>[[LiDAR]] → [[3D Object Detection]] → [[PointPillars]] → [[CenterPoint]] → [[Bird's-Eye View]] → [[DETR3D]] → [[BEVFormer]] → [[BEVFusion]] → [[Occupancy Grid]] → [[SurroundOcc]]</p>\n<h3>2. Prediction and planning</h3>\n<p>[[Trajectory Prediction]] → [[Wayformer]] → [[Motion Transformer]] → [[GameFormer]] → [[Trajectory Planning]] → [[PDM]] → [[nuPlan]] → [[NAVSIM]]</p>\n<h3>3. End-to-end driving</h3>\n<p>[[Imitation Learning]] → [[Covariate Shift]] → [[ChauffeurNet]] → [[Learning from All Vehicles]] → [[UniAD]] → [[VAD]] → [[Closed-Loop Evaluation]]</p>\n<h3>4. World models and language-based driving</h3>\n<p>[[World Model]] → [[GAIA-1]] → [[DriveDreamer]] → [[Vision-Language-Action Model]] → [[DriveLM]] → [[EMMA]]</p>\n<h3>5. Datasets and evaluation</h3>\n<p>[[nuScenes]] → [[Waymo Open Dataset]] → [[CARLA]] → [[Open-Loop Evaluation]] → [[Closed-Loop Evaluation]] → [[Simulation-to-Reality Gap]]</p>\n<h2>Research Questions</h2>\n<ul>\n<li>What sensors and history does the method consume?</li>\n<li>What representation connects modules?</li>\n<li>Does evaluation measure open-loop imitation or interactive behavior?</li>\n<li>Which dataset version, split, and metric definition produced the number?</li>\n<li>What happens under occlusion, missing sensors, unusual agents, and distribution shift?</li>\n</ul>\n<h2>Full Index</h2>\n<p>See [[000 Index]] for every paper and concept.</p>",
+    "search_text": "autonomous driving wiki an intuition-first knowledge base for the full driving stack. start with a driving problem, understand the representation and system pipeline, then inspect the evaluation protocol and reported numbers. system map sensors → perception → prediction → planning → control simulation, datasets, world models, and safety evaluation connect every stage. reading paths 1. modern bev perception [[lidar]] → [[3d object detection]] → [[pointpillars]] → [[centerpoint]] → [[bird's-eye view]] → [[detr3d]] → [[bevformer]] → [[bevfusion]] → [[occupancy grid]] → [[surroundocc]] 2. prediction and planning [[trajectory prediction]] → [[wayformer]] → [[motion transformer]] → [[gameformer]] → [[trajectory planning]] → [[pdm]] → [[nuplan]] → [[navsim]] 3. end-to-end driving [[imitation learning]] → [[covariate shift]] → [[chauffeurnet]] → [[learning from all vehicles]] → [[uniad]] → [[vad]] → [[closed-loop evaluation]] 4. world models and language-based driving [[world model]] → [[gaia-1]] → [[drivedreamer]] → [[vision-language-action model]] → [[drivelm]] → [[emma]] 5. datasets and evaluation [[nuscenes]] → [[waymo open dataset]] → [[carla]] → [[open-loop evaluation]] → [[closed-loop evaluation]] → [[simulation-to-reality gap]] research questions what sensors and history does the method consume? what representation connects modules? does evaluation measure open-loop imitation or interactive behavior? which dataset version, split, and metric definition produced the number? what happens under occlusion, missing sensors, unusual agents, and distribution shift? full index see [[000 index]] for every paper and concept.",
+    "backlinks": [
+      "000-Index"
+    ]
+  },
+  {
+    "id": "Imitation-Learning",
+    "title": "Imitation Learning",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Learn a policy from expert state-action examples.",
+    "aliases": [],
+    "links": [
+      "ChauffeurNet",
+      "Covariate-Shift",
+      "Simulation-to-Reality-Gap"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Learn a policy from expert state-action examples. The central deployment challenge is acting correctly after the learner enters states absent from the demonstrations.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[ChauffeurNet]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Covariate Shift]] · [[Simulation-to-Reality Gap]]</p>",
+    "search_text": "intuition learn a policy from expert state-action examples. the central deployment challenge is acting correctly after the learner enters states absent from the demonstrations. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[chauffeurnet]] provides a concrete paper or system in which this concept appears. see also [[covariate shift]] · [[simulation-to-reality gap]]",
+    "backlinks": [
+      "000-Index",
+      "ChauffeurNet",
+      "Collision-Rate",
+      "Home",
+      "Learning-from-All-Vehicles",
+      "Vehicle-Dynamics"
+    ]
+  },
+  {
+    "id": "Learning-from-All-Vehicles",
+    "title": "Learning from All Vehicles",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "CVPR 2022",
+    "theme": "end-to-end-driving",
+    "task": "closed-loop imitation learning",
+    "modalities": [
+      "camera",
+      "lidar"
+    ],
+    "datasets": [
+      "CARLA"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "end-to-end-driving",
+      "autonomous-driving"
+    ],
+    "year": "2022",
+    "tldr": "Learn from trajectories and sensor views associated with every vehicle in the simulator, greatly expanding supervision.",
+    "aliases": [],
+    "links": [
+      "Imitation-Learning",
+      "Closed-Loop-Evaluation",
+      "CARLA",
+      "Covariate-Shift"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2203.11934",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Expert data collected only from the ego vehicle provides limited coverage of other behaviors and viewpoints in the same traffic scene.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>closed-loop imitation learning</strong> using <strong>camera, lidar</strong>. The reported evaluation uses <strong>CARLA</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Learn from trajectories and sensor views associated with every vehicle in the simulator, greatly expanding supervision.</p>\n<h2>How It Works</h2>\n<p>The method collects per-vehicle experiences, learns perception and driving features, and distills useful privileged information into a deployable policy.</p>\n<h2>Training and Evaluation</h2>\n<p>The authors evaluate closed-loop driving in CARLA and study data scaling, supervision, and sensor configurations.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2203.11934\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Simulator-generated experts and privileged information can create a simulation-to-reality gap. Additional viewpoints do not by themselves cover real-world long-tail events.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Imitation Learning]] · [[Closed-Loop Evaluation]] · [[CARLA]] · [[Covariate Shift]]</p>",
+    "search_text": "the driving problem expert data collected only from the ego vehicle provides limited coverage of other behaviors and viewpoints in the same traffic scene. inputs and outputs the method addresses closed-loop imitation learning using camera, lidar . the reported evaluation uses carla . architecture intuition learn from trajectories and sensor views associated with every vehicle in the simulator, greatly expanding supervision. how it works the method collects per-vehicle experiences, learns perception and driving features, and distills useful privileged information into a deployable policy. training and evaluation the authors evaluate closed-loop driving in carla and study data scaling, supervision, and sensor configurations. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases simulator-generated experts and privileged information can create a simulation-to-reality gap. additional viewpoints do not by themselves cover real-world long-tail events. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[imitation learning]] · [[closed-loop evaluation]] · [[carla]] · [[covariate shift]]",
+    "backlinks": [
+      "000-Index",
+      "Home"
+    ]
+  },
+  {
+    "id": "LiDAR",
+    "title": "LiDAR",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "An active sensor that estimates distance from laser returns.",
+    "aliases": [],
+    "links": [
+      "PointPillars",
+      "Camera-Geometry",
+      "Sensor-Calibration"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>An active sensor that estimates distance from laser returns. It provides direct geometry but produces sparse, irregular point clouds whose density changes with range and surface properties.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[PointPillars]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Camera Geometry]] · [[Sensor Calibration]]</p>",
+    "search_text": "intuition an active sensor that estimates distance from laser returns. it provides direct geometry but produces sparse, irregular point clouds whose density changes with range and surface properties. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[pointpillars]] provides a concrete paper or system in which this concept appears. see also [[camera geometry]] · [[sensor calibration]]",
+    "backlinks": [
+      "000-Index",
+      "3D-Object-Detection",
+      "Bird's-Eye-View",
+      "Home",
+      "PointPillars"
+    ]
+  },
+  {
+    "id": "Motion-Transformer",
+    "title": "Motion Transformer",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "NeurIPS 2022",
+    "theme": "prediction",
+    "task": "multimodal motion prediction",
+    "modalities": [
+      "agent-tracks",
+      "hd-map"
+    ],
+    "datasets": [
+      "Waymo Open Motion Dataset",
+      "Argoverse"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "prediction",
+      "autonomous-driving"
+    ],
+    "year": "2022",
+    "tldr": "Combine a global scene encoder with iterative motion-query refinement and contrastive training for plausible futures.",
+    "aliases": [],
+    "links": [
+      "Trajectory-Prediction",
+      "Multimodal-Prediction",
+      "HD-Map"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2209.13508",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Motion forecasting requires both global scene context and fine-grained, multimodal trajectory generation.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>multimodal motion prediction</strong> using <strong>agent-tracks, hd-map</strong>. The reported evaluation uses <strong>Waymo Open Motion Dataset, Argoverse</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Combine a global scene encoder with iterative motion-query refinement and contrastive training for plausible futures.</p>\n<h2>How It Works</h2>\n<p>Scene tokens encode agents and map elements. Motion queries generate candidate trajectories, then refinement modules improve candidates and score their likelihood.</p>\n<h2>Training and Evaluation</h2>\n<p>The work evaluates trajectory accuracy, diversity, and calibration on large motion-forecasting datasets.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2209.13508\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Candidate generation can still collapse onto common behaviors. Long-horizon uncertainty and unusual interactions remain difficult.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Trajectory Prediction]] · [[Multimodal Prediction]] · [[HD Map]]</p>",
+    "search_text": "the driving problem motion forecasting requires both global scene context and fine-grained, multimodal trajectory generation. inputs and outputs the method addresses multimodal motion prediction using agent-tracks, hd-map . the reported evaluation uses waymo open motion dataset, argoverse . architecture intuition combine a global scene encoder with iterative motion-query refinement and contrastive training for plausible futures. how it works scene tokens encode agents and map elements. motion queries generate candidate trajectories, then refinement modules improve candidates and score their likelihood. training and evaluation the work evaluates trajectory accuracy, diversity, and calibration on large motion-forecasting datasets. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases candidate generation can still collapse onto common behaviors. long-horizon uncertainty and unusual interactions remain difficult. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[trajectory prediction]] · [[multimodal prediction]] · [[hd map]]",
+    "backlinks": [
+      "000-Index",
+      "Home"
+    ]
+  },
+  {
+    "id": "Multi-Object-Tracking",
+    "title": "Multi-Object Tracking",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Associate detections over time and estimate persistent object states.",
+    "aliases": [],
+    "links": [
+      "CenterPoint",
+      "Coordinate-Frames",
+      "Trajectory-Prediction"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Associate detections over time and estimate persistent object states. Identity stability and velocity estimates matter to prediction, while false detections can create false tracks.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[CenterPoint]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Coordinate Frames]] · [[Trajectory Prediction]]</p>",
+    "search_text": "intuition associate detections over time and estimate persistent object states. identity stability and velocity estimates matter to prediction, while false detections can create false tracks. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[centerpoint]] provides a concrete paper or system in which this concept appears. see also [[coordinate frames]] · [[trajectory prediction]]",
+    "backlinks": [
+      "000-Index",
+      "CenterPoint",
+      "Ego-Motion",
+      "Occupancy-Grid",
+      "Waymo-Open-Dataset",
+      "nuScenes"
+    ]
+  },
+  {
+    "id": "Multimodal-Prediction",
+    "title": "Multimodal Prediction",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Represent several plausible futures rather than averaging incompatible behaviors.",
+    "aliases": [],
+    "links": [
+      "Wayformer",
+      "HD-Map",
+      "Trajectory-Planning"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Represent several plausible futures rather than averaging incompatible behaviors. Candidate probabilities and diversity matter when an agent could turn, stop, or continue.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[Wayformer]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[HD Map]] · [[Trajectory Planning]]</p>",
+    "search_text": "intuition represent several plausible futures rather than averaging incompatible behaviors. candidate probabilities and diversity matter when an agent could turn, stop, or continue. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[wayformer]] provides a concrete paper or system in which this concept appears. see also [[hd map]] · [[trajectory planning]]",
+    "backlinks": [
+      "000-Index",
+      "Coordinate-Frames",
+      "GameFormer",
+      "Motion-Transformer",
+      "Trajectory-Prediction",
+      "Wayformer"
+    ]
+  },
+  {
+    "id": "NAVSIM",
+    "title": "NAVSIM",
+    "note_type": "benchmark",
+    "authors": "",
+    "venue": "NeurIPS 2024 Datasets and Benchmarks",
+    "theme": "datasets-benchmarks",
+    "task": "non-reactive pseudo-closed-loop planning evaluation",
+    "modalities": [
+      "camera",
+      "lidar",
+      "agent-tracks"
+    ],
+    "datasets": [
+      "NAVSIM",
+      "OpenScene"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "datasets-benchmarks",
+      "autonomous-driving"
+    ],
+    "year": "2024",
+    "tldr": "Evaluate short-horizon plans with a non-reactive simulator and a score combining progress, collisions, drivable area, time-to-collision, and comfort.",
+    "aliases": [],
+    "links": [
+      "Closed-Loop-Evaluation",
+      "Open-Loop-Evaluation",
+      "Collision-Rate",
+      "Trajectory-Planning"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2406.15349",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Open-loop error ignores closed-loop behavior, while full reactive simulation is expensive and can be difficult to reproduce.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>non-reactive pseudo-closed-loop planning evaluation</strong> using <strong>camera, lidar, agent-tracks</strong>. The reported evaluation uses <strong>NAVSIM, OpenScene</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Evaluate short-horizon plans with a non-reactive simulator and a score combining progress, collisions, drivable area, time-to-collision, and comfort.</p>\n<h2>How It Works</h2>\n<p>Methods consume sensor and scene inputs and output a planned trajectory. NAVSIM rolls out the ego proposal under a simplified environment model and computes the PDM-style score.</p>\n<h2>Training and Evaluation</h2>\n<p>The benchmark reports component metrics and an aggregate driving score under a specified split and sensor setup.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2406.15349\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Non-reactive agents do not respond to ego behavior. The pseudo-simulation metric is a proxy, not a substitute for interactive or real-world validation.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Closed-Loop Evaluation]] · [[Open-Loop Evaluation]] · [[Collision Rate]] · [[Trajectory Planning]]</p>",
+    "search_text": "the driving problem open-loop error ignores closed-loop behavior, while full reactive simulation is expensive and can be difficult to reproduce. inputs and outputs the method addresses non-reactive pseudo-closed-loop planning evaluation using camera, lidar, agent-tracks . the reported evaluation uses navsim, openscene . architecture intuition evaluate short-horizon plans with a non-reactive simulator and a score combining progress, collisions, drivable area, time-to-collision, and comfort. how it works methods consume sensor and scene inputs and output a planned trajectory. navsim rolls out the ego proposal under a simplified environment model and computes the pdm-style score. training and evaluation the benchmark reports component metrics and an aggregate driving score under a specified split and sensor setup. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases non-reactive agents do not respond to ego behavior. the pseudo-simulation metric is a proxy, not a substitute for interactive or real-world validation. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[closed-loop evaluation]] · [[open-loop evaluation]] · [[collision rate]] · [[trajectory planning]]",
+    "backlinks": [
+      "000-Index",
+      "Collision-Rate",
+      "Home"
+    ]
+  },
+  {
+    "id": "Occupancy-Grid",
+    "title": "Occupancy Grid",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "A spatial grid describing whether cells are occupied and optionally their semantic class or motion.",
+    "aliases": [],
+    "links": [
+      "SurroundOcc",
+      "Multi-Object-Tracking",
+      "Coordinate-Frames"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>A spatial grid describing whether cells are occupied and optionally their semantic class or motion. It represents obstacles that do not fit predefined object categories or boxes.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[SurroundOcc]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Multi-Object Tracking]] · [[Coordinate Frames]]</p>",
+    "search_text": "intuition a spatial grid describing whether cells are occupied and optionally their semantic class or motion. it represents obstacles that do not fit predefined object categories or boxes. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[surroundocc]] provides a concrete paper or system in which this concept appears. see also [[multi-object tracking]] · [[coordinate frames]]",
+    "backlinks": [
+      "000-Index",
+      "Ego-Motion",
+      "Home",
+      "SurroundOcc",
+      "Temporal-Fusion",
+      "UniAD"
+    ]
+  },
+  {
+    "id": "Open-Loop-Evaluation",
+    "title": "Open-Loop Evaluation",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Compare a predicted trajectory with a recorded future without letting the prediction change the scene.",
+    "aliases": [],
+    "links": [
+      "UniAD",
+      "Collision-Rate",
+      "Vehicle-Dynamics"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Compare a predicted trajectory with a recorded future without letting the prediction change the scene. It is efficient for imitation analysis but does not measure interactive safety.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[UniAD]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Collision Rate]] · [[Vehicle Dynamics]]</p>",
+    "search_text": "intuition compare a predicted trajectory with a recorded future without letting the prediction change the scene. it is efficient for imitation analysis but does not measure interactive safety. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[uniad]] provides a concrete paper or system in which this concept appears. see also [[collision rate]] · [[vehicle dynamics]]",
+    "backlinks": [
+      "000-Index",
+      "Closed-Loop-Evaluation",
+      "Home",
+      "NAVSIM",
+      "Trajectory-Planning",
+      "UniAD",
+      "VAD",
+      "nuPlan"
+    ]
+  },
+  {
+    "id": "PDM",
+    "title": "PDM",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "CoRL 2023",
+    "theme": "planning-control",
+    "task": "closed-loop trajectory planning",
+    "modalities": [
+      "perception-state",
+      "hd-map"
+    ],
+    "datasets": [
+      "nuPlan"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "planning-control",
+      "autonomous-driving"
+    ],
+    "year": "2023",
+    "tldr": "Combine a learned proposal and selection mechanism with rule-based trajectory refinement and evaluate the resulting planner in simulation.",
+    "aliases": [],
+    "links": [
+      "Trajectory-Planning",
+      "Closed-Loop-Evaluation",
+      "Vehicle-Dynamics"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2306.07962",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Imitation performance alone does not reveal whether a planner remains safe and comfortable in a reactive closed loop.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>closed-loop trajectory planning</strong> using <strong>perception-state, hd-map</strong>. The reported evaluation uses <strong>nuPlan</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Combine a learned proposal and selection mechanism with rule-based trajectory refinement and evaluate the resulting planner in simulation.</p>\n<h2>How It Works</h2>\n<p>PDM generates candidate trajectories, scores them using learned and driving-cost signals, and applies closed-loop corrections before vehicle control.</p>\n<h2>Training and Evaluation</h2>\n<p>The work uses nuPlan closed-loop and open-loop settings and emphasizes progress, collisions, comfort, and rule compliance.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2306.07962\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Handcrafted costs can encode assumptions that fail in unusual scenes. Simulator scores may not transfer directly to real-road safety.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Trajectory Planning]] · [[Closed-Loop Evaluation]] · [[Vehicle Dynamics]]</p>",
+    "search_text": "the driving problem imitation performance alone does not reveal whether a planner remains safe and comfortable in a reactive closed loop. inputs and outputs the method addresses closed-loop trajectory planning using perception-state, hd-map . the reported evaluation uses nuplan . architecture intuition combine a learned proposal and selection mechanism with rule-based trajectory refinement and evaluate the resulting planner in simulation. how it works pdm generates candidate trajectories, scores them using learned and driving-cost signals, and applies closed-loop corrections before vehicle control. training and evaluation the work uses nuplan closed-loop and open-loop settings and emphasizes progress, collisions, comfort, and rule compliance. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases handcrafted costs can encode assumptions that fail in unusual scenes. simulator scores may not transfer directly to real-road safety. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[trajectory planning]] · [[closed-loop evaluation]] · [[vehicle dynamics]]",
+    "backlinks": [
+      "000-Index",
+      "Home",
+      "Trajectory-Planning",
+      "Vehicle-Dynamics"
+    ]
+  },
+  {
+    "id": "PointPillars",
+    "title": "PointPillars",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "CVPR 2019",
+    "theme": "perception",
+    "task": "3D object detection",
+    "modalities": [
+      "lidar"
+    ],
+    "datasets": [
+      "KITTI"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "perception",
+      "autonomous-driving",
+      "3d"
+    ],
+    "year": "2019",
+    "tldr": "Organize points into vertical pillars and learn a 2D pseudo-image representation for a standard detection backbone.",
+    "aliases": [],
+    "links": [
+      "Bird's-Eye-View",
+      "3D-Object-Detection",
+      "LiDAR"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "1812.05784",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>A detector must localize objects in sparse, unordered point clouds while remaining fast enough for driving.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>3D object detection</strong> using <strong>lidar</strong>. The reported evaluation uses <strong>KITTI</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Organize points into vertical pillars and learn a 2D pseudo-image representation for a standard detection backbone.</p>\n<h2>How It Works</h2>\n<p>A point encoder produces features for each occupied pillar. Scattering places those features on a bird's-eye grid, after which a 2D convolutional network predicts oriented 3D boxes.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates 3D and bird's-eye detection on KITTI, including its standard difficulty levels, and studies accuracy together with runtime.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/1812.05784\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Fixed grids and hand-designed input features can lose fine geometric detail; performance also depends on the LiDAR and object distribution represented in training.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Bird's-Eye View]] · [[3D Object Detection]] · [[LiDAR]]</p>",
+    "search_text": "the driving problem a detector must localize objects in sparse, unordered point clouds while remaining fast enough for driving. inputs and outputs the method addresses 3d object detection using lidar . the reported evaluation uses kitti . architecture intuition organize points into vertical pillars and learn a 2d pseudo-image representation for a standard detection backbone. how it works a point encoder produces features for each occupied pillar. scattering places those features on a bird's-eye grid, after which a 2d convolutional network predicts oriented 3d boxes. training and evaluation the paper evaluates 3d and bird's-eye detection on kitti, including its standard difficulty levels, and studies accuracy together with runtime. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases fixed grids and hand-designed input features can lose fine geometric detail; performance also depends on the lidar and object distribution represented in training. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[bird's-eye view]] · [[3d object detection]] · [[lidar]]",
+    "backlinks": [
+      "000-Index",
+      "3D-Object-Detection",
+      "Bird's-Eye-View",
+      "Home",
+      "LiDAR"
+    ]
+  },
+  {
+    "id": "Scenario-Generation",
+    "title": "Scenario Generation",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Create controlled traffic situations by replaying logs, sampling parameters, or generating scenes.",
+    "aliases": [],
+    "links": [
+      "CARLA",
+      "End-to-End-Driving",
+      "World-Model"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Create controlled traffic situations by replaying logs, sampling parameters, or generating scenes. Useful generation targets meaningful failure modes and preserves behavioral constraints.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[CARLA]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[End-to-End Driving]] · [[World Model]]</p>",
+    "search_text": "intuition create controlled traffic situations by replaying logs, sampling parameters, or generating scenes. useful generation targets meaningful failure modes and preserves behavioral constraints. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[carla]] provides a concrete paper or system in which this concept appears. see also [[end-to-end driving]] · [[world model]]",
+    "backlinks": [
+      "000-Index",
+      "CARLA",
+      "Covariate-Shift",
+      "DriveDreamer",
+      "GAIA-1",
+      "Simulation-to-Reality-Gap"
+    ]
+  },
+  {
+    "id": "Sensor-Calibration",
+    "title": "Sensor Calibration",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Estimation and maintenance of intrinsic and extrinsic sensor parameters plus time alignment.",
+    "aliases": [],
+    "links": [
+      "DETR3D",
+      "Camera-LiDAR-Fusion",
+      "Temporal-Fusion"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Estimation and maintenance of intrinsic and extrinsic sensor parameters plus time alignment. Small angular or timing errors can become large spatial errors at long range.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[DETR3D]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Camera-LiDAR Fusion]] · [[Temporal Fusion]]</p>",
+    "search_text": "intuition estimation and maintenance of intrinsic and extrinsic sensor parameters plus time alignment. small angular or timing errors can become large spatial errors at long range. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[detr3d]] provides a concrete paper or system in which this concept appears. see also [[camera-lidar fusion]] · [[temporal fusion]]",
+    "backlinks": [
+      "000-Index",
+      "BEVFusion",
+      "Camera-Geometry",
+      "DETR3D",
+      "LiDAR",
+      "Waymo-Open-Dataset",
+      "nuScenes"
+    ]
+  },
+  {
+    "id": "Simulation-to-Reality-Gap",
+    "title": "Simulation-to-Reality Gap",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "The difference between simulated and real sensors, behavior, dynamics, and scenarios.",
+    "aliases": [],
+    "links": [
+      "CARLA",
+      "Scenario-Generation",
+      "End-to-End-Driving"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>The difference between simulated and real sensors, behavior, dynamics, and scenarios. Transfer improves when each source of mismatch is identified and tested.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[CARLA]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Scenario Generation]] · [[End-to-End Driving]]</p>",
+    "search_text": "intuition the difference between simulated and real sensors, behavior, dynamics, and scenarios. transfer improves when each source of mismatch is identified and tested. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[carla]] provides a concrete paper or system in which this concept appears. see also [[scenario generation]] · [[end-to-end driving]]",
+    "backlinks": [
+      "000-Index",
+      "CARLA",
+      "Covariate-Shift",
+      "Home",
+      "Imitation-Learning"
+    ]
+  },
+  {
+    "id": "SurroundOcc",
+    "title": "SurroundOcc",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "ICCV 2023",
+    "theme": "perception",
+    "task": "multi-camera 3D semantic occupancy prediction",
+    "modalities": [
+      "camera"
+    ],
+    "datasets": [
+      "nuScenes"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "perception",
+      "autonomous-driving",
+      "multi-camera"
+    ],
+    "year": "2023",
+    "tldr": "Predict dense semantic occupancy from surround-view images using multi-scale 3D features.",
+    "aliases": [],
+    "links": [
+      "Occupancy-Grid",
+      "Bird's-Eye-View",
+      "Temporal-Fusion"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2303.09551",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Object boxes describe only part of a scene; driving also needs the shape and free space of unlabelled or irregular obstacles.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>multi-camera 3D semantic occupancy prediction</strong> using <strong>camera</strong>. The reported evaluation uses <strong>nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Predict dense semantic occupancy from surround-view images using multi-scale 3D features.</p>\n<h2>How It Works</h2>\n<p>Images are lifted into 3D features, cross-view interaction builds spatial context, and a coarse-to-fine decoder predicts occupancy and semantics. The pipeline also constructs dense occupancy supervision from available annotations.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates semantic occupancy on nuScenes with intersection-over-union metrics and studies dense supervision and architectural choices.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2303.09551\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Generated occupancy labels inherit limitations from sparse sensing and annotation aggregation. Dense 3D prediction is memory-intensive, especially at fine resolution.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Occupancy Grid]] · [[Bird's-Eye View]] · [[Temporal Fusion]]</p>",
+    "search_text": "the driving problem object boxes describe only part of a scene; driving also needs the shape and free space of unlabelled or irregular obstacles. inputs and outputs the method addresses multi-camera 3d semantic occupancy prediction using camera . the reported evaluation uses nuscenes . architecture intuition predict dense semantic occupancy from surround-view images using multi-scale 3d features. how it works images are lifted into 3d features, cross-view interaction builds spatial context, and a coarse-to-fine decoder predicts occupancy and semantics. the pipeline also constructs dense occupancy supervision from available annotations. training and evaluation the paper evaluates semantic occupancy on nuscenes with intersection-over-union metrics and studies dense supervision and architectural choices. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases generated occupancy labels inherit limitations from sparse sensing and annotation aggregation. dense 3d prediction is memory-intensive, especially at fine resolution. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[occupancy grid]] · [[bird's-eye view]] · [[temporal fusion]]",
+    "backlinks": [
+      "000-Index",
+      "Home",
+      "Occupancy-Grid"
+    ]
+  },
+  {
+    "id": "Temporal-Fusion",
+    "title": "Temporal Fusion",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Aggregate information across frames after compensating for ego and agent motion.",
+    "aliases": [],
+    "links": [
+      "BEVFormer",
+      "Ego-Motion",
+      "Occupancy-Grid"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Aggregate information across frames after compensating for ego and agent motion. History can reveal occluded structure and velocity but can also smear moving objects when alignment is wrong.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[BEVFormer]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Ego Motion]] · [[Occupancy Grid]]</p>",
+    "search_text": "intuition aggregate information across frames after compensating for ego and agent motion. history can reveal occluded structure and velocity but can also smear moving objects when alignment is wrong. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[bevformer]] provides a concrete paper or system in which this concept appears. see also [[ego motion]] · [[occupancy grid]]",
+    "backlinks": [
+      "000-Index",
+      "BEVFormer",
+      "BEVFusion",
+      "Camera-LiDAR-Fusion",
+      "Sensor-Calibration",
+      "SurroundOcc"
+    ]
+  },
+  {
+    "id": "Trajectory-Planning",
+    "title": "Trajectory Planning",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Choose a time-parametrized ego path that balances progress, safety, legality, and comfort.",
+    "aliases": [],
+    "links": [
+      "PDM",
+      "Closed-Loop-Evaluation",
+      "Open-Loop-Evaluation"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Choose a time-parametrized ego path that balances progress, safety, legality, and comfort. It must respect vehicle limits and uncertainty in other agents' futures.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[PDM]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Closed-Loop Evaluation]] · [[Open-Loop Evaluation]]</p>",
+    "search_text": "intuition choose a time-parametrized ego path that balances progress, safety, legality, and comfort. it must respect vehicle limits and uncertainty in other agents' futures. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[pdm]] provides a concrete paper or system in which this concept appears. see also [[closed-loop evaluation]] · [[open-loop evaluation]]",
+    "backlinks": [
+      "000-Index",
+      "ChauffeurNet",
+      "EMMA",
+      "HD-Map",
+      "Home",
+      "Multimodal-Prediction",
+      "NAVSIM",
+      "PDM",
+      "VAD",
+      "nuPlan"
+    ]
+  },
+  {
+    "id": "Trajectory-Prediction",
+    "title": "Trajectory Prediction",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "Forecast other agents' future positions over a time horizon from history and scene context.",
+    "aliases": [],
+    "links": [
+      "Wayformer",
+      "Multimodal-Prediction",
+      "HD-Map"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>Forecast other agents' future positions over a time horizon from history and scene context. A planner needs uncertainty and interaction assumptions, not only one most-likely path.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[Wayformer]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Multimodal Prediction]] · [[HD Map]]</p>",
+    "search_text": "intuition forecast other agents' future positions over a time horizon from history and scene context. a planner needs uncertainty and interaction assumptions, not only one most-likely path. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[wayformer]] provides a concrete paper or system in which this concept appears. see also [[multimodal prediction]] · [[hd map]]",
+    "backlinks": [
+      "000-Index",
+      "Coordinate-Frames",
+      "GameFormer",
+      "Home",
+      "Motion-Transformer",
+      "Multi-Object-Tracking",
+      "UniAD",
+      "Wayformer",
+      "Waymo-Open-Dataset"
+    ]
+  },
+  {
+    "id": "UniAD",
+    "title": "UniAD",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "CVPR 2023",
+    "theme": "end-to-end-driving",
+    "task": "planning-oriented unified autonomous driving",
+    "modalities": [
+      "camera"
+    ],
+    "datasets": [
+      "nuScenes"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "end-to-end-driving",
+      "autonomous-driving"
+    ],
+    "year": "2022",
+    "tldr": "Coordinate tracking, mapping, motion forecasting, occupancy, and planning through shared query-based representations with planning as the final objective.",
+    "aliases": [],
+    "links": [
+      "End-to-End-Driving",
+      "Bird's-Eye-View",
+      "Trajectory-Prediction",
+      "Occupancy-Grid",
+      "Open-Loop-Evaluation"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2212.10156",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>A stack of independently optimized modules can lose information and optimize surrogate objectives that do not directly serve planning.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>planning-oriented unified autonomous driving</strong> using <strong>camera</strong>. The reported evaluation uses <strong>nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Coordinate tracking, mapping, motion forecasting, occupancy, and planning through shared query-based representations with planning as the final objective.</p>\n<h2>How It Works</h2>\n<p>Camera features form BEV representations. Queries carry agent and map information through successive task modules, and occupancy and motion estimates inform the ego planner.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates each task on nuScenes and analyzes how intermediate modules contribute to the planning-oriented system.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2212.10156\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Most reported evaluation is open-loop, so trajectory error alone does not establish closed-loop safety. The unified architecture is complex and training requires many annotations.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[End-to-End Driving]] · [[Bird's-Eye View]] · [[Trajectory Prediction]] · [[Occupancy Grid]] · [[Open-Loop Evaluation]]</p>",
+    "search_text": "the driving problem a stack of independently optimized modules can lose information and optimize surrogate objectives that do not directly serve planning. inputs and outputs the method addresses planning-oriented unified autonomous driving using camera . the reported evaluation uses nuscenes . architecture intuition coordinate tracking, mapping, motion forecasting, occupancy, and planning through shared query-based representations with planning as the final objective. how it works camera features form bev representations. queries carry agent and map information through successive task modules, and occupancy and motion estimates inform the ego planner. training and evaluation the paper evaluates each task on nuscenes and analyzes how intermediate modules contribute to the planning-oriented system. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases most reported evaluation is open-loop, so trajectory error alone does not establish closed-loop safety. the unified architecture is complex and training requires many annotations. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[end-to-end driving]] · [[bird's-eye view]] · [[trajectory prediction]] · [[occupancy grid]] · [[open-loop evaluation]]",
+    "backlinks": [
+      "000-Index",
+      "End-to-End-Driving",
+      "Home",
+      "Open-Loop-Evaluation"
+    ]
+  },
+  {
+    "id": "VAD",
+    "title": "VAD",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "ICCV 2023",
+    "theme": "end-to-end-driving",
+    "task": "vectorized end-to-end driving",
+    "modalities": [
+      "camera"
+    ],
+    "datasets": [
+      "nuScenes"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "end-to-end-driving",
+      "autonomous-driving"
+    ],
+    "year": "2023",
+    "tldr": "Represent agents and map elements as vectors and use their interactions to constrain and guide ego trajectory planning.",
+    "aliases": [],
+    "links": [
+      "End-to-End-Driving",
+      "Trajectory-Planning",
+      "HD-Map",
+      "Open-Loop-Evaluation"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2303.12077",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Rasterized scene representations can be expensive and may discard precise geometry needed for agent interaction and planning.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>vectorized end-to-end driving</strong> using <strong>camera</strong>. The reported evaluation uses <strong>nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Represent agents and map elements as vectors and use their interactions to constrain and guide ego trajectory planning.</p>\n<h2>How It Works</h2>\n<p>Vectorized queries model agent motion and map structure. Interaction losses and planning constraints discourage trajectories inconsistent with other agents, boundaries, and road direction.</p>\n<h2>Training and Evaluation</h2>\n<p>The work evaluates planning and intermediate perception tasks on nuScenes and examines vectorization and safety-oriented constraints.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2303.12077\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Open-loop metrics do not capture errors induced by the planner's own actions. Vectorized map and agent outputs still depend on accurate upstream perception.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[End-to-End Driving]] · [[Trajectory Planning]] · [[HD Map]] · [[Open-Loop Evaluation]]</p>",
+    "search_text": "the driving problem rasterized scene representations can be expensive and may discard precise geometry needed for agent interaction and planning. inputs and outputs the method addresses vectorized end-to-end driving using camera . the reported evaluation uses nuscenes . architecture intuition represent agents and map elements as vectors and use their interactions to constrain and guide ego trajectory planning. how it works vectorized queries model agent motion and map structure. interaction losses and planning constraints discourage trajectories inconsistent with other agents, boundaries, and road direction. training and evaluation the work evaluates planning and intermediate perception tasks on nuscenes and examines vectorization and safety-oriented constraints. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases open-loop metrics do not capture errors induced by the planner's own actions. vectorized map and agent outputs still depend on accurate upstream perception. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[end-to-end driving]] · [[trajectory planning]] · [[hd map]] · [[open-loop evaluation]]",
+    "backlinks": [
+      "000-Index",
+      "Home"
+    ]
+  },
+  {
+    "id": "Vehicle-Dynamics",
+    "title": "Vehicle Dynamics",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "The relation among controls, motion, tires, and vehicle state.",
+    "aliases": [],
+    "links": [
+      "PDM",
+      "Imitation-Learning",
+      "Covariate-Shift"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>The relation among controls, motion, tires, and vehicle state. Kinematic models support low-speed planning; dynamic models become important at higher speeds or near handling limits.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[PDM]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Imitation Learning]] · [[Covariate Shift]]</p>",
+    "search_text": "intuition the relation among controls, motion, tires, and vehicle state. kinematic models support low-speed planning; dynamic models become important at higher speeds or near handling limits. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[pdm]] provides a concrete paper or system in which this concept appears. see also [[imitation learning]] · [[covariate shift]]",
+    "backlinks": [
+      "000-Index",
+      "Collision-Rate",
+      "Open-Loop-Evaluation",
+      "PDM"
+    ]
+  },
+  {
+    "id": "Vision-Language-Action-Model",
+    "title": "Vision-Language-Action Model",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "A model connecting visual input and language with actions or structured plans.",
+    "aliases": [],
+    "links": [
+      "DriveLM",
+      "3D-Object-Detection",
+      "Bird's-Eye-View"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>A model connecting visual input and language with actions or structured plans. For vehicles, grounding, precise geometry, runtime, and closed-loop validation remain essential.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[DriveLM]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[3D Object Detection]] · [[Bird's-Eye View]]</p>",
+    "search_text": "intuition a model connecting visual input and language with actions or structured plans. for vehicles, grounding, precise geometry, runtime, and closed-loop validation remain essential. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[drivelm]] provides a concrete paper or system in which this concept appears. see also [[3d object detection]] · [[bird's-eye view]]",
+    "backlinks": [
+      "000-Index",
+      "DriveLM",
+      "EMMA",
+      "End-to-End-Driving",
+      "Home",
+      "World-Model"
+    ]
+  },
+  {
+    "id": "Wayformer",
+    "title": "Wayformer",
+    "note_type": "paper",
+    "authors": "",
+    "venue": "ICRA 2023",
+    "theme": "prediction",
+    "task": "multi-agent motion forecasting",
+    "modalities": [
+      "agent-tracks",
+      "hd-map"
+    ],
+    "datasets": [
+      "Waymo Open Motion Dataset"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "prediction",
+      "autonomous-driving"
+    ],
+    "year": "2022",
+    "tldr": "Factor attention across scene dimensions so interaction modeling remains expressive without one monolithic attention computation.",
+    "aliases": [],
+    "links": [
+      "Trajectory-Prediction",
+      "Multimodal-Prediction",
+      "HD-Map"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2207.05844",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>A forecaster must model interactions among agents and roads while producing several plausible futures efficiently.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>multi-agent motion forecasting</strong> using <strong>agent-tracks, hd-map</strong>. The reported evaluation uses <strong>Waymo Open Motion Dataset</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Factor attention across scene dimensions so interaction modeling remains expressive without one monolithic attention computation.</p>\n<h2>How It Works</h2>\n<p>The model encodes agent histories and map context, then applies factorized or latent-query attention variants before decoding multiple future trajectories.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper compares attention designs on motion-forecasting benchmarks using standard trajectory error and probabilistic metrics.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2207.05844\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Predicted distributions can miss rare behavior outside the data. Forecasts depend on upstream tracking and map quality.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Trajectory Prediction]] · [[Multimodal Prediction]] · [[HD Map]]</p>",
+    "search_text": "the driving problem a forecaster must model interactions among agents and roads while producing several plausible futures efficiently. inputs and outputs the method addresses multi-agent motion forecasting using agent-tracks, hd-map . the reported evaluation uses waymo open motion dataset . architecture intuition factor attention across scene dimensions so interaction modeling remains expressive without one monolithic attention computation. how it works the model encodes agent histories and map context, then applies factorized or latent-query attention variants before decoding multiple future trajectories. training and evaluation the paper compares attention designs on motion-forecasting benchmarks using standard trajectory error and probabilistic metrics. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases predicted distributions can miss rare behavior outside the data. forecasts depend on upstream tracking and map quality. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[trajectory prediction]] · [[multimodal prediction]] · [[hd map]]",
+    "backlinks": [
+      "000-Index",
+      "HD-Map",
+      "Home",
+      "Multimodal-Prediction",
+      "Trajectory-Prediction"
+    ]
+  },
+  {
+    "id": "Waymo-Open-Dataset",
+    "title": "Waymo Open Dataset",
+    "note_type": "dataset",
+    "authors": "",
+    "venue": "CVPR 2019",
+    "theme": "datasets-benchmarks",
+    "task": "large-scale multimodal driving dataset",
+    "modalities": [
+      "camera",
+      "lidar"
+    ],
+    "datasets": [
+      "Waymo Open Dataset"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "datasets-benchmarks",
+      "autonomous-driving"
+    ],
+    "year": "2019",
+    "tldr": "Release driving scenes with multiple cameras and LiDAR sensors, 3D labels, camera labels, and benchmark tooling; later releases add motion and other tasks.",
+    "aliases": [],
+    "links": [
+      "3D-Object-Detection",
+      "Multi-Object-Tracking",
+      "Trajectory-Prediction",
+      "Sensor-Calibration"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "1912.04838",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>High-quality perception research needs diverse, accurately synchronized camera and LiDAR data at a larger scale.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>large-scale multimodal driving dataset</strong> using <strong>camera, lidar</strong>. The reported evaluation uses <strong>Waymo Open Dataset</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Release driving scenes with multiple cameras and LiDAR sensors, 3D labels, camera labels, and benchmark tooling; later releases add motion and other tasks.</p>\n<h2>How It Works</h2>\n<p>Recorded segments contain calibrated sensor streams and object annotations. Versioned evaluation servers and development kits define task-specific comparisons.</p>\n<h2>Training and Evaluation</h2>\n<p>The dataset supports 2D and 3D detection, tracking, domain adaptation, and motion tasks, with metrics that vary by task and release.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/1912.04838\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Dataset versions and splits must be stated for reproducibility. Sensor and geographic coverage reflect the collection fleet and operational domain.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[3D Object Detection]] · [[Multi-Object Tracking]] · [[Trajectory Prediction]] · [[Sensor Calibration]]</p>",
+    "search_text": "the driving problem high-quality perception research needs diverse, accurately synchronized camera and lidar data at a larger scale. inputs and outputs the method addresses large-scale multimodal driving dataset using camera, lidar . the reported evaluation uses waymo open dataset . architecture intuition release driving scenes with multiple cameras and lidar sensors, 3d labels, camera labels, and benchmark tooling; later releases add motion and other tasks. how it works recorded segments contain calibrated sensor streams and object annotations. versioned evaluation servers and development kits define task-specific comparisons. training and evaluation the dataset supports 2d and 3d detection, tracking, domain adaptation, and motion tasks, with metrics that vary by task and release. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases dataset versions and splits must be stated for reproducibility. sensor and geographic coverage reflect the collection fleet and operational domain. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[3d object detection]] · [[multi-object tracking]] · [[trajectory prediction]] · [[sensor calibration]]",
+    "backlinks": [
+      "000-Index",
+      "Home"
+    ]
+  },
+  {
+    "id": "World-Model",
+    "title": "World Model",
+    "note_type": "concept",
+    "authors": "",
+    "venue": "",
+    "theme": "foundations",
+    "task": "",
+    "modalities": [],
+    "datasets": [],
+    "code": "",
+    "project": "",
+    "tags": [
+      "glossary",
+      "foundations"
+    ],
+    "year": "",
+    "tldr": "A learned model of how a scene evolves under actions and context.",
+    "aliases": [],
+    "links": [
+      "GAIA-1",
+      "Vision-Language-Action-Model",
+      "3D-Object-Detection"
+    ],
+    "citation_count": null,
+    "created": "2026-12-24",
+    "arxiv": "",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>Intuition</h2>\n<p>A learned model of how a scene evolves under actions and context. In driving it can support imagination, scenario generation, and data augmentation when geometry and behavior remain consistent.</p>\n<h2>Why It Matters in Driving</h2>\n<p>Treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. A benchmark improvement is useful only when the evaluation protocol matches the intended driving task.</p>\n<h2>Example Connection</h2>\n<p>[[GAIA-1]] provides a concrete paper or system in which this concept appears.</p>\n<h2>See Also</h2>\n<p>[[Vision-Language-Action Model]] · [[3D Object Detection]]</p>",
+    "search_text": "intuition a learned model of how a scene evolves under actions and context. in driving it can support imagination, scenario generation, and data augmentation when geometry and behavior remain consistent. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[gaia-1]] provides a concrete paper or system in which this concept appears. see also [[vision-language-action model]] · [[3d object detection]]",
+    "backlinks": [
+      "000-Index",
+      "DriveDreamer",
+      "End-to-End-Driving",
+      "GAIA-1",
+      "Home",
+      "Scenario-Generation"
+    ]
+  },
+  {
+    "id": "nuPlan",
+    "title": "nuPlan",
+    "note_type": "benchmark",
+    "authors": "",
+    "venue": "arXiv",
+    "theme": "datasets-benchmarks",
+    "task": "closed-loop planning dataset and benchmark",
+    "modalities": [
+      "lidar",
+      "camera",
+      "hd-map",
+      "agent-tracks"
+    ],
+    "datasets": [
+      "nuPlan"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "datasets-benchmarks",
+      "autonomous-driving"
+    ],
+    "year": "2021",
+    "tldr": "Provide a large real-world planning dataset together with a simulation framework for open-loop and closed-loop evaluation.",
+    "aliases": [],
+    "links": [
+      "Closed-Loop-Evaluation",
+      "Open-Loop-Evaluation",
+      "Trajectory-Planning"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "2106.11810",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Detection-style datasets and displacement errors cannot fully evaluate how a planner behaves when its actions change the future scene.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>closed-loop planning dataset and benchmark</strong> using <strong>lidar, camera, hd-map, agent-tracks</strong>. The reported evaluation uses <strong>nuPlan</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Provide a large real-world planning dataset together with a simulation framework for open-loop and closed-loop evaluation.</p>\n<h2>How It Works</h2>\n<p>Recorded driving scenes and maps feed a planning interface. Simulation replays or reacts to the ego plan and scores progress, safety, comfort, and rule behavior.</p>\n<h2>Training and Evaluation</h2>\n<p>The benchmark distinguishes open-loop imitation metrics from non-reactive and reactive closed-loop simulation, each with its own protocol.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2106.11810\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Log-replay and simulated reactions are approximations. Scores depend on the scenario sampler, metric weights, and simulation version.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Closed-Loop Evaluation]] · [[Open-Loop Evaluation]] · [[Trajectory Planning]]</p>",
+    "search_text": "the driving problem detection-style datasets and displacement errors cannot fully evaluate how a planner behaves when its actions change the future scene. inputs and outputs the method addresses closed-loop planning dataset and benchmark using lidar, camera, hd-map, agent-tracks . the reported evaluation uses nuplan . architecture intuition provide a large real-world planning dataset together with a simulation framework for open-loop and closed-loop evaluation. how it works recorded driving scenes and maps feed a planning interface. simulation replays or reacts to the ego plan and scores progress, safety, comfort, and rule behavior. training and evaluation the benchmark distinguishes open-loop imitation metrics from non-reactive and reactive closed-loop simulation, each with its own protocol. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases log-replay and simulated reactions are approximations. scores depend on the scenario sampler, metric weights, and simulation version. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[closed-loop evaluation]] · [[open-loop evaluation]] · [[trajectory planning]]",
+    "backlinks": [
+      "000-Index",
+      "Home"
+    ]
+  },
+  {
+    "id": "nuScenes",
+    "title": "nuScenes",
+    "note_type": "dataset",
+    "authors": "",
+    "venue": "CVPR 2019",
+    "theme": "datasets-benchmarks",
+    "task": "multimodal driving dataset and detection benchmark",
+    "modalities": [
+      "camera",
+      "lidar",
+      "radar",
+      "hd-map"
+    ],
+    "datasets": [
+      "nuScenes"
+    ],
+    "code": "",
+    "project": "",
+    "tags": [
+      "datasets-benchmarks",
+      "autonomous-driving"
+    ],
+    "year": "2019",
+    "tldr": "Provide a multimodal dataset with six cameras, five radars, one LiDAR, calibrated poses, maps, and annotated 3D objects.",
+    "aliases": [],
+    "links": [
+      "Sensor-Calibration",
+      "3D-Object-Detection",
+      "Multi-Object-Tracking",
+      "Coordinate-Frames"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-24",
+    "arxiv": "1903.11027",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Progress in full-stack perception requires synchronized data from complementary sensors in varied urban scenes.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>multimodal driving dataset and detection benchmark</strong> using <strong>camera, lidar, radar, hd-map</strong>. The reported evaluation uses <strong>nuScenes</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Provide a multimodal dataset with six cameras, five radars, one LiDAR, calibrated poses, maps, and annotated 3D objects.</p>\n<h2>How It Works</h2>\n<p>Short annotated scenes are sampled from longer drives. Official development tools define coordinate transforms, annotations, tasks, and benchmark protocols.</p>\n<h2>Training and Evaluation</h2>\n<p>nuScenes defines detection and tracking metrics, including center-distance errors and task-specific composite scores; later extensions support prediction, mapping, and planning research.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/1903.11027\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Geography, weather, annotation choices, and scene frequency shape the distribution. Leaderboard gains do not guarantee robust real-world deployment.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Sensor Calibration]] · [[3D Object Detection]] · [[Multi-Object Tracking]] · [[Coordinate Frames]]</p>",
+    "search_text": "the driving problem progress in full-stack perception requires synchronized data from complementary sensors in varied urban scenes. inputs and outputs the method addresses multimodal driving dataset and detection benchmark using camera, lidar, radar, hd-map . the reported evaluation uses nuscenes . architecture intuition provide a multimodal dataset with six cameras, five radars, one lidar, calibrated poses, maps, and annotated 3d objects. how it works short annotated scenes are sampled from longer drives. official development tools define coordinate transforms, annotations, tasks, and benchmark protocols. training and evaluation nuscenes defines detection and tracking metrics, including center-distance errors and task-specific composite scores; later extensions support prediction, mapping, and planning research. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases geography, weather, annotation choices, and scene frequency shape the distribution. leaderboard gains do not guarantee robust real-world deployment. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[sensor calibration]] · [[3d object detection]] · [[multi-object tracking]] · [[coordinate frames]]",
+    "backlinks": [
+      "000-Index",
+      "Coordinate-Frames",
+      "Home"
+    ]
+  }
+]
