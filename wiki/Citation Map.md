@@ -35,5 +35,23 @@ Citation counts are sourced from Semantic Scholar by `python3 agent.py update-ci
 | DriveDreamer | 2023 | [arXiv:2309.09777](https://arxiv.org/abs/2309.09777) |
 | DriveLM | 2023 | [arXiv:2312.14150](https://arxiv.org/abs/2312.14150) |
 | EMMA | 2024 | [arXiv:2410.23262](https://arxiv.org/abs/2410.23262) |
+| StreamPETR | 2023 | [arXiv:2303.11926](https://arxiv.org/abs/2303.11926) |
+| PV-RCNN | 2019 | [arXiv:1912.13192](https://arxiv.org/abs/1912.13192) |
+| VectorNet | 2020 | [arXiv:2005.04259](https://arxiv.org/abs/2005.04259) |
+| TransFuser | 2021 | [arXiv:2104.09224](https://arxiv.org/abs/2104.09224) |
+| ST-P3 | 2022 | [arXiv:2207.07601](https://arxiv.org/abs/2207.07601) |
+| MapTR | 2022 | [arXiv:2208.14437](https://arxiv.org/abs/2208.14437) |
+| HDMapNet | 2021 | [arXiv:2107.06307](https://arxiv.org/abs/2107.06307) |
+| QCNeXt | 2023 | [arXiv:2306.10508](https://arxiv.org/abs/2306.10508) |
+| OpenOccupancy | 2023 | [arXiv:2303.03991](https://arxiv.org/abs/2303.03991) |
+| VADv2 | 2024 | [arXiv:2402.13243](https://arxiv.org/abs/2402.13243) |
+| DiffusionDrive | 2024 | [arXiv:2411.15139](https://arxiv.org/abs/2411.15139) |
+| Drive-WM | 2023 | [arXiv:2311.17918](https://arxiv.org/abs/2311.17918) |
+| Vista | 2024 | [arXiv:2405.17398](https://arxiv.org/abs/2405.17398) |
+| DriveGPT4 | 2023 | [arXiv:2310.01412](https://arxiv.org/abs/2310.01412) |
+| LingoQA | 2023 | [arXiv:2312.14115](https://arxiv.org/abs/2312.14115) |
+| Argoverse 2 | 2023 | [arXiv:2301.00493](https://arxiv.org/abs/2301.00493) |
+| Bench2Drive | 2024 | [arXiv:2406.03877](https://arxiv.org/abs/2406.03877) |
+| BEVerse | 2022 | [arXiv:2205.09743](https://arxiv.org/abs/2205.09743) |
 
 Return to [[000 Index]].

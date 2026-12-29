@@ -22,7 +22,7 @@ eval_protocol: offline
 tags:
 - datasets-benchmarks
 - autonomous-driving
-citation_count: 10122
+citation_count: 10124
 tldr: Provide a multimodal dataset with six cameras, five radars, one LiDAR, calibrated poses, maps, and
   annotated 3D objects.
 ---

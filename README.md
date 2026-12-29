@@ -100,9 +100,9 @@ A citation count of zero means that the first citation refresh has not run yet.
 
 ## 📚 Wiki Contents
 
-The starter vault contains **52 notes**:
+The vault contains **71 notes**:
 
-- **23 papers, datasets, benchmarks, and systems**
+- **42 papers, datasets, benchmarks, and systems**
 - **26 concept and glossary notes**
 - **3 navigation and citation-reference notes**
 
@@ -154,6 +154,15 @@ The starter vault contains **52 notes**:
 | DriveLM | 2023 | Graph-structured driving reasoning | [arXiv:2312.14150](https://arxiv.org/abs/2312.14150) |
 | EMMA | 2024 | End-to-end multimodal driving model | [arXiv:2410.23262](https://arxiv.org/abs/2410.23262) |
 
+### Additional Influential Works
+
+- **Perception:** [PV-RCNN](https://arxiv.org/abs/1912.13192), [StreamPETR](https://arxiv.org/abs/2303.11926), [OpenOccupancy](https://arxiv.org/abs/2303.03991), [BEVerse](https://arxiv.org/abs/2205.09743)
+- **Prediction:** [VectorNet](https://arxiv.org/abs/2005.04259), [QCNeXt](https://arxiv.org/abs/2306.10508)
+- **End-to-end driving:** [TransFuser](https://arxiv.org/abs/2104.09224), [ST-P3](https://arxiv.org/abs/2207.07601), [VADv2](https://arxiv.org/abs/2402.13243), [DiffusionDrive](https://arxiv.org/abs/2411.15139)
+- **Online maps:** [HDMapNet](https://arxiv.org/abs/2107.06307), [MapTR](https://arxiv.org/abs/2208.14437)
+- **World models and driving language:** [Drive-WM](https://arxiv.org/abs/2311.17918), [Vista](https://arxiv.org/abs/2405.17398), [DriveGPT4](https://arxiv.org/abs/2310.01412), [LingoQA](https://arxiv.org/abs/2312.14115)
+- **Datasets and closed-loop evaluation:** [Argoverse 2](https://arxiv.org/abs/2301.00493), [Bench2Drive](https://arxiv.org/abs/2406.03877), and the [KITTI benchmark](https://www.cvlibs.net/datasets/kitti/)
+
 ### Concept Glossary
 
 Concept notes cover:
@@ -177,6 +186,8 @@ Concept notes cover:
 3. End-to-end driving
 4. World models and language-based driving
 5. Datasets and evaluation
+6. Online maps and vectorized scenes
+7. Closed-loop driving and safety
 
 Each path connects concepts to the papers and systems that use them.
 
@@ -429,46 +440,6 @@ Review generated content and commits before publishing.
 | GitHub | UniAD, DriveLM, CARLA, nuScenes, Waymo, related projects | Free API |
 | Research blogs | Waymo, Wayve, Waabi, NVIDIA | Web fetch |
 | Conferences | Vision, robotics, ML, and intelligent-vehicle venues | arXiv metadata |
-
----
-
-## GitHub Pages Configuration
-
-This repository's deployment workflow uses `peaceiris/actions-gh-pages` to publish `docs/` into the **`gh-pages` branch**. Configure Pages to serve that branch.
-
-### First-Time Setup
-
-1. Open the repository on GitHub.
-2. Select **Actions**.
-3. If GitHub displays an enable-workflows prompt, enable Actions.
-4. Open the latest **Build and Deploy** workflow run and wait for both validation and deployment to succeed.
-5. Confirm that the repository now has a **`gh-pages`** branch.
-6. Open **Settings → Pages**.
-7. Under **Build and deployment → Source**, select **Deploy from a branch**.
-8. Under **Branch**, select:
-   - **Branch:** `gh-pages`
-   - **Folder:** `/(root)`
-9. Select **Save**.
-10. Wait for the Pages deployment to finish, then open:
-
-    https://muhammadsaqlainaslam.github.io/my-autonomous-driving-wiki/
-
-### If Nothing Is Showing
-
-Check these items in order:
-
-1. **No `gh-pages` branch:** the Build and Deploy workflow has not completed successfully. Open **Actions**, inspect the failed step, and rerun it after fixing the failure.
-2. **Pages source is blank:** select **Deploy from a branch**, then `gh-pages` and `/(root)`, and save.
-3. **Wrong branch selected:** select `gh-pages`, not `main`. The `main` branch stores source files; `gh-pages` contains the published site.
-4. **Wrong folder selected:** use `/(root)`, not `/docs`. The workflow already copies the contents of `docs/` into the root of `gh-pages`.
-5. **Deployment still running:** wait for the green Pages deployment status in **Actions** or **Environments → github-pages**.
-6. **404 immediately after setup:** wait a few minutes, then hard-refresh the exact live-demo URL.
-7. **Private repository:** confirm that your GitHub plan supports Pages for private repositories. With GitHub Free, use a public repository.
-8. **Actions disabled or restricted:** open **Settings → Actions → General**, enable Actions, and allow the workflows used by this repository.
-
-### Future Deployments
-
-Every push to `main` runs validation and republishes `docs/` to `gh-pages`. The Pages source only needs to be configured once.
 
 ---
 

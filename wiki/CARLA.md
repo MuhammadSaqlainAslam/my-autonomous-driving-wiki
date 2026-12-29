@@ -20,7 +20,7 @@ eval_protocol: closed-loop
 tags:
 - simulation
 - autonomous-driving
-citation_count: 7997
+citation_count: 7998
 tldr: Provide an open-source urban simulator with sensor suites, maps, traffic, weather, and programmatic
   scenario control.
 ---

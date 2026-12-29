@@ -20,23 +20,31 @@ Simulation, datasets, world models, and safety evaluation connect every stage.
 
 ### 1. Modern BEV perception
 
-[[LiDAR]] → [[3D Object Detection]] → [[PointPillars]] → [[CenterPoint]] → [[Bird's-Eye View]] → [[DETR3D]] → [[BEVFormer]] → [[BEVFusion]] → [[Occupancy Grid]] → [[SurroundOcc]]
+[[LiDAR]] → [[PointPillars]] → [[PV-RCNN]] → [[CenterPoint]] → [[Bird's-Eye View]] → [[DETR3D]] → [[BEVFormer]] → [[StreamPETR]] → [[BEVFusion]] → [[OpenOccupancy]] → [[SurroundOcc]]
 
 ### 2. Prediction and planning
 
-[[Trajectory Prediction]] → [[Wayformer]] → [[Motion Transformer]] → [[GameFormer]] → [[Trajectory Planning]] → [[PDM]] → [[nuPlan]] → [[NAVSIM]]
+[[Trajectory Prediction]] → [[VectorNet]] → [[Wayformer]] → [[Motion Transformer]] → [[QCNeXt]] → [[Trajectory Planning]] → [[PDM]] → [[nuPlan]] → [[NAVSIM]]
 
 ### 3. End-to-end driving
 
-[[Imitation Learning]] → [[Covariate Shift]] → [[ChauffeurNet]] → [[Learning from All Vehicles]] → [[UniAD]] → [[VAD]] → [[Closed-Loop Evaluation]]
+[[Imitation Learning]] → [[ChauffeurNet]] → [[TransFuser]] → [[ST-P3]] → [[UniAD]] → [[VAD]] → [[VADv2]] → [[DiffusionDrive]] → [[Closed-Loop Evaluation]]
 
 ### 4. World models and language-based driving
 
-[[World Model]] → [[GAIA-1]] → [[DriveDreamer]] → [[Vision-Language-Action Model]] → [[DriveLM]] → [[EMMA]]
+[[World Model]] → [[GAIA-1]] → [[DriveDreamer]] → [[Drive-WM]] → [[Vista]] → [[Vision-Language-Action Model]] → [[DriveLM]] → [[DriveGPT4]] → [[LingoQA]] → [[EMMA]]
 
 ### 5. Datasets and evaluation
 
-[[nuScenes]] → [[Waymo Open Dataset]] → [[CARLA]] → [[Open-Loop Evaluation]] → [[Closed-Loop Evaluation]] → [[Simulation-to-Reality Gap]]
+[[KITTI]] → [[nuScenes]] → [[Argoverse 2]] → [[Waymo Open Dataset]] → [[CARLA]] → [[Bench2Drive]] → [[Open-Loop Evaluation]] → [[Closed-Loop Evaluation]] → [[Simulation-to-Reality Gap]]
+
+### 6. Online maps and vectorized scenes
+
+[[HD Map]] → [[HDMapNet]] → [[MapTR]] → [[VectorNet]] → [[VAD]] → [[VADv2]]
+
+### 7. Closed-loop driving and safety
+
+[[CARLA]] → [[TransFuser]] → [[ST-P3]] → [[VADv2]] → [[Bench2Drive]] → [[Scenario Generation]]
 
 ## Research Questions
 

@@ -46,7 +46,7 @@ tags:
 - perception
 - autonomous-driving
 - 3d
-citation_count: 5170
+citation_count: 5171
 tldr: Organize points into vertical pillars and learn a 2D pseudo-image representation for a standard
   detection backbone.
 ---

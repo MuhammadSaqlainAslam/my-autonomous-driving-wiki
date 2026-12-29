@@ -21,7 +21,7 @@ eval_protocol: offline
 tags:
 - world-models
 - autonomous-driving
-citation_count: 352
+citation_count: 353
 tldr: Condition driving-video diffusion on structured traffic constraints and actions, then extend generation
   to future prediction.
 ---

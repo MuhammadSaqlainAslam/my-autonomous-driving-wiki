@@ -29,5 +29,44 @@
       "GameFormer.md"
     ],
     "skipped": []
+  },
+  {
+    "timestamp": "2026-12-29T09:35:34.990158",
+    "mode": "update-citations",
+    "topic": null,
+    "added": [
+      "Drive-WM.md (+523)",
+      "DriveDreamer.md (+1)",
+      "DriveGPT4.md (+894)",
+      "HDMapNet.md (+526)",
+      "LingoQA.md (+260)",
+      "MapTR.md (+505)",
+      "OpenOccupancy.md (+366)",
+      "PV-RCNN.md (+2,506)",
+      "PointPillars.md (+1)",
+      "QCNeXt.md (+73)",
+      "ST-P3.md (+645)",
+      "StreamPETR.md (+544)",
+      "TransFuser.md (+864)",
+      "VADv2.md (+436)",
+      "VectorNet.md (+1,257)",
+      "Vista.md (+528)",
+      "nuScenes.md (+2)"
+    ],
+    "skipped": []
+  },
+  {
+    "timestamp": "2026-12-29T09:42:22.983090",
+    "mode": "update-citations",
+    "topic": null,
+    "added": [
+      "Argoverse 2.md (+1,361)",
+      "BEVFusion.md (+1)",
+      "BEVerse.md (+306)",
+      "Bench2Drive.md (+485)",
+      "CARLA.md (+1)",
+      "DiffusionDrive.md (+588)"
+    ],
+    "skipped": []
   }
 ]

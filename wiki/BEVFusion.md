@@ -19,7 +19,7 @@ eval_protocol: offline
 tags:
 - sensor-fusion
 - autonomous-driving
-citation_count: 2023
+citation_count: 2024
 tldr: Transform both sensor streams into a shared bird's-eye representation before task-specific fusion.
 ---
 

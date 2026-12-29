@@ -18,6 +18,10 @@ Return to [[Home]].
 - [[BEVFormer]] — camera-only BEV perception
 - [[BEVFusion]] — multi-sensor BEV perception
 - [[SurroundOcc]] — multi-camera 3D semantic occupancy prediction
+- [[PV-RCNN]] — point-voxel two-stage 3D detection
+- [[StreamPETR]] — object-centric temporal 3D detection
+- [[OpenOccupancy]] — surrounding semantic occupancy benchmark
+- [[BEVerse]] — unified BEV perception and prediction
 
 ## Prediction and planning
 
@@ -25,6 +29,8 @@ Return to [[Home]].
 - [[Motion Transformer]] — multimodal motion prediction
 - [[GameFormer]] — interaction-aware joint motion prediction
 - [[PDM]] — closed-loop trajectory planning
+- [[VectorNet]] — vectorized map and agent forecasting
+- [[QCNeXt]] — joint multi-agent trajectory prediction
 
 ## End-to-end driving
 
@@ -32,6 +38,10 @@ Return to [[Home]].
 - [[Learning from All Vehicles]] — closed-loop imitation learning
 - [[UniAD]] — planning-oriented unified autonomous driving
 - [[VAD]] — vectorized end-to-end driving
+- [[TransFuser]] — multimodal transformer fusion
+- [[ST-P3]] — spatial-temporal end-to-end driving
+- [[VADv2]] — probabilistic vectorized planning
+- [[DiffusionDrive]] — truncated diffusion trajectory planning
 
 ## Simulation, datasets, and benchmarks
 
@@ -40,6 +50,9 @@ Return to [[Home]].
 - [[Waymo Open Dataset]] — large-scale multimodal driving dataset
 - [[nuPlan]] — closed-loop planning dataset and benchmark
 - [[NAVSIM]] — non-reactive pseudo-closed-loop planning evaluation
+- [[KITTI]] — foundational driving vision benchmark
+- [[Argoverse 2]] — perception and motion-forecasting dataset
+- [[Bench2Drive]] — multi-ability closed-loop benchmark
 
 ## World models and language-based driving
 
@@ -47,6 +60,15 @@ Return to [[Home]].
 - [[DriveDreamer]] — controllable driving video generation
 - [[DriveLM]] — language-based driving reasoning
 - [[EMMA]] — end-to-end multimodal driving with a language model
+- [[Drive-WM]] — multiview world-model forecasting and planning
+- [[Vista]] — generalizable controllable driving world model
+- [[DriveGPT4]] — interpretable driving with a large language model
+- [[LingoQA]] — driving video question answering
+
+## Online maps and vectorized scenes
+
+- [[HDMapNet]] — online HD-map construction and evaluation
+- [[MapTR]] — structured vectorized online mapping
 
 ## Concepts and glossary
 
