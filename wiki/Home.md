@@ -24,7 +24,7 @@ Simulation, datasets, world models, and safety evaluation connect every stage.
 
 ### 2. Prediction and planning
 
-[[Trajectory Prediction]] → [[VectorNet]] → [[Wayformer]] → [[Motion Transformer]] → [[QCNeXt]] → [[Trajectory Planning]] → [[PDM]] → [[nuPlan]] → [[NAVSIM]]
+[[Trajectory Prediction]] → [[VectorNet]] → [[Wayformer]] → [[QCNet]] → [[QCNeXt]] → [[ModeSeq]] → [[NDPNet]] → [[Trajectory Planning]] → [[PDM]] → [[NAVSIM]]
 
 ### 3. End-to-end driving
 
@@ -40,11 +40,15 @@ Simulation, datasets, world models, and safety evaluation connect every stage.
 
 ### 6. Online maps and vectorized scenes
 
-[[HD Map]] → [[HDMapNet]] → [[MapTR]] → [[VectorNet]] → [[VAD]] → [[VADv2]]
+[[HD Map]] → [[HDMapNet]] → [[MapTR]] → [[SATMapTR]] → [[VectorNet]] → [[VAD]] → [[VADv2]]
 
 ### 7. Closed-loop driving and safety
 
-[[CARLA]] → [[TransFuser]] → [[ST-P3]] → [[VADv2]] → [[Bench2Drive]] → [[Scenario Generation]]
+[[CARLA]] → [[TransFuser]] → [[ST-P3]] → [[VADv2]] → [[Bench2Drive]] → [[BehaviorGPT]] → [[Scenario Generation]]
+
+### 8. Adversarial robustness and physical security
+
+[[LiDAR]] → [[Physical Trajectory Prediction Attack]] → [[HD Map]] → [[Map Construction Physical Attacks]] → [[Closed-Loop Evaluation]]
 
 ## Research Questions
 

@@ -46,7 +46,7 @@ The work evaluates joint multi-agent prediction on Argoverse 2 and reports chall
 
 ## Research Significance
 
-QCNeXt extended query-centric prediction toward scalable joint multi-agent forecasting and won the 2023 Argoverse 2 multi-agent challenge.
+QCNeXt extended [[QCNet]] from efficient query-centric marginal prediction toward scalable joint multi-agent forecasting and won the 2023 Argoverse 2 multi-agent challenge. The two notes are related but describe distinct publications.
 
 ## Limitations and Failure Cases
 
@@ -58,4 +58,4 @@ Joint futures are difficult to evaluate and can still be behaviorally inconsiste
 
 ## See Also
 
-[[Trajectory Prediction]] · [[Multimodal Prediction]] · [[HD Map]] · [[Argoverse 2]]
+[[QCNet]] · [[Trajectory Prediction]] · [[Multimodal Prediction]] · [[HD Map]] · [[Argoverse 2]]

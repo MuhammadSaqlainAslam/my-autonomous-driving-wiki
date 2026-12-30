@@ -68,5 +68,20 @@
       "DiffusionDrive.md (+588)"
     ],
     "skipped": []
+  },
+  {
+    "timestamp": "2026-12-29T17:37:48.486768",
+    "mode": "update-citations",
+    "topic": null,
+    "added": [
+      "BehaviorGPT.md (+83)",
+      "ModeSeq.md (+25)",
+      "GREAT.md (+11)",
+      "Map Construction Physical Attacks.md (+5)",
+      "SATMapTR.md (+3)",
+      "GREATEN.md (+0)",
+      "Robust 4D Driving Scene Reconstruction.md (+1)"
+    ],
+    "skipped": []
   }
 ]

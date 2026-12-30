@@ -53,5 +53,15 @@ Citation counts are sourced from Semantic Scholar by `python3 agent.py update-ci
 | Argoverse 2 | 2023 | [arXiv:2301.00493](https://arxiv.org/abs/2301.00493) |
 | Bench2Drive | 2024 | [arXiv:2406.03877](https://arxiv.org/abs/2406.03877) |
 | BEVerse | 2022 | [arXiv:2205.09743](https://arxiv.org/abs/2205.09743) |
+| BehaviorGPT | 2024 | [arXiv:2405.17372](https://arxiv.org/abs/2405.17372) |
+| ModeSeq | 2025 | [arXiv:2411.11911](https://arxiv.org/abs/2411.11911) |
+| GREAT | 2025 | [arXiv:2509.15891](https://arxiv.org/abs/2509.15891) |
+| Map Construction Physical Attacks | 2025 | [arXiv:2509.06071](https://arxiv.org/abs/2509.06071) |
+| SATMapTR | 2025 | [arXiv:2512.11319](https://arxiv.org/abs/2512.11319) |
+| GREATEN | 2026 | [arXiv:2604.09142](https://arxiv.org/abs/2604.09142) |
+| Robust 4D Driving Scene Reconstruction | 2026 | [arXiv:2607.12214](https://arxiv.org/abs/2607.12214) |
+| QCNet | 2023 | [CVPR paper](https://openaccess.thecvf.com/content/CVPR2023/papers/Zhou_Query-Centric_Trajectory_Prediction_CVPR_2023_paper.pdf) |
+| Physical Trajectory Prediction Attack | 2024 | [USENIX paper](https://www.usenix.org/system/files/usenixsecurity24-lou.pdf) |
+| NDPNet | 2026 | [CVPR paper](https://openaccess.thecvf.com/content/CVPR2026/papers/Hu_Perceiving_the_Near_Reasoning_the_Distant_Coherent_Long-Horizon_Trajectory_Prediction_CVPR_2026_paper.pdf) |
 
 Return to [[000 Index]].

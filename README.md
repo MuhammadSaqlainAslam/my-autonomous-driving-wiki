@@ -100,9 +100,9 @@ A citation count of zero means that the first citation refresh has not run yet.
 
 ## 📚 Wiki Contents
 
-The vault contains **71 notes**:
+The vault contains **81 notes**:
 
-- **42 papers, datasets, benchmarks, and systems**
+- **52 papers, datasets, benchmarks, and systems**
 - **26 concept and glossary notes**
 - **3 navigation and citation-reference notes**
 
@@ -163,6 +163,14 @@ The vault contains **71 notes**:
 - **World models and driving language:** [Drive-WM](https://arxiv.org/abs/2311.17918), [Vista](https://arxiv.org/abs/2405.17398), [DriveGPT4](https://arxiv.org/abs/2310.01412), [LingoQA](https://arxiv.org/abs/2312.14115)
 - **Datasets and closed-loop evaluation:** [Argoverse 2](https://arxiv.org/abs/2301.00493), [Bench2Drive](https://arxiv.org/abs/2406.03877), and the [KITTI benchmark](https://www.cvlibs.net/datasets/kitti/)
 
+### Latest Additions
+
+- **Prediction and simulation:** [QCNet](https://openaccess.thecvf.com/content/CVPR2023/papers/Zhou_Query-Centric_Trajectory_Prediction_CVPR_2023_paper.pdf), [BehaviorGPT](https://arxiv.org/abs/2405.17372), [ModeSeq](https://arxiv.org/abs/2411.11911), [NDPNet](https://openaccess.thecvf.com/content/CVPR2026/papers/Hu_Perceiving_the_Near_Reasoning_the_Distant_Coherent_Long-Horizon_Trajectory_Prediction_CVPR_2026_paper.pdf)
+- **Security:** [Physical Trajectory Prediction Attack](https://www.usenix.org/system/files/usenixsecurity24-lou.pdf), [Map Construction Physical Attacks](https://arxiv.org/abs/2509.06071)
+- **Stereo perception:** [GREAT](https://arxiv.org/abs/2509.15891), [GREATEN](https://arxiv.org/abs/2604.09142)
+- **Maps and scene reconstruction:** [SATMapTR](https://arxiv.org/abs/2512.11319), [Robust 4D Driving Scene Reconstruction](https://arxiv.org/abs/2607.12214)
+- [QCNeXt](https://arxiv.org/abs/2306.10508) was already included and now links explicitly to QCNet
+
 ### Concept Glossary
 
 Concept notes cover:
@@ -188,6 +196,7 @@ Concept notes cover:
 5. Datasets and evaluation
 6. Online maps and vectorized scenes
 7. Closed-loop driving and safety
+8. Adversarial robustness and physical security
 
 Each path connects concepts to the papers and systems that use them.
 

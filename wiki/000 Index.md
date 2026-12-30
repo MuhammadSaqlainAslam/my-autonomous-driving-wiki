@@ -31,6 +31,9 @@ Return to [[Home]].
 - [[PDM]] — closed-loop trajectory planning
 - [[VectorNet]] — vectorized map and agent forecasting
 - [[QCNeXt]] — joint multi-agent trajectory prediction
+- [[QCNet]] — query-centric streaming trajectory prediction
+- [[ModeSeq]] — sequential sparse-mode motion prediction
+- [[NDPNet]] — coherent long-horizon trajectory prediction
 
 ## End-to-end driving
 
@@ -64,11 +67,24 @@ Return to [[Home]].
 - [[Vista]] — generalizable controllable driving world model
 - [[DriveGPT4]] — interpretable driving with a large language model
 - [[LingoQA]] — driving video question answering
+- [[Robust 4D Driving Scene Reconstruction]] — robust dynamic scene reconstruction
+
+## Simulation and security
+
+- [[BehaviorGPT]] — autoregressive traffic-agent simulation
+- [[Physical Trajectory Prediction Attack]] — physical LiDAR-induced prediction attack
+- [[Map Construction Physical Attacks]] — physical attacks on online mapping
+
+## Stereo depth perception
+
+- [[GREAT]] — global attention tuning for stereo matching
+- [[GREATEN]] — normal-guided geometry-reinforced stereo matching
 
 ## Online maps and vectorized scenes
 
 - [[HDMapNet]] — online HD-map construction and evaluation
 - [[MapTR]] — structured vectorized online mapping
+- [[SATMapTR]] — satellite-enhanced online HD mapping
 
 ## Concepts and glossary
 
