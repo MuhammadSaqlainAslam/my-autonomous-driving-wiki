@@ -39,6 +39,9 @@
       "PDM",
       "VectorNet",
       "QCNeXt",
+      "QCNet",
+      "ModeSeq",
+      "NDPNet",
       "ChauffeurNet",
       "Learning-from-All-Vehicles",
       "UniAD",
@@ -63,8 +66,15 @@
       "Vista",
       "DriveGPT4",
       "LingoQA",
+      "Robust-4D-Driving-Scene-Reconstruction",
+      "BehaviorGPT",
+      "Physical-Trajectory-Prediction-Attack",
+      "Map-Construction-Physical-Attacks",
+      "GREAT",
+      "GREATEN",
       "HDMapNet",
       "MapTR",
+      "SATMapTR",
       "3D-Object-Detection",
       "Bird's-Eye-View",
       "LiDAR",
@@ -99,8 +109,8 @@
     "technical_report": "",
     "source_type": "",
     "cited_by_details": null,
-    "html": "<h1>Full Index</h1>\n<p>Return to [[Home]].</p>\n<h2>Perception and sensor fusion</h2>\n<ul>\n<li>[[PointPillars]] — 3D object detection</li>\n<li>[[CenterPoint]] — 3D detection and tracking</li>\n<li>[[DETR3D]] — camera-only 3D object detection</li>\n<li>[[BEVFormer]] — camera-only BEV perception</li>\n<li>[[BEVFusion]] — multi-sensor BEV perception</li>\n<li>[[SurroundOcc]] — multi-camera 3D semantic occupancy prediction</li>\n<li>[[PV-RCNN]] — point-voxel two-stage 3D detection</li>\n<li>[[StreamPETR]] — object-centric temporal 3D detection</li>\n<li>[[OpenOccupancy]] — surrounding semantic occupancy benchmark</li>\n<li>[[BEVerse]] — unified BEV perception and prediction</li>\n</ul>\n<h2>Prediction and planning</h2>\n<ul>\n<li>[[Wayformer]] — multi-agent motion forecasting</li>\n<li>[[Motion Transformer]] — multimodal motion prediction</li>\n<li>[[GameFormer]] — interaction-aware joint motion prediction</li>\n<li>[[PDM]] — closed-loop trajectory planning</li>\n<li>[[VectorNet]] — vectorized map and agent forecasting</li>\n<li>[[QCNeXt]] — joint multi-agent trajectory prediction</li>\n</ul>\n<h2>End-to-end driving</h2>\n<ul>\n<li>[[ChauffeurNet]] — imitation-learning driving policy</li>\n<li>[[Learning from All Vehicles]] — closed-loop imitation learning</li>\n<li>[[UniAD]] — planning-oriented unified autonomous driving</li>\n<li>[[VAD]] — vectorized end-to-end driving</li>\n<li>[[TransFuser]] — multimodal transformer fusion</li>\n<li>[[ST-P3]] — spatial-temporal end-to-end driving</li>\n<li>[[VADv2]] — probabilistic vectorized planning</li>\n<li>[[DiffusionDrive]] — truncated diffusion trajectory planning</li>\n</ul>\n<h2>Simulation, datasets, and benchmarks</h2>\n<ul>\n<li>[[CARLA]] — open urban driving simulator</li>\n<li>[[nuScenes]] — multimodal driving dataset and detection benchmark</li>\n<li>[[Waymo Open Dataset]] — large-scale multimodal driving dataset</li>\n<li>[[nuPlan]] — closed-loop planning dataset and benchmark</li>\n<li>[[NAVSIM]] — non-reactive pseudo-closed-loop planning evaluation</li>\n<li>[[KITTI]] — foundational driving vision benchmark</li>\n<li>[[Argoverse 2]] — perception and motion-forecasting dataset</li>\n<li>[[Bench2Drive]] — multi-ability closed-loop benchmark</li>\n</ul>\n<h2>World models and language-based driving</h2>\n<ul>\n<li>[[GAIA-1]] — generative driving world model</li>\n<li>[[DriveDreamer]] — controllable driving video generation</li>\n<li>[[DriveLM]] — language-based driving reasoning</li>\n<li>[[EMMA]] — end-to-end multimodal driving with a language model</li>\n<li>[[Drive-WM]] — multiview world-model forecasting and planning</li>\n<li>[[Vista]] — generalizable controllable driving world model</li>\n<li>[[DriveGPT4]] — interpretable driving with a large language model</li>\n<li>[[LingoQA]] — driving video question answering</li>\n</ul>\n<h2>Online maps and vectorized scenes</h2>\n<ul>\n<li>[[HDMapNet]] — online HD-map construction and evaluation</li>\n<li>[[MapTR]] — structured vectorized online mapping</li>\n</ul>\n<h2>Concepts and glossary</h2>\n<ul>\n<li>[[3D Object Detection]]</li>\n<li>[[Bird's-Eye View]]</li>\n<li>[[LiDAR]]</li>\n<li>[[Camera Geometry]]</li>\n<li>[[Sensor Calibration]]</li>\n<li>[[Camera-LiDAR Fusion]]</li>\n<li>[[Temporal Fusion]]</li>\n<li>[[Ego Motion]]</li>\n<li>[[Occupancy Grid]]</li>\n<li>[[Multi-Object Tracking]]</li>\n<li>[[Coordinate Frames]]</li>\n<li>[[Trajectory Prediction]]</li>\n<li>[[Multimodal Prediction]]</li>\n<li>[[HD Map]]</li>\n<li>[[Trajectory Planning]]</li>\n<li>[[Closed-Loop Evaluation]]</li>\n<li>[[Open-Loop Evaluation]]</li>\n<li>[[Collision Rate]]</li>\n<li>[[Vehicle Dynamics]]</li>\n<li>[[Imitation Learning]]</li>\n<li>[[Covariate Shift]]</li>\n<li>[[Simulation-to-Reality Gap]]</li>\n<li>[[Scenario Generation]]</li>\n<li>[[End-to-End Driving]]</li>\n<li>[[World Model]]</li>\n<li>[[Vision-Language-Action Model]]</li>\n</ul>\n<h2>Citation tracking</h2>\n<p>See [[Citation Map]]. Counts are refreshed from Semantic Scholar; zero means not yet refreshed.</p>",
-    "search_text": "full index return to [[home]]. perception and sensor fusion [[pointpillars]] — 3d object detection [[centerpoint]] — 3d detection and tracking [[detr3d]] — camera-only 3d object detection [[bevformer]] — camera-only bev perception [[bevfusion]] — multi-sensor bev perception [[surroundocc]] — multi-camera 3d semantic occupancy prediction [[pv-rcnn]] — point-voxel two-stage 3d detection [[streampetr]] — object-centric temporal 3d detection [[openoccupancy]] — surrounding semantic occupancy benchmark [[beverse]] — unified bev perception and prediction prediction and planning [[wayformer]] — multi-agent motion forecasting [[motion transformer]] — multimodal motion prediction [[gameformer]] — interaction-aware joint motion prediction [[pdm]] — closed-loop trajectory planning [[vectornet]] — vectorized map and agent forecasting [[qcnext]] — joint multi-agent trajectory prediction end-to-end driving [[chauffeurnet]] — imitation-learning driving policy [[learning from all vehicles]] — closed-loop imitation learning [[uniad]] — planning-oriented unified autonomous driving [[vad]] — vectorized end-to-end driving [[transfuser]] — multimodal transformer fusion [[st-p3]] — spatial-temporal end-to-end driving [[vadv2]] — probabilistic vectorized planning [[diffusiondrive]] — truncated diffusion trajectory planning simulation, datasets, and benchmarks [[carla]] — open urban driving simulator [[nuscenes]] — multimodal driving dataset and detection benchmark [[waymo open dataset]] — large-scale multimodal driving dataset [[nuplan]] — closed-loop planning dataset and benchmark [[navsim]] — non-reactive pseudo-closed-loop planning evaluation [[kitti]] — foundational driving vision benchmark [[argoverse 2]] — perception and motion-forecasting dataset [[bench2drive]] — multi-ability closed-loop benchmark world models and language-based driving [[gaia-1]] — generative driving world model [[drivedreamer]] — controllable driving video generation [[drivelm]] — language-based driving reasoning [[emma]] — end-to-end multimodal driving with a language model [[drive-wm]] — multiview world-model forecasting and planning [[vista]] — generalizable controllable driving world model [[drivegpt4]] — interpretable driving with a large language model [[lingoqa]] — driving video question answering online maps and vectorized scenes [[hdmapnet]] — online hd-map construction and evaluation [[maptr]] — structured vectorized online mapping concepts and glossary [[3d object detection]] [[bird's-eye view]] [[lidar]] [[camera geometry]] [[sensor calibration]] [[camera-lidar fusion]] [[temporal fusion]] [[ego motion]] [[occupancy grid]] [[multi-object tracking]] [[coordinate frames]] [[trajectory prediction]] [[multimodal prediction]] [[hd map]] [[trajectory planning]] [[closed-loop evaluation]] [[open-loop evaluation]] [[collision rate]] [[vehicle dynamics]] [[imitation learning]] [[covariate shift]] [[simulation-to-reality gap]] [[scenario generation]] [[end-to-end driving]] [[world model]] [[vision-language-action model]] citation tracking see [[citation map]]. counts are refreshed from semantic scholar; zero means not yet refreshed.",
+    "html": "<h1>Full Index</h1>\n<p>Return to [[Home]].</p>\n<h2>Perception and sensor fusion</h2>\n<ul>\n<li>[[PointPillars]] — 3D object detection</li>\n<li>[[CenterPoint]] — 3D detection and tracking</li>\n<li>[[DETR3D]] — camera-only 3D object detection</li>\n<li>[[BEVFormer]] — camera-only BEV perception</li>\n<li>[[BEVFusion]] — multi-sensor BEV perception</li>\n<li>[[SurroundOcc]] — multi-camera 3D semantic occupancy prediction</li>\n<li>[[PV-RCNN]] — point-voxel two-stage 3D detection</li>\n<li>[[StreamPETR]] — object-centric temporal 3D detection</li>\n<li>[[OpenOccupancy]] — surrounding semantic occupancy benchmark</li>\n<li>[[BEVerse]] — unified BEV perception and prediction</li>\n</ul>\n<h2>Prediction and planning</h2>\n<ul>\n<li>[[Wayformer]] — multi-agent motion forecasting</li>\n<li>[[Motion Transformer]] — multimodal motion prediction</li>\n<li>[[GameFormer]] — interaction-aware joint motion prediction</li>\n<li>[[PDM]] — closed-loop trajectory planning</li>\n<li>[[VectorNet]] — vectorized map and agent forecasting</li>\n<li>[[QCNeXt]] — joint multi-agent trajectory prediction</li>\n<li>[[QCNet]] — query-centric streaming trajectory prediction</li>\n<li>[[ModeSeq]] — sequential sparse-mode motion prediction</li>\n<li>[[NDPNet]] — coherent long-horizon trajectory prediction</li>\n</ul>\n<h2>End-to-end driving</h2>\n<ul>\n<li>[[ChauffeurNet]] — imitation-learning driving policy</li>\n<li>[[Learning from All Vehicles]] — closed-loop imitation learning</li>\n<li>[[UniAD]] — planning-oriented unified autonomous driving</li>\n<li>[[VAD]] — vectorized end-to-end driving</li>\n<li>[[TransFuser]] — multimodal transformer fusion</li>\n<li>[[ST-P3]] — spatial-temporal end-to-end driving</li>\n<li>[[VADv2]] — probabilistic vectorized planning</li>\n<li>[[DiffusionDrive]] — truncated diffusion trajectory planning</li>\n</ul>\n<h2>Simulation, datasets, and benchmarks</h2>\n<ul>\n<li>[[CARLA]] — open urban driving simulator</li>\n<li>[[nuScenes]] — multimodal driving dataset and detection benchmark</li>\n<li>[[Waymo Open Dataset]] — large-scale multimodal driving dataset</li>\n<li>[[nuPlan]] — closed-loop planning dataset and benchmark</li>\n<li>[[NAVSIM]] — non-reactive pseudo-closed-loop planning evaluation</li>\n<li>[[KITTI]] — foundational driving vision benchmark</li>\n<li>[[Argoverse 2]] — perception and motion-forecasting dataset</li>\n<li>[[Bench2Drive]] — multi-ability closed-loop benchmark</li>\n</ul>\n<h2>World models and language-based driving</h2>\n<ul>\n<li>[[GAIA-1]] — generative driving world model</li>\n<li>[[DriveDreamer]] — controllable driving video generation</li>\n<li>[[DriveLM]] — language-based driving reasoning</li>\n<li>[[EMMA]] — end-to-end multimodal driving with a language model</li>\n<li>[[Drive-WM]] — multiview world-model forecasting and planning</li>\n<li>[[Vista]] — generalizable controllable driving world model</li>\n<li>[[DriveGPT4]] — interpretable driving with a large language model</li>\n<li>[[LingoQA]] — driving video question answering</li>\n<li>[[Robust 4D Driving Scene Reconstruction]] — robust dynamic scene reconstruction</li>\n</ul>\n<h2>Simulation and security</h2>\n<ul>\n<li>[[BehaviorGPT]] — autoregressive traffic-agent simulation</li>\n<li>[[Physical Trajectory Prediction Attack]] — physical LiDAR-induced prediction attack</li>\n<li>[[Map Construction Physical Attacks]] — physical attacks on online mapping</li>\n</ul>\n<h2>Stereo depth perception</h2>\n<ul>\n<li>[[GREAT]] — global attention tuning for stereo matching</li>\n<li>[[GREATEN]] — normal-guided geometry-reinforced stereo matching</li>\n</ul>\n<h2>Online maps and vectorized scenes</h2>\n<ul>\n<li>[[HDMapNet]] — online HD-map construction and evaluation</li>\n<li>[[MapTR]] — structured vectorized online mapping</li>\n<li>[[SATMapTR]] — satellite-enhanced online HD mapping</li>\n</ul>\n<h2>Concepts and glossary</h2>\n<ul>\n<li>[[3D Object Detection]]</li>\n<li>[[Bird's-Eye View]]</li>\n<li>[[LiDAR]]</li>\n<li>[[Camera Geometry]]</li>\n<li>[[Sensor Calibration]]</li>\n<li>[[Camera-LiDAR Fusion]]</li>\n<li>[[Temporal Fusion]]</li>\n<li>[[Ego Motion]]</li>\n<li>[[Occupancy Grid]]</li>\n<li>[[Multi-Object Tracking]]</li>\n<li>[[Coordinate Frames]]</li>\n<li>[[Trajectory Prediction]]</li>\n<li>[[Multimodal Prediction]]</li>\n<li>[[HD Map]]</li>\n<li>[[Trajectory Planning]]</li>\n<li>[[Closed-Loop Evaluation]]</li>\n<li>[[Open-Loop Evaluation]]</li>\n<li>[[Collision Rate]]</li>\n<li>[[Vehicle Dynamics]]</li>\n<li>[[Imitation Learning]]</li>\n<li>[[Covariate Shift]]</li>\n<li>[[Simulation-to-Reality Gap]]</li>\n<li>[[Scenario Generation]]</li>\n<li>[[End-to-End Driving]]</li>\n<li>[[World Model]]</li>\n<li>[[Vision-Language-Action Model]]</li>\n</ul>\n<h2>Citation tracking</h2>\n<p>See [[Citation Map]]. Counts are refreshed from Semantic Scholar; zero means not yet refreshed.</p>",
+    "search_text": "full index return to [[home]]. perception and sensor fusion [[pointpillars]] — 3d object detection [[centerpoint]] — 3d detection and tracking [[detr3d]] — camera-only 3d object detection [[bevformer]] — camera-only bev perception [[bevfusion]] — multi-sensor bev perception [[surroundocc]] — multi-camera 3d semantic occupancy prediction [[pv-rcnn]] — point-voxel two-stage 3d detection [[streampetr]] — object-centric temporal 3d detection [[openoccupancy]] — surrounding semantic occupancy benchmark [[beverse]] — unified bev perception and prediction prediction and planning [[wayformer]] — multi-agent motion forecasting [[motion transformer]] — multimodal motion prediction [[gameformer]] — interaction-aware joint motion prediction [[pdm]] — closed-loop trajectory planning [[vectornet]] — vectorized map and agent forecasting [[qcnext]] — joint multi-agent trajectory prediction [[qcnet]] — query-centric streaming trajectory prediction [[modeseq]] — sequential sparse-mode motion prediction [[ndpnet]] — coherent long-horizon trajectory prediction end-to-end driving [[chauffeurnet]] — imitation-learning driving policy [[learning from all vehicles]] — closed-loop imitation learning [[uniad]] — planning-oriented unified autonomous driving [[vad]] — vectorized end-to-end driving [[transfuser]] — multimodal transformer fusion [[st-p3]] — spatial-temporal end-to-end driving [[vadv2]] — probabilistic vectorized planning [[diffusiondrive]] — truncated diffusion trajectory planning simulation, datasets, and benchmarks [[carla]] — open urban driving simulator [[nuscenes]] — multimodal driving dataset and detection benchmark [[waymo open dataset]] — large-scale multimodal driving dataset [[nuplan]] — closed-loop planning dataset and benchmark [[navsim]] — non-reactive pseudo-closed-loop planning evaluation [[kitti]] — foundational driving vision benchmark [[argoverse 2]] — perception and motion-forecasting dataset [[bench2drive]] — multi-ability closed-loop benchmark world models and language-based driving [[gaia-1]] — generative driving world model [[drivedreamer]] — controllable driving video generation [[drivelm]] — language-based driving reasoning [[emma]] — end-to-end multimodal driving with a language model [[drive-wm]] — multiview world-model forecasting and planning [[vista]] — generalizable controllable driving world model [[drivegpt4]] — interpretable driving with a large language model [[lingoqa]] — driving video question answering [[robust 4d driving scene reconstruction]] — robust dynamic scene reconstruction simulation and security [[behaviorgpt]] — autoregressive traffic-agent simulation [[physical trajectory prediction attack]] — physical lidar-induced prediction attack [[map construction physical attacks]] — physical attacks on online mapping stereo depth perception [[great]] — global attention tuning for stereo matching [[greaten]] — normal-guided geometry-reinforced stereo matching online maps and vectorized scenes [[hdmapnet]] — online hd-map construction and evaluation [[maptr]] — structured vectorized online mapping [[satmaptr]] — satellite-enhanced online hd mapping concepts and glossary [[3d object detection]] [[bird's-eye view]] [[lidar]] [[camera geometry]] [[sensor calibration]] [[camera-lidar fusion]] [[temporal fusion]] [[ego motion]] [[occupancy grid]] [[multi-object tracking]] [[coordinate frames]] [[trajectory prediction]] [[multimodal prediction]] [[hd map]] [[trajectory planning]] [[closed-loop evaluation]] [[open-loop evaluation]] [[collision rate]] [[vehicle dynamics]] [[imitation learning]] [[covariate shift]] [[simulation-to-reality gap]] [[scenario generation]] [[end-to-end driving]] [[world model]] [[vision-language-action model]] citation tracking see [[citation map]]. counts are refreshed from semantic scholar; zero means not yet refreshed.",
     "backlinks": [
       "Citation-Map",
       "Home"
@@ -145,6 +155,8 @@
       "000-Index",
       "CenterPoint",
       "DETR3D",
+      "GREAT",
+      "GREATEN",
       "KITTI",
       "PV-RCNN",
       "PointPillars",
@@ -200,7 +212,8 @@
     "backlinks": [
       "000-Index",
       "Home",
-      "QCNeXt"
+      "QCNeXt",
+      "QCNet"
     ]
   },
   {
@@ -379,6 +392,52 @@
     "search_text": "the driving problem perception and future prediction share scene structure, but separate models cannot easily exchange that information. inputs and outputs the work addresses unified bev perception and future prediction using camera . evaluation uses nuscenes . architecture intuition use one bev encoder and jointly learn present perception and future motion or occupancy. how it works multi-camera features are transformed into spatial-temporal bev states. shared and task-specific modules decode detection, map elements, and future scene representations. training and evaluation the work evaluates multiple perception and prediction tasks on nuscenes and analyzes joint training and temporal modeling. research significance beverse helped establish unified bev perception and prediction as a precursor to planning-oriented systems such as [[uniad]]. limitations and failure cases joint objectives can interfere, and a shared representation does not guarantee better planning. dense future prediction is computationally demanding. source original paper see also [[bird's-eye view]] · [[temporal fusion]] · [[trajectory prediction]] · [[uniad]]",
     "backlinks": [
       "000-Index"
+    ]
+  },
+  {
+    "id": "BehaviorGPT",
+    "title": "BehaviorGPT: Smart Agent Simulation for Autonomous Driving with Next-Patch Prediction",
+    "note_type": "paper",
+    "authors": "Zikang Zhou, Haibo Hu, Xinhong Chen, Jianping Wang, Nan Guan, Kui Wu, Yung-Hui Li, Yu-Kai Huang, Chun Jason Xue",
+    "venue": "NeurIPS 2024",
+    "theme": "simulation",
+    "task": "driver-simulation",
+    "task_detail": "autoregressive traffic-agent behavior simulation",
+    "modalities": [
+      "agent-tracks",
+      "hd-map"
+    ],
+    "datasets": [
+      "Waymo Open Motion Dataset"
+    ],
+    "code": "",
+    "eval_protocol": "closed-loop",
+    "results": [],
+    "project": "",
+    "tags": [
+      "simulation",
+      "autonomous-driving"
+    ],
+    "year": "2024",
+    "tldr": "Tokenize motion into patches and train an autoregressive model to predict the next patch of agent behavior, analogous to next-token generation in language models.",
+    "aliases": [],
+    "links": [
+      "Trajectory-Prediction",
+      "Multimodal-Prediction",
+      "Scenario-Generation",
+      "Closed-Loop-Evaluation"
+    ],
+    "citation_count": 83,
+    "created": "2026-12-29",
+    "arxiv": "2405.17372",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Useful traffic simulation needs agents whose long-horizon behaviors are diverse, realistic, and responsive to the surrounding scene.</p>\n<h2>Inputs and Outputs</h2>\n<p>The work addresses <strong>autoregressive traffic-agent behavior simulation</strong> using <strong>agent-tracks, hd-map</strong>. Evaluation uses <strong>Waymo Open Motion Dataset</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Tokenize motion into patches and train an autoregressive model to predict the next patch of agent behavior, analogous to next-token generation in language models.</p>\n<h2>How It Works</h2>\n<p>BehaviorGPT discretizes trajectory patches and models their sequence with a transformer. Scene context guides generation of future agent behavior for interactive traffic simulation.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates realism and behavioral metrics for traffic-agent simulation and analyzes long-horizon generation and agent interactions.</p>\n<h2>Research Significance</h2>\n<p>BehaviorGPT frames traffic behavior as sequential patch generation, connecting trajectory forecasting with controllable multi-agent simulation.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Discrete patches can introduce approximation artifacts, and realistic behavior metrics do not guarantee closed-loop safety or coverage of rare human responses.</p>\n<h2>Source</h2>\n<p><a href=\"https://arxiv.org/abs/2405.17372\">Original paper</a></p>\n<h2>See Also</h2>\n<p>[[Trajectory Prediction]] · [[Multimodal Prediction]] · [[Scenario Generation]] · [[Closed-Loop Evaluation]]</p>",
+    "search_text": "the driving problem useful traffic simulation needs agents whose long-horizon behaviors are diverse, realistic, and responsive to the surrounding scene. inputs and outputs the work addresses autoregressive traffic-agent behavior simulation using agent-tracks, hd-map . evaluation uses waymo open motion dataset . architecture intuition tokenize motion into patches and train an autoregressive model to predict the next patch of agent behavior, analogous to next-token generation in language models. how it works behaviorgpt discretizes trajectory patches and models their sequence with a transformer. scene context guides generation of future agent behavior for interactive traffic simulation. training and evaluation the paper evaluates realism and behavioral metrics for traffic-agent simulation and analyzes long-horizon generation and agent interactions. research significance behaviorgpt frames traffic behavior as sequential patch generation, connecting trajectory forecasting with controllable multi-agent simulation. limitations and failure cases discrete patches can introduce approximation artifacts, and realistic behavior metrics do not guarantee closed-loop safety or coverage of rare human responses. source original paper see also [[trajectory prediction]] · [[multimodal prediction]] · [[scenario generation]] · [[closed-loop evaluation]]",
+    "backlinks": [
+      "000-Index",
+      "Home"
     ]
   },
   {
@@ -574,6 +633,8 @@
       "BEVFormer",
       "Bird's-Eye-View",
       "DETR3D",
+      "GREAT",
+      "GREATEN",
       "LiDAR"
     ]
   },
@@ -617,6 +678,7 @@
       "BEVFusion",
       "Camera-Geometry",
       "HDMapNet",
+      "SATMapTR",
       "Sensor-Calibration",
       "TransFuser"
     ]
@@ -749,8 +811,8 @@
     "technical_report": "",
     "source_type": "",
     "cited_by_details": null,
-    "html": "<h1>Citation Map</h1>\n<p>Citation counts are sourced from Semantic Scholar by <code>python3 agent.py update-citations</code>. A zero means the note has not yet been refreshed. The site's Citation Explorer can include these uncited papers.</p>\n<table>\n<thead>\n<tr>\n<th>Work</th>\n<th>Year</th>\n<th>Source</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>PointPillars</td>\n<td>2019</td>\n<td><a href=\"https://arxiv.org/abs/1812.05784\">arXiv:1812.05784</a></td>\n</tr>\n<tr>\n<td>CenterPoint</td>\n<td>2020</td>\n<td><a href=\"https://arxiv.org/abs/2006.11275\">arXiv:2006.11275</a></td>\n</tr>\n<tr>\n<td>DETR3D</td>\n<td>2021</td>\n<td><a href=\"https://arxiv.org/abs/2110.06922\">arXiv:2110.06922</a></td>\n</tr>\n<tr>\n<td>BEVFormer</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2203.17270\">arXiv:2203.17270</a></td>\n</tr>\n<tr>\n<td>BEVFusion</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2205.13542\">arXiv:2205.13542</a></td>\n</tr>\n<tr>\n<td>SurroundOcc</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.09551\">arXiv:2303.09551</a></td>\n</tr>\n<tr>\n<td>Wayformer</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2207.05844\">arXiv:2207.05844</a></td>\n</tr>\n<tr>\n<td>Motion Transformer</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2209.13508\">arXiv:2209.13508</a></td>\n</tr>\n<tr>\n<td>GameFormer</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.05760\">arXiv:2303.05760</a></td>\n</tr>\n<tr>\n<td>PDM</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2306.07962\">arXiv:2306.07962</a></td>\n</tr>\n<tr>\n<td>ChauffeurNet</td>\n<td>2018</td>\n<td><a href=\"https://arxiv.org/abs/1812.03079\">arXiv:1812.03079</a></td>\n</tr>\n<tr>\n<td>Learning from All Vehicles</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2203.11934\">arXiv:2203.11934</a></td>\n</tr>\n<tr>\n<td>UniAD</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2212.10156\">arXiv:2212.10156</a></td>\n</tr>\n<tr>\n<td>VAD</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.12077\">arXiv:2303.12077</a></td>\n</tr>\n<tr>\n<td>CARLA</td>\n<td>2017</td>\n<td><a href=\"https://arxiv.org/abs/1711.03938\">arXiv:1711.03938</a></td>\n</tr>\n<tr>\n<td>nuScenes</td>\n<td>2019</td>\n<td><a href=\"https://arxiv.org/abs/1903.11027\">arXiv:1903.11027</a></td>\n</tr>\n<tr>\n<td>Waymo Open Dataset</td>\n<td>2019</td>\n<td><a href=\"https://arxiv.org/abs/1912.04838\">arXiv:1912.04838</a></td>\n</tr>\n<tr>\n<td>nuPlan</td>\n<td>2021</td>\n<td><a href=\"https://arxiv.org/abs/2106.11810\">arXiv:2106.11810</a></td>\n</tr>\n<tr>\n<td>NAVSIM</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2406.15349\">arXiv:2406.15349</a></td>\n</tr>\n<tr>\n<td>GAIA-1</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2309.17080\">arXiv:2309.17080</a></td>\n</tr>\n<tr>\n<td>DriveDreamer</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2309.09777\">arXiv:2309.09777</a></td>\n</tr>\n<tr>\n<td>DriveLM</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2312.14150\">arXiv:2312.14150</a></td>\n</tr>\n<tr>\n<td>EMMA</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2410.23262\">arXiv:2410.23262</a></td>\n</tr>\n<tr>\n<td>StreamPETR</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.11926\">arXiv:2303.11926</a></td>\n</tr>\n<tr>\n<td>PV-RCNN</td>\n<td>2019</td>\n<td><a href=\"https://arxiv.org/abs/1912.13192\">arXiv:1912.13192</a></td>\n</tr>\n<tr>\n<td>VectorNet</td>\n<td>2020</td>\n<td><a href=\"https://arxiv.org/abs/2005.04259\">arXiv:2005.04259</a></td>\n</tr>\n<tr>\n<td>TransFuser</td>\n<td>2021</td>\n<td><a href=\"https://arxiv.org/abs/2104.09224\">arXiv:2104.09224</a></td>\n</tr>\n<tr>\n<td>ST-P3</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2207.07601\">arXiv:2207.07601</a></td>\n</tr>\n<tr>\n<td>MapTR</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2208.14437\">arXiv:2208.14437</a></td>\n</tr>\n<tr>\n<td>HDMapNet</td>\n<td>2021</td>\n<td><a href=\"https://arxiv.org/abs/2107.06307\">arXiv:2107.06307</a></td>\n</tr>\n<tr>\n<td>QCNeXt</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2306.10508\">arXiv:2306.10508</a></td>\n</tr>\n<tr>\n<td>OpenOccupancy</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.03991\">arXiv:2303.03991</a></td>\n</tr>\n<tr>\n<td>VADv2</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2402.13243\">arXiv:2402.13243</a></td>\n</tr>\n<tr>\n<td>DiffusionDrive</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2411.15139\">arXiv:2411.15139</a></td>\n</tr>\n<tr>\n<td>Drive-WM</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2311.17918\">arXiv:2311.17918</a></td>\n</tr>\n<tr>\n<td>Vista</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2405.17398\">arXiv:2405.17398</a></td>\n</tr>\n<tr>\n<td>DriveGPT4</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2310.01412\">arXiv:2310.01412</a></td>\n</tr>\n<tr>\n<td>LingoQA</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2312.14115\">arXiv:2312.14115</a></td>\n</tr>\n<tr>\n<td>Argoverse 2</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2301.00493\">arXiv:2301.00493</a></td>\n</tr>\n<tr>\n<td>Bench2Drive</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2406.03877\">arXiv:2406.03877</a></td>\n</tr>\n<tr>\n<td>BEVerse</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2205.09743\">arXiv:2205.09743</a></td>\n</tr>\n</tbody>\n</table>\n<p>Return to [[000 Index]].</p>",
-    "search_text": "citation map citation counts are sourced from semantic scholar by python3 agent.py update-citations . a zero means the note has not yet been refreshed. the site's citation explorer can include these uncited papers. work year source pointpillars 2019 arxiv:1812.05784 centerpoint 2020 arxiv:2006.11275 detr3d 2021 arxiv:2110.06922 bevformer 2022 arxiv:2203.17270 bevfusion 2022 arxiv:2205.13542 surroundocc 2023 arxiv:2303.09551 wayformer 2022 arxiv:2207.05844 motion transformer 2022 arxiv:2209.13508 gameformer 2023 arxiv:2303.05760 pdm 2023 arxiv:2306.07962 chauffeurnet 2018 arxiv:1812.03079 learning from all vehicles 2022 arxiv:2203.11934 uniad 2022 arxiv:2212.10156 vad 2023 arxiv:2303.12077 carla 2017 arxiv:1711.03938 nuscenes 2019 arxiv:1903.11027 waymo open dataset 2019 arxiv:1912.04838 nuplan 2021 arxiv:2106.11810 navsim 2024 arxiv:2406.15349 gaia-1 2023 arxiv:2309.17080 drivedreamer 2023 arxiv:2309.09777 drivelm 2023 arxiv:2312.14150 emma 2024 arxiv:2410.23262 streampetr 2023 arxiv:2303.11926 pv-rcnn 2019 arxiv:1912.13192 vectornet 2020 arxiv:2005.04259 transfuser 2021 arxiv:2104.09224 st-p3 2022 arxiv:2207.07601 maptr 2022 arxiv:2208.14437 hdmapnet 2021 arxiv:2107.06307 qcnext 2023 arxiv:2306.10508 openoccupancy 2023 arxiv:2303.03991 vadv2 2024 arxiv:2402.13243 diffusiondrive 2024 arxiv:2411.15139 drive-wm 2023 arxiv:2311.17918 vista 2024 arxiv:2405.17398 drivegpt4 2023 arxiv:2310.01412 lingoqa 2023 arxiv:2312.14115 argoverse 2 2023 arxiv:2301.00493 bench2drive 2024 arxiv:2406.03877 beverse 2022 arxiv:2205.09743 return to [[000 index]].",
+    "html": "<h1>Citation Map</h1>\n<p>Citation counts are sourced from Semantic Scholar by <code>python3 agent.py update-citations</code>. A zero means the note has not yet been refreshed. The site's Citation Explorer can include these uncited papers.</p>\n<table>\n<thead>\n<tr>\n<th>Work</th>\n<th>Year</th>\n<th>Source</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>PointPillars</td>\n<td>2019</td>\n<td><a href=\"https://arxiv.org/abs/1812.05784\">arXiv:1812.05784</a></td>\n</tr>\n<tr>\n<td>CenterPoint</td>\n<td>2020</td>\n<td><a href=\"https://arxiv.org/abs/2006.11275\">arXiv:2006.11275</a></td>\n</tr>\n<tr>\n<td>DETR3D</td>\n<td>2021</td>\n<td><a href=\"https://arxiv.org/abs/2110.06922\">arXiv:2110.06922</a></td>\n</tr>\n<tr>\n<td>BEVFormer</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2203.17270\">arXiv:2203.17270</a></td>\n</tr>\n<tr>\n<td>BEVFusion</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2205.13542\">arXiv:2205.13542</a></td>\n</tr>\n<tr>\n<td>SurroundOcc</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.09551\">arXiv:2303.09551</a></td>\n</tr>\n<tr>\n<td>Wayformer</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2207.05844\">arXiv:2207.05844</a></td>\n</tr>\n<tr>\n<td>Motion Transformer</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2209.13508\">arXiv:2209.13508</a></td>\n</tr>\n<tr>\n<td>GameFormer</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.05760\">arXiv:2303.05760</a></td>\n</tr>\n<tr>\n<td>PDM</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2306.07962\">arXiv:2306.07962</a></td>\n</tr>\n<tr>\n<td>ChauffeurNet</td>\n<td>2018</td>\n<td><a href=\"https://arxiv.org/abs/1812.03079\">arXiv:1812.03079</a></td>\n</tr>\n<tr>\n<td>Learning from All Vehicles</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2203.11934\">arXiv:2203.11934</a></td>\n</tr>\n<tr>\n<td>UniAD</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2212.10156\">arXiv:2212.10156</a></td>\n</tr>\n<tr>\n<td>VAD</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.12077\">arXiv:2303.12077</a></td>\n</tr>\n<tr>\n<td>CARLA</td>\n<td>2017</td>\n<td><a href=\"https://arxiv.org/abs/1711.03938\">arXiv:1711.03938</a></td>\n</tr>\n<tr>\n<td>nuScenes</td>\n<td>2019</td>\n<td><a href=\"https://arxiv.org/abs/1903.11027\">arXiv:1903.11027</a></td>\n</tr>\n<tr>\n<td>Waymo Open Dataset</td>\n<td>2019</td>\n<td><a href=\"https://arxiv.org/abs/1912.04838\">arXiv:1912.04838</a></td>\n</tr>\n<tr>\n<td>nuPlan</td>\n<td>2021</td>\n<td><a href=\"https://arxiv.org/abs/2106.11810\">arXiv:2106.11810</a></td>\n</tr>\n<tr>\n<td>NAVSIM</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2406.15349\">arXiv:2406.15349</a></td>\n</tr>\n<tr>\n<td>GAIA-1</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2309.17080\">arXiv:2309.17080</a></td>\n</tr>\n<tr>\n<td>DriveDreamer</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2309.09777\">arXiv:2309.09777</a></td>\n</tr>\n<tr>\n<td>DriveLM</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2312.14150\">arXiv:2312.14150</a></td>\n</tr>\n<tr>\n<td>EMMA</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2410.23262\">arXiv:2410.23262</a></td>\n</tr>\n<tr>\n<td>StreamPETR</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.11926\">arXiv:2303.11926</a></td>\n</tr>\n<tr>\n<td>PV-RCNN</td>\n<td>2019</td>\n<td><a href=\"https://arxiv.org/abs/1912.13192\">arXiv:1912.13192</a></td>\n</tr>\n<tr>\n<td>VectorNet</td>\n<td>2020</td>\n<td><a href=\"https://arxiv.org/abs/2005.04259\">arXiv:2005.04259</a></td>\n</tr>\n<tr>\n<td>TransFuser</td>\n<td>2021</td>\n<td><a href=\"https://arxiv.org/abs/2104.09224\">arXiv:2104.09224</a></td>\n</tr>\n<tr>\n<td>ST-P3</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2207.07601\">arXiv:2207.07601</a></td>\n</tr>\n<tr>\n<td>MapTR</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2208.14437\">arXiv:2208.14437</a></td>\n</tr>\n<tr>\n<td>HDMapNet</td>\n<td>2021</td>\n<td><a href=\"https://arxiv.org/abs/2107.06307\">arXiv:2107.06307</a></td>\n</tr>\n<tr>\n<td>QCNeXt</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2306.10508\">arXiv:2306.10508</a></td>\n</tr>\n<tr>\n<td>OpenOccupancy</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2303.03991\">arXiv:2303.03991</a></td>\n</tr>\n<tr>\n<td>VADv2</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2402.13243\">arXiv:2402.13243</a></td>\n</tr>\n<tr>\n<td>DiffusionDrive</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2411.15139\">arXiv:2411.15139</a></td>\n</tr>\n<tr>\n<td>Drive-WM</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2311.17918\">arXiv:2311.17918</a></td>\n</tr>\n<tr>\n<td>Vista</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2405.17398\">arXiv:2405.17398</a></td>\n</tr>\n<tr>\n<td>DriveGPT4</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2310.01412\">arXiv:2310.01412</a></td>\n</tr>\n<tr>\n<td>LingoQA</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2312.14115\">arXiv:2312.14115</a></td>\n</tr>\n<tr>\n<td>Argoverse 2</td>\n<td>2023</td>\n<td><a href=\"https://arxiv.org/abs/2301.00493\">arXiv:2301.00493</a></td>\n</tr>\n<tr>\n<td>Bench2Drive</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2406.03877\">arXiv:2406.03877</a></td>\n</tr>\n<tr>\n<td>BEVerse</td>\n<td>2022</td>\n<td><a href=\"https://arxiv.org/abs/2205.09743\">arXiv:2205.09743</a></td>\n</tr>\n<tr>\n<td>BehaviorGPT</td>\n<td>2024</td>\n<td><a href=\"https://arxiv.org/abs/2405.17372\">arXiv:2405.17372</a></td>\n</tr>\n<tr>\n<td>ModeSeq</td>\n<td>2025</td>\n<td><a href=\"https://arxiv.org/abs/2411.11911\">arXiv:2411.11911</a></td>\n</tr>\n<tr>\n<td>GREAT</td>\n<td>2025</td>\n<td><a href=\"https://arxiv.org/abs/2509.15891\">arXiv:2509.15891</a></td>\n</tr>\n<tr>\n<td>Map Construction Physical Attacks</td>\n<td>2025</td>\n<td><a href=\"https://arxiv.org/abs/2509.06071\">arXiv:2509.06071</a></td>\n</tr>\n<tr>\n<td>SATMapTR</td>\n<td>2025</td>\n<td><a href=\"https://arxiv.org/abs/2512.11319\">arXiv:2512.11319</a></td>\n</tr>\n<tr>\n<td>GREATEN</td>\n<td>2026</td>\n<td><a href=\"https://arxiv.org/abs/2604.09142\">arXiv:2604.09142</a></td>\n</tr>\n<tr>\n<td>Robust 4D Driving Scene Reconstruction</td>\n<td>2026</td>\n<td><a href=\"https://arxiv.org/abs/2607.12214\">arXiv:2607.12214</a></td>\n</tr>\n<tr>\n<td>QCNet</td>\n<td>2023</td>\n<td><a href=\"https://openaccess.thecvf.com/content/CVPR2023/papers/Zhou_Query-Centric_Trajectory_Prediction_CVPR_2023_paper.pdf\">CVPR paper</a></td>\n</tr>\n<tr>\n<td>Physical Trajectory Prediction Attack</td>\n<td>2024</td>\n<td><a href=\"https://www.usenix.org/system/files/usenixsecurity24-lou.pdf\">USENIX paper</a></td>\n</tr>\n<tr>\n<td>NDPNet</td>\n<td>2026</td>\n<td><a href=\"https://openaccess.thecvf.com/content/CVPR2026/papers/Hu_Perceiving_the_Near_Reasoning_the_Distant_Coherent_Long-Horizon_Trajectory_Prediction_CVPR_2026_paper.pdf\">CVPR paper</a></td>\n</tr>\n</tbody>\n</table>\n<p>Return to [[000 Index]].</p>",
+    "search_text": "citation map citation counts are sourced from semantic scholar by python3 agent.py update-citations . a zero means the note has not yet been refreshed. the site's citation explorer can include these uncited papers. work year source pointpillars 2019 arxiv:1812.05784 centerpoint 2020 arxiv:2006.11275 detr3d 2021 arxiv:2110.06922 bevformer 2022 arxiv:2203.17270 bevfusion 2022 arxiv:2205.13542 surroundocc 2023 arxiv:2303.09551 wayformer 2022 arxiv:2207.05844 motion transformer 2022 arxiv:2209.13508 gameformer 2023 arxiv:2303.05760 pdm 2023 arxiv:2306.07962 chauffeurnet 2018 arxiv:1812.03079 learning from all vehicles 2022 arxiv:2203.11934 uniad 2022 arxiv:2212.10156 vad 2023 arxiv:2303.12077 carla 2017 arxiv:1711.03938 nuscenes 2019 arxiv:1903.11027 waymo open dataset 2019 arxiv:1912.04838 nuplan 2021 arxiv:2106.11810 navsim 2024 arxiv:2406.15349 gaia-1 2023 arxiv:2309.17080 drivedreamer 2023 arxiv:2309.09777 drivelm 2023 arxiv:2312.14150 emma 2024 arxiv:2410.23262 streampetr 2023 arxiv:2303.11926 pv-rcnn 2019 arxiv:1912.13192 vectornet 2020 arxiv:2005.04259 transfuser 2021 arxiv:2104.09224 st-p3 2022 arxiv:2207.07601 maptr 2022 arxiv:2208.14437 hdmapnet 2021 arxiv:2107.06307 qcnext 2023 arxiv:2306.10508 openoccupancy 2023 arxiv:2303.03991 vadv2 2024 arxiv:2402.13243 diffusiondrive 2024 arxiv:2411.15139 drive-wm 2023 arxiv:2311.17918 vista 2024 arxiv:2405.17398 drivegpt4 2023 arxiv:2310.01412 lingoqa 2023 arxiv:2312.14115 argoverse 2 2023 arxiv:2301.00493 bench2drive 2024 arxiv:2406.03877 beverse 2022 arxiv:2205.09743 behaviorgpt 2024 arxiv:2405.17372 modeseq 2025 arxiv:2411.11911 great 2025 arxiv:2509.15891 map construction physical attacks 2025 arxiv:2509.06071 satmaptr 2025 arxiv:2512.11319 greaten 2026 arxiv:2604.09142 robust 4d driving scene reconstruction 2026 arxiv:2607.12214 qcnet 2023 cvpr paper physical trajectory prediction attack 2024 usenix paper ndpnet 2026 cvpr paper return to [[000 index]].",
     "backlinks": [
       "000-Index"
     ]
@@ -792,6 +854,7 @@
     "search_text": "intuition feed the policy's chosen action back into the environment and evaluate the resulting trajectory. it exposes recovery, interaction, and error accumulation that log replay hides. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[gameformer]] provides a concrete paper or system in which this concept appears. see also [[open-loop evaluation]] · [[collision rate]]",
     "backlinks": [
       "000-Index",
+      "BehaviorGPT",
       "Bench2Drive",
       "CARLA",
       "DriveGPT4",
@@ -804,6 +867,7 @@
       "LingoQA",
       "NAVSIM",
       "PDM",
+      "Physical-Trajectory-Prediction-Attack",
       "ST-P3",
       "Trajectory-Planning",
       "TransFuser",
@@ -850,7 +914,8 @@
       "000-Index",
       "Closed-Loop-Evaluation",
       "NAVSIM",
-      "Open-Loop-Evaluation"
+      "Open-Loop-Evaluation",
+      "Physical-Trajectory-Prediction-Attack"
     ]
   },
   {
@@ -1409,6 +1474,96 @@
     ]
   },
   {
+    "id": "GREAT",
+    "title": "GREAT: Global Regulation and Excitation via Attention Tuning for Stereo Matching",
+    "note_type": "paper",
+    "authors": "Jiahao Li, Xinhong Chen, Zhengmin Jiang, Qian Zhou, Yung-Hui Li, Jianping Wang",
+    "venue": "ICCV 2025",
+    "theme": "perception",
+    "task": "depth-estimation",
+    "task_detail": "global attention tuning for robust stereo depth estimation",
+    "modalities": [
+      "stereo-camera"
+    ],
+    "datasets": [
+      "standard stereo-matching benchmarks"
+    ],
+    "code": "",
+    "eval_protocol": "offline",
+    "results": [],
+    "project": "",
+    "tags": [
+      "perception",
+      "autonomous-driving"
+    ],
+    "year": "2025",
+    "tldr": "Tune global regulation and excitation signals so feature representations can incorporate broad context while retaining efficient stereo matching.",
+    "aliases": [],
+    "links": [
+      "Camera-Geometry",
+      "Sensor-Calibration",
+      "3D-Object-Detection",
+      "GREATEN"
+    ],
+    "citation_count": 11,
+    "created": "2026-12-29",
+    "arxiv": "2509.15891",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Stereo matching needs global context to resolve weak texture and ambiguous correspondences, but full attention can be expensive and difficult to tune efficiently.</p>\n<h2>Inputs and Outputs</h2>\n<p>The work addresses <strong>global attention tuning for robust stereo depth estimation</strong> using <strong>stereo-camera</strong>. Evaluation uses <strong>standard stereo-matching benchmarks</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Tune global regulation and excitation signals so feature representations can incorporate broad context while retaining efficient stereo matching.</p>\n<h2>How It Works</h2>\n<p>GREAT introduces attention-tuning modules that adjust global feature responses within a stereo network. The architecture targets better correspondence reasoning without relying only on local cost aggregation.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper reports stereo-matching accuracy and generalization across standard benchmarks, including ablations of attention tuning and global context.</p>\n<h2>Research Significance</h2>\n<p>GREAT is an enabling perception paper: better stereo correspondence can support camera-based depth estimation and redundant ranging for driving systems.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Stereo depth depends on camera calibration, baseline, exposure, and texture. Strong benchmark performance does not automatically establish robust automotive surround depth.</p>\n<h2>Source</h2>\n<p><a href=\"https://arxiv.org/abs/2509.15891\">Original paper</a></p>\n<h2>See Also</h2>\n<p>[[Camera Geometry]] · [[Sensor Calibration]] · [[3D Object Detection]] · [[GREATEN]]</p>",
+    "search_text": "the driving problem stereo matching needs global context to resolve weak texture and ambiguous correspondences, but full attention can be expensive and difficult to tune efficiently. inputs and outputs the work addresses global attention tuning for robust stereo depth estimation using stereo-camera . evaluation uses standard stereo-matching benchmarks . architecture intuition tune global regulation and excitation signals so feature representations can incorporate broad context while retaining efficient stereo matching. how it works great introduces attention-tuning modules that adjust global feature responses within a stereo network. the architecture targets better correspondence reasoning without relying only on local cost aggregation. training and evaluation the paper reports stereo-matching accuracy and generalization across standard benchmarks, including ablations of attention tuning and global context. research significance great is an enabling perception paper: better stereo correspondence can support camera-based depth estimation and redundant ranging for driving systems. limitations and failure cases stereo depth depends on camera calibration, baseline, exposure, and texture. strong benchmark performance does not automatically establish robust automotive surround depth. source original paper see also [[camera geometry]] · [[sensor calibration]] · [[3d object detection]] · [[greaten]]",
+    "backlinks": [
+      "000-Index",
+      "GREATEN"
+    ]
+  },
+  {
+    "id": "GREATEN",
+    "title": "GREATEN: Geometry Reinforced Efficient Attention Tuning Equipped with Normals for Robust Stereo Matching",
+    "note_type": "paper",
+    "authors": "Jiahao Li, Xinhong Chen, Zhengmin Jiang, Cheng Huang, Yung-Hui Li, Jianping Wang",
+    "venue": "arXiv",
+    "theme": "perception",
+    "task": "depth-estimation",
+    "task_detail": "normal-guided geometry-reinforced stereo attention tuning",
+    "modalities": [
+      "stereo-camera"
+    ],
+    "datasets": [
+      "standard stereo-matching benchmarks"
+    ],
+    "code": "",
+    "eval_protocol": "offline",
+    "results": [],
+    "project": "",
+    "tags": [
+      "perception",
+      "autonomous-driving"
+    ],
+    "year": "2026",
+    "tldr": "Add surface-normal geometry as an explicit cue while retaining efficient attention tuning for stereo matching.",
+    "aliases": [],
+    "links": [
+      "GREAT",
+      "Camera-Geometry",
+      "Sensor-Calibration",
+      "3D-Object-Detection"
+    ],
+    "citation_count": 0,
+    "created": "2026-12-29",
+    "arxiv": "2604.09142",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Stereo correspondence remains unreliable around slanted surfaces, depth discontinuities, and difficult geometry where appearance features alone are ambiguous.</p>\n<h2>Inputs and Outputs</h2>\n<p>The work addresses <strong>normal-guided geometry-reinforced stereo attention tuning</strong> using <strong>stereo-camera</strong>. Evaluation uses <strong>standard stereo-matching benchmarks</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Add surface-normal geometry as an explicit cue while retaining efficient attention tuning for stereo matching.</p>\n<h2>How It Works</h2>\n<p>GREATEN integrates normal-derived geometric features with attention-tuned stereo representations, using geometry to reinforce correspondence and robustness.</p>\n<h2>Training and Evaluation</h2>\n<p>The work evaluates stereo-matching robustness and generalization with ablations of normal guidance and geometric attention tuning.</p>\n<h2>Research Significance</h2>\n<p>GREATEN extends [[GREAT]] by bringing explicit surface geometry into efficient stereo attention, strengthening the link between learned matching and 3D structure.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Normal estimates can be noisy near edges and weak-texture regions. Stereo geometry remains sensitive to calibration and camera configuration.</p>\n<h2>Source</h2>\n<p><a href=\"https://arxiv.org/abs/2604.09142\">Original paper</a></p>\n<h2>See Also</h2>\n<p>[[GREAT]] · [[Camera Geometry]] · [[Sensor Calibration]] · [[3D Object Detection]]</p>",
+    "search_text": "the driving problem stereo correspondence remains unreliable around slanted surfaces, depth discontinuities, and difficult geometry where appearance features alone are ambiguous. inputs and outputs the work addresses normal-guided geometry-reinforced stereo attention tuning using stereo-camera . evaluation uses standard stereo-matching benchmarks . architecture intuition add surface-normal geometry as an explicit cue while retaining efficient attention tuning for stereo matching. how it works greaten integrates normal-derived geometric features with attention-tuned stereo representations, using geometry to reinforce correspondence and robustness. training and evaluation the work evaluates stereo-matching robustness and generalization with ablations of normal guidance and geometric attention tuning. research significance greaten extends [[great]] by bringing explicit surface geometry into efficient stereo attention, strengthening the link between learned matching and 3d structure. limitations and failure cases normal estimates can be noisy near edges and weak-texture regions. stereo geometry remains sensitive to calibration and camera configuration. source original paper see also [[great]] · [[camera geometry]] · [[sensor calibration]] · [[3d object detection]]",
+    "backlinks": [
+      "000-Index",
+      "GREAT"
+    ]
+  },
+  {
     "id": "GameFormer",
     "title": "GameFormer",
     "note_type": "paper",
@@ -1495,10 +1650,12 @@
       "DriveDreamer",
       "HDMapNet",
       "Home",
+      "Map-Construction-Physical-Attacks",
       "MapTR",
       "Motion-Transformer",
       "Multimodal-Prediction",
       "QCNeXt",
+      "SATMapTR",
       "Trajectory-Prediction",
       "VAD",
       "VectorNet",
@@ -1548,7 +1705,8 @@
     "search_text": "the driving problem prebuilt hd maps are costly to maintain, while online map predictions need both geometric learning and a meaningful instance-level evaluation protocol. inputs and outputs the work addresses online hd-map construction and evaluation using camera, lidar . evaluation uses nuscenes . architecture intuition predict semantic map elements from surround sensors and convert the resulting representation into vectorized map instances. how it works camera and/or lidar features enter a bev encoder. prediction heads estimate semantic maps, instance structure, and directions before vectorization and map evaluation. training and evaluation the work introduces online mapping experiments and metrics on nuscenes, comparing sensor configurations and map-construction components. research significance hdmapnet helped define online hd-map construction as a learning problem with explicit evaluation rather than a by-product of segmentation. limitations and failure cases post-processing can affect map-instance quality as much as network predictions. local maps do not by themselves provide global topology or long-term map maintenance. source original paper see also [[hd map]] · [[bird's-eye view]] · [[camera-lidar fusion]] · [[sensor calibration]]",
     "backlinks": [
       "000-Index",
-      "Home"
+      "Home",
+      "SATMapTR"
     ]
   },
   {
@@ -1588,11 +1746,12 @@
       "Trajectory-Prediction",
       "VectorNet",
       "Wayformer",
-      "Motion-Transformer",
+      "QCNet",
       "QCNeXt",
+      "ModeSeq",
+      "NDPNet",
       "Trajectory-Planning",
       "PDM",
-      "nuPlan",
       "NAVSIM",
       "Imitation-Learning",
       "ChauffeurNet",
@@ -1624,7 +1783,11 @@
       "HD-Map",
       "HDMapNet",
       "MapTR",
+      "SATMapTR",
+      "BehaviorGPT",
       "Scenario-Generation",
+      "Physical-Trajectory-Prediction-Attack",
+      "Map-Construction-Physical-Attacks",
       "000-Index"
     ],
     "citation_count": null,
@@ -1633,8 +1796,8 @@
     "technical_report": "",
     "source_type": "",
     "cited_by_details": null,
-    "html": "<h1>Autonomous Driving Wiki</h1>\n<p>An intuition-first knowledge base for the full driving stack. Start with a driving problem, understand the representation and system pipeline, then inspect the evaluation protocol and reported numbers.</p>\n<h2>System Map</h2>\n<p><strong>Sensors → Perception → Prediction → Planning → Control</strong></p>\n<p>Simulation, datasets, world models, and safety evaluation connect every stage.</p>\n<h2>Reading Paths</h2>\n<h3>1. Modern BEV perception</h3>\n<p>[[LiDAR]] → [[PointPillars]] → [[PV-RCNN]] → [[CenterPoint]] → [[Bird's-Eye View]] → [[DETR3D]] → [[BEVFormer]] → [[StreamPETR]] → [[BEVFusion]] → [[OpenOccupancy]] → [[SurroundOcc]]</p>\n<h3>2. Prediction and planning</h3>\n<p>[[Trajectory Prediction]] → [[VectorNet]] → [[Wayformer]] → [[Motion Transformer]] → [[QCNeXt]] → [[Trajectory Planning]] → [[PDM]] → [[nuPlan]] → [[NAVSIM]]</p>\n<h3>3. End-to-end driving</h3>\n<p>[[Imitation Learning]] → [[ChauffeurNet]] → [[TransFuser]] → [[ST-P3]] → [[UniAD]] → [[VAD]] → [[VADv2]] → [[DiffusionDrive]] → [[Closed-Loop Evaluation]]</p>\n<h3>4. World models and language-based driving</h3>\n<p>[[World Model]] → [[GAIA-1]] → [[DriveDreamer]] → [[Drive-WM]] → [[Vista]] → [[Vision-Language-Action Model]] → [[DriveLM]] → [[DriveGPT4]] → [[LingoQA]] → [[EMMA]]</p>\n<h3>5. Datasets and evaluation</h3>\n<p>[[KITTI]] → [[nuScenes]] → [[Argoverse 2]] → [[Waymo Open Dataset]] → [[CARLA]] → [[Bench2Drive]] → [[Open-Loop Evaluation]] → [[Closed-Loop Evaluation]] → [[Simulation-to-Reality Gap]]</p>\n<h3>6. Online maps and vectorized scenes</h3>\n<p>[[HD Map]] → [[HDMapNet]] → [[MapTR]] → [[VectorNet]] → [[VAD]] → [[VADv2]]</p>\n<h3>7. Closed-loop driving and safety</h3>\n<p>[[CARLA]] → [[TransFuser]] → [[ST-P3]] → [[VADv2]] → [[Bench2Drive]] → [[Scenario Generation]]</p>\n<h2>Research Questions</h2>\n<ul>\n<li>What sensors and history does the method consume?</li>\n<li>What representation connects modules?</li>\n<li>Does evaluation measure open-loop imitation or interactive behavior?</li>\n<li>Which dataset version, split, and metric definition produced the number?</li>\n<li>What happens under occlusion, missing sensors, unusual agents, and distribution shift?</li>\n</ul>\n<h2>Full Index</h2>\n<p>See [[000 Index]] for every paper and concept.</p>",
-    "search_text": "autonomous driving wiki an intuition-first knowledge base for the full driving stack. start with a driving problem, understand the representation and system pipeline, then inspect the evaluation protocol and reported numbers. system map sensors → perception → prediction → planning → control simulation, datasets, world models, and safety evaluation connect every stage. reading paths 1. modern bev perception [[lidar]] → [[pointpillars]] → [[pv-rcnn]] → [[centerpoint]] → [[bird's-eye view]] → [[detr3d]] → [[bevformer]] → [[streampetr]] → [[bevfusion]] → [[openoccupancy]] → [[surroundocc]] 2. prediction and planning [[trajectory prediction]] → [[vectornet]] → [[wayformer]] → [[motion transformer]] → [[qcnext]] → [[trajectory planning]] → [[pdm]] → [[nuplan]] → [[navsim]] 3. end-to-end driving [[imitation learning]] → [[chauffeurnet]] → [[transfuser]] → [[st-p3]] → [[uniad]] → [[vad]] → [[vadv2]] → [[diffusiondrive]] → [[closed-loop evaluation]] 4. world models and language-based driving [[world model]] → [[gaia-1]] → [[drivedreamer]] → [[drive-wm]] → [[vista]] → [[vision-language-action model]] → [[drivelm]] → [[drivegpt4]] → [[lingoqa]] → [[emma]] 5. datasets and evaluation [[kitti]] → [[nuscenes]] → [[argoverse 2]] → [[waymo open dataset]] → [[carla]] → [[bench2drive]] → [[open-loop evaluation]] → [[closed-loop evaluation]] → [[simulation-to-reality gap]] 6. online maps and vectorized scenes [[hd map]] → [[hdmapnet]] → [[maptr]] → [[vectornet]] → [[vad]] → [[vadv2]] 7. closed-loop driving and safety [[carla]] → [[transfuser]] → [[st-p3]] → [[vadv2]] → [[bench2drive]] → [[scenario generation]] research questions what sensors and history does the method consume? what representation connects modules? does evaluation measure open-loop imitation or interactive behavior? which dataset version, split, and metric definition produced the number? what happens under occlusion, missing sensors, unusual agents, and distribution shift? full index see [[000 index]] for every paper and concept.",
+    "html": "<h1>Autonomous Driving Wiki</h1>\n<p>An intuition-first knowledge base for the full driving stack. Start with a driving problem, understand the representation and system pipeline, then inspect the evaluation protocol and reported numbers.</p>\n<h2>System Map</h2>\n<p><strong>Sensors → Perception → Prediction → Planning → Control</strong></p>\n<p>Simulation, datasets, world models, and safety evaluation connect every stage.</p>\n<h2>Reading Paths</h2>\n<h3>1. Modern BEV perception</h3>\n<p>[[LiDAR]] → [[PointPillars]] → [[PV-RCNN]] → [[CenterPoint]] → [[Bird's-Eye View]] → [[DETR3D]] → [[BEVFormer]] → [[StreamPETR]] → [[BEVFusion]] → [[OpenOccupancy]] → [[SurroundOcc]]</p>\n<h3>2. Prediction and planning</h3>\n<p>[[Trajectory Prediction]] → [[VectorNet]] → [[Wayformer]] → [[QCNet]] → [[QCNeXt]] → [[ModeSeq]] → [[NDPNet]] → [[Trajectory Planning]] → [[PDM]] → [[NAVSIM]]</p>\n<h3>3. End-to-end driving</h3>\n<p>[[Imitation Learning]] → [[ChauffeurNet]] → [[TransFuser]] → [[ST-P3]] → [[UniAD]] → [[VAD]] → [[VADv2]] → [[DiffusionDrive]] → [[Closed-Loop Evaluation]]</p>\n<h3>4. World models and language-based driving</h3>\n<p>[[World Model]] → [[GAIA-1]] → [[DriveDreamer]] → [[Drive-WM]] → [[Vista]] → [[Vision-Language-Action Model]] → [[DriveLM]] → [[DriveGPT4]] → [[LingoQA]] → [[EMMA]]</p>\n<h3>5. Datasets and evaluation</h3>\n<p>[[KITTI]] → [[nuScenes]] → [[Argoverse 2]] → [[Waymo Open Dataset]] → [[CARLA]] → [[Bench2Drive]] → [[Open-Loop Evaluation]] → [[Closed-Loop Evaluation]] → [[Simulation-to-Reality Gap]]</p>\n<h3>6. Online maps and vectorized scenes</h3>\n<p>[[HD Map]] → [[HDMapNet]] → [[MapTR]] → [[SATMapTR]] → [[VectorNet]] → [[VAD]] → [[VADv2]]</p>\n<h3>7. Closed-loop driving and safety</h3>\n<p>[[CARLA]] → [[TransFuser]] → [[ST-P3]] → [[VADv2]] → [[Bench2Drive]] → [[BehaviorGPT]] → [[Scenario Generation]]</p>\n<h3>8. Adversarial robustness and physical security</h3>\n<p>[[LiDAR]] → [[Physical Trajectory Prediction Attack]] → [[HD Map]] → [[Map Construction Physical Attacks]] → [[Closed-Loop Evaluation]]</p>\n<h2>Research Questions</h2>\n<ul>\n<li>What sensors and history does the method consume?</li>\n<li>What representation connects modules?</li>\n<li>Does evaluation measure open-loop imitation or interactive behavior?</li>\n<li>Which dataset version, split, and metric definition produced the number?</li>\n<li>What happens under occlusion, missing sensors, unusual agents, and distribution shift?</li>\n</ul>\n<h2>Full Index</h2>\n<p>See [[000 Index]] for every paper and concept.</p>",
+    "search_text": "autonomous driving wiki an intuition-first knowledge base for the full driving stack. start with a driving problem, understand the representation and system pipeline, then inspect the evaluation protocol and reported numbers. system map sensors → perception → prediction → planning → control simulation, datasets, world models, and safety evaluation connect every stage. reading paths 1. modern bev perception [[lidar]] → [[pointpillars]] → [[pv-rcnn]] → [[centerpoint]] → [[bird's-eye view]] → [[detr3d]] → [[bevformer]] → [[streampetr]] → [[bevfusion]] → [[openoccupancy]] → [[surroundocc]] 2. prediction and planning [[trajectory prediction]] → [[vectornet]] → [[wayformer]] → [[qcnet]] → [[qcnext]] → [[modeseq]] → [[ndpnet]] → [[trajectory planning]] → [[pdm]] → [[navsim]] 3. end-to-end driving [[imitation learning]] → [[chauffeurnet]] → [[transfuser]] → [[st-p3]] → [[uniad]] → [[vad]] → [[vadv2]] → [[diffusiondrive]] → [[closed-loop evaluation]] 4. world models and language-based driving [[world model]] → [[gaia-1]] → [[drivedreamer]] → [[drive-wm]] → [[vista]] → [[vision-language-action model]] → [[drivelm]] → [[drivegpt4]] → [[lingoqa]] → [[emma]] 5. datasets and evaluation [[kitti]] → [[nuscenes]] → [[argoverse 2]] → [[waymo open dataset]] → [[carla]] → [[bench2drive]] → [[open-loop evaluation]] → [[closed-loop evaluation]] → [[simulation-to-reality gap]] 6. online maps and vectorized scenes [[hd map]] → [[hdmapnet]] → [[maptr]] → [[satmaptr]] → [[vectornet]] → [[vad]] → [[vadv2]] 7. closed-loop driving and safety [[carla]] → [[transfuser]] → [[st-p3]] → [[vadv2]] → [[bench2drive]] → [[behaviorgpt]] → [[scenario generation]] 8. adversarial robustness and physical security [[lidar]] → [[physical trajectory prediction attack]] → [[hd map]] → [[map construction physical attacks]] → [[closed-loop evaluation]] research questions what sensors and history does the method consume? what representation connects modules? does evaluation measure open-loop imitation or interactive behavior? which dataset version, split, and metric definition produced the number? what happens under occlusion, missing sensors, unusual agents, and distribution shift? full index see [[000 index]] for every paper and concept.",
     "backlinks": [
       "000-Index"
     ]
@@ -1817,6 +1980,7 @@
       "Bird's-Eye-View",
       "Home",
       "PV-RCNN",
+      "Physical-Trajectory-Prediction-Attack",
       "PointPillars"
     ]
   },
@@ -1866,6 +2030,54 @@
     ]
   },
   {
+    "id": "Map-Construction-Physical-Attacks",
+    "title": "Asymmetry Vulnerability and Physical Attacks on Online Map Construction for Autonomous Driving",
+    "note_type": "paper",
+    "authors": "Yang Lou, Haibo Hu, Qun Song, Qian Xu, Yi Zhu, Rui Tan, Wei-Bin Lee, Jianping Wang",
+    "venue": "ACM CCS 2025",
+    "theme": "safety-deployment",
+    "task": "adversarial-security",
+    "task_detail": "physical attacks against online HD-map construction",
+    "modalities": [
+      "camera",
+      "lidar",
+      "hd-map"
+    ],
+    "datasets": [
+      "online mapping benchmarks",
+      "physical attack scenarios"
+    ],
+    "code": "",
+    "eval_protocol": "closed-loop",
+    "results": [],
+    "project": "",
+    "tags": [
+      "safety-deployment",
+      "autonomous-driving"
+    ],
+    "year": "2025",
+    "tldr": "Exploit directional and viewpoint asymmetries in online map construction so a physical perturbation produces unsafe map geometry for a victim vehicle.",
+    "aliases": [],
+    "links": [
+      "HD-Map",
+      "MapTR",
+      "Trajectory-Planning",
+      "Physical-Trajectory-Prediction-Attack"
+    ],
+    "citation_count": 5,
+    "created": "2026-12-29",
+    "arxiv": "2509.06071",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Online maps guide prediction and planning, but physically manipulated scenes may create map errors that asymmetrically affect different driving directions or viewpoints.</p>\n<h2>Inputs and Outputs</h2>\n<p>The work addresses <strong>physical attacks against online HD-map construction</strong> using <strong>camera, lidar, hd-map</strong>. Evaluation uses <strong>online mapping benchmarks, physical attack scenarios</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Exploit directional and viewpoint asymmetries in online map construction so a physical perturbation produces unsafe map geometry for a victim vehicle.</p>\n<h2>How It Works</h2>\n<p>The work analyzes how physical objects and observation direction affect learned map outputs, then develops attacks that target vulnerable map elements and downstream behavior.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates physical attack feasibility and map-construction degradation across online mapping models and driving scenarios.</p>\n<h2>Research Significance</h2>\n<p>This paper extends autonomous-driving security from object detection and prediction into online mapping, an increasingly important interface for vectorized planners.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Attack transfer depends on model, sensor placement, viewpoint, and environment. Defenses require testing complete mapping and planning pipelines, not only perception scores.</p>\n<h2>Source</h2>\n<p><a href=\"https://arxiv.org/abs/2509.06071\">Original paper</a></p>\n<h2>See Also</h2>\n<p>[[HD Map]] · [[MapTR]] · [[Trajectory Planning]] · [[Physical Trajectory Prediction Attack]]</p>",
+    "search_text": "the driving problem online maps guide prediction and planning, but physically manipulated scenes may create map errors that asymmetrically affect different driving directions or viewpoints. inputs and outputs the work addresses physical attacks against online hd-map construction using camera, lidar, hd-map . evaluation uses online mapping benchmarks, physical attack scenarios . architecture intuition exploit directional and viewpoint asymmetries in online map construction so a physical perturbation produces unsafe map geometry for a victim vehicle. how it works the work analyzes how physical objects and observation direction affect learned map outputs, then develops attacks that target vulnerable map elements and downstream behavior. training and evaluation the paper evaluates physical attack feasibility and map-construction degradation across online mapping models and driving scenarios. research significance this paper extends autonomous-driving security from object detection and prediction into online mapping, an increasingly important interface for vectorized planners. limitations and failure cases attack transfer depends on model, sensor placement, viewpoint, and environment. defenses require testing complete mapping and planning pipelines, not only perception scores. source original paper see also [[hd map]] · [[maptr]] · [[trajectory planning]] · [[physical trajectory prediction attack]]",
+    "backlinks": [
+      "000-Index",
+      "Home"
+    ]
+  },
+  {
     "id": "MapTR",
     "title": "MapTR",
     "note_type": "paper",
@@ -1907,7 +2119,57 @@
     "search_text": "the driving problem online maps need structured lane geometry, but raster segmentation requires post-processing to recover instances and topology. inputs and outputs the work addresses structured online vectorized hd-map construction using camera . evaluation uses nuscenes . architecture intuition treat each map element as an ordered point set and use map-element queries to predict vectorized polylines directly. how it works a camera-to-bev encoder provides spatial features. hierarchical map queries decode map classes and point sequences with a set-matching objective that handles equivalent point orderings. training and evaluation maptr evaluates vectorized online mapping on nuscenes and analyzes query design, point supervision, and architecture efficiency. research significance maptr made query-based vectorized map construction a mainstream alternative to raster-only online mapping and connects naturally to [[vad]]. limitations and failure cases sparse or occluded lane evidence produces incomplete polylines. point-set representations need careful handling of topology, direction, and map-instance matching. source original paper · code see also [[hd map]] · [[bird's-eye view]] · [[vad]] · [[coordinate frames]]",
     "backlinks": [
       "000-Index",
-      "Home"
+      "Home",
+      "Map-Construction-Physical-Attacks",
+      "SATMapTR"
+    ]
+  },
+  {
+    "id": "ModeSeq",
+    "title": "ModeSeq: Taming Sparse Multimodal Motion Prediction with Sequential Mode Modeling",
+    "note_type": "paper",
+    "authors": "Zikang Zhou, Hengjian Zhou, Haibo Hu, Zihao Wen, Jianping Wang, Yung-Hui Li, Yu-Kai Huang",
+    "venue": "CVPR 2025",
+    "theme": "prediction",
+    "task": "motion-prediction",
+    "task_detail": "sequential modeling of sparse behavioral modes",
+    "modalities": [
+      "agent-tracks",
+      "hd-map"
+    ],
+    "datasets": [
+      "Argoverse",
+      "Argoverse 2"
+    ],
+    "code": "",
+    "eval_protocol": "offline",
+    "results": [],
+    "project": "",
+    "tags": [
+      "prediction",
+      "autonomous-driving"
+    ],
+    "year": "2025",
+    "tldr": "Generate behavioral modes sequentially so each new mode can account for the modes already generated rather than predicting every future independently.",
+    "aliases": [],
+    "links": [
+      "QCNet",
+      "Multimodal-Prediction",
+      "Trajectory-Prediction",
+      "QCNeXt"
+    ],
+    "citation_count": 25,
+    "created": "2026-12-29",
+    "arxiv": "2411.11911",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>A fixed set of mode queries can miss rare behaviors or waste computation on redundant trajectory modes when predicting uncertain motion.</p>\n<h2>Inputs and Outputs</h2>\n<p>The work addresses <strong>sequential modeling of sparse behavioral modes</strong> using <strong>agent-tracks, hd-map</strong>. Evaluation uses <strong>Argoverse, Argoverse 2</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Generate behavioral modes sequentially so each new mode can account for the modes already generated rather than predicting every future independently.</p>\n<h2>How It Works</h2>\n<p>ModeSeq models the mode-generation process as a sequence. Earlier trajectory modes condition later ones, supporting sparse but diverse future proposals and subsequent trajectory scoring.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates multimodal motion forecasting with accuracy, diversity, and mode-efficiency analyses on standard driving benchmarks.</p>\n<h2>Research Significance</h2>\n<p>ModeSeq treats multimodality as an ordered generation problem, offering an alternative to independent fixed queries used by earlier forecasters such as [[QCNet]].</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Sequential modes may share mistakes or converge on common behaviors. Diversity metrics alone do not show that rare safety-critical futures are covered.</p>\n<h2>Source</h2>\n<p><a href=\"https://arxiv.org/abs/2411.11911\">Original paper</a></p>\n<h2>See Also</h2>\n<p>[[Multimodal Prediction]] · [[Trajectory Prediction]] · [[QCNet]] · [[QCNeXt]]</p>",
+    "search_text": "the driving problem a fixed set of mode queries can miss rare behaviors or waste computation on redundant trajectory modes when predicting uncertain motion. inputs and outputs the work addresses sequential modeling of sparse behavioral modes using agent-tracks, hd-map . evaluation uses argoverse, argoverse 2 . architecture intuition generate behavioral modes sequentially so each new mode can account for the modes already generated rather than predicting every future independently. how it works modeseq models the mode-generation process as a sequence. earlier trajectory modes condition later ones, supporting sparse but diverse future proposals and subsequent trajectory scoring. training and evaluation the paper evaluates multimodal motion forecasting with accuracy, diversity, and mode-efficiency analyses on standard driving benchmarks. research significance modeseq treats multimodality as an ordered generation problem, offering an alternative to independent fixed queries used by earlier forecasters such as [[qcnet]]. limitations and failure cases sequential modes may share mistakes or converge on common behaviors. diversity metrics alone do not show that rare safety-critical futures are covered. source original paper see also [[multimodal prediction]] · [[trajectory prediction]] · [[qcnet]] · [[qcnext]]",
+    "backlinks": [
+      "000-Index",
+      "Home",
+      "NDPNet"
     ]
   },
   {
@@ -1952,8 +2214,7 @@
     "html": "<h2>The Driving Problem</h2>\n<p>Motion forecasting requires both global scene context and fine-grained, multimodal trajectory generation.</p>\n<h2>Inputs and Outputs</h2>\n<p>The method addresses <strong>multimodal motion prediction</strong> using <strong>agent-tracks, hd-map</strong>. The reported evaluation uses <strong>Waymo Open Motion Dataset, Argoverse</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Combine a global scene encoder with iterative motion-query refinement and contrastive training for plausible futures.</p>\n<h2>How It Works</h2>\n<p>Scene tokens encode agents and map elements. Motion queries generate candidate trajectories, then refinement modules improve candidates and score their likelihood.</p>\n<h2>Training and Evaluation</h2>\n<p>The work evaluates trajectory accuracy, diversity, and calibration on large motion-forecasting datasets.</p>\n<h2>Key Results</h2>\n<p>Consult the <a href=\"https://arxiv.org/abs/2209.13508\">original paper</a> for exact metric values, benchmark versions, splits, and baselines. Citation counts start at zero until the first Semantic Scholar refresh.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Candidate generation can still collapse onto common behaviors. Long-horizon uncertainty and unusual interactions remain difficult.</p>\n<h2>Why It Matters</h2>\n<p>This note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol.</p>\n<h2>See Also</h2>\n<p>[[Trajectory Prediction]] · [[Multimodal Prediction]] · [[HD Map]]</p>",
     "search_text": "the driving problem motion forecasting requires both global scene context and fine-grained, multimodal trajectory generation. inputs and outputs the method addresses multimodal motion prediction using agent-tracks, hd-map . the reported evaluation uses waymo open motion dataset, argoverse . architecture intuition combine a global scene encoder with iterative motion-query refinement and contrastive training for plausible futures. how it works scene tokens encode agents and map elements. motion queries generate candidate trajectories, then refinement modules improve candidates and score their likelihood. training and evaluation the work evaluates trajectory accuracy, diversity, and calibration on large motion-forecasting datasets. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases candidate generation can still collapse onto common behaviors. long-horizon uncertainty and unusual interactions remain difficult. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[trajectory prediction]] · [[multimodal prediction]] · [[hd map]]",
     "backlinks": [
-      "000-Index",
-      "Home"
+      "000-Index"
     ]
   },
   {
@@ -2038,11 +2299,15 @@
     "search_text": "intuition represent several plausible futures rather than averaging incompatible behaviors. candidate probabilities and diversity matter when an agent could turn, stop, or continue. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[wayformer]] provides a concrete paper or system in which this concept appears. see also [[hd map]] · [[trajectory planning]]",
     "backlinks": [
       "000-Index",
+      "BehaviorGPT",
       "Coordinate-Frames",
       "DiffusionDrive",
       "GameFormer",
+      "ModeSeq",
       "Motion-Transformer",
+      "NDPNet",
       "QCNeXt",
+      "QCNet",
       "Trajectory-Prediction",
       "VADv2",
       "VectorNet",
@@ -2105,6 +2370,53 @@
       "Home",
       "UniAD",
       "nuScenes"
+    ]
+  },
+  {
+    "id": "NDPNet",
+    "title": "NDPNet: Perceiving the Near, Reasoning the Distant",
+    "note_type": "paper",
+    "authors": "Hua Hu, Zikang Zhou, Qian Zhou, Zihao Wen, Junjie Hu, Xinhong Chen, Zhengmin Jiang, Yung-Hui Li, Jianping Wang",
+    "venue": "CVPR 2026",
+    "theme": "prediction",
+    "task": "motion-prediction",
+    "task_detail": "coherent long-horizon trajectory prediction with dual-stage decoding",
+    "modalities": [
+      "agent-tracks",
+      "hd-map"
+    ],
+    "datasets": [
+      "Argoverse 2",
+      "Waymo Open Motion Dataset"
+    ],
+    "code": "",
+    "eval_protocol": "offline",
+    "results": [],
+    "project": "",
+    "tags": [
+      "prediction",
+      "autonomous-driving"
+    ],
+    "year": "2026",
+    "tldr": "Separate near- and distant-horizon decoding, then connect them explicitly so semantic long-horizon predictions remain physically coherent with near-term motion.",
+    "aliases": [],
+    "links": [
+      "Trajectory-Prediction",
+      "Multimodal-Prediction",
+      "ModeSeq",
+      "QCNeXt"
+    ],
+    "citation_count": null,
+    "created": "2026-12-29",
+    "arxiv": "",
+    "technical_report": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hu_Perceiving_the_Near_Reasoning_the_Distant_Coherent_Long-Horizon_Trajectory_Prediction_CVPR_2026_paper.pdf",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Near-future motion depends strongly on recent dynamics, while distant futures need semantic intent. A single decoder can blur these regimes and produce kinematically inconsistent paths.</p>\n<h2>Inputs and Outputs</h2>\n<p>The work addresses <strong>coherent long-horizon trajectory prediction with dual-stage decoding</strong> using <strong>agent-tracks, hd-map</strong>. Evaluation uses <strong>Argoverse 2, Waymo Open Motion Dataset</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Separate near- and distant-horizon decoding, then connect them explicitly so semantic long-horizon predictions remain physically coherent with near-term motion.</p>\n<h2>How It Works</h2>\n<p>NDPNet uses specialized near- and distant-horizon pathways, a transition module for temporal bridging, and a motion-aware coherence loss that regularizes heading and kinematic evolution.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper reports state-of-the-art Argoverse 2 and WOMD results. On WOMD it reports leading minADE6 and minFDE6 at 3, 5, and 8 seconds, with sub-1.75 minFDE6 at 8 seconds.</p>\n<h2>Research Significance</h2>\n<p>NDPNet treats horizon-dependent reasoning and temporal coherence as separate architectural requirements rather than simply extending the output length of one decoder.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Long-horizon leaderboard accuracy does not prove calibrated intent or closed-loop safety. Coherence losses encode chosen kinematic priors that may not cover every agent or road situation.</p>\n<h2>Source</h2>\n<p><a href=\"https://openaccess.thecvf.com/content/CVPR2026/papers/Hu_Perceiving_the_Near_Reasoning_the_Distant_Coherent_Long-Horizon_Trajectory_Prediction_CVPR_2026_paper.pdf\">Original paper</a></p>\n<h2>See Also</h2>\n<p>[[Trajectory Prediction]] · [[Multimodal Prediction]] · [[ModeSeq]] · [[QCNeXt]]</p>",
+    "search_text": "the driving problem near-future motion depends strongly on recent dynamics, while distant futures need semantic intent. a single decoder can blur these regimes and produce kinematically inconsistent paths. inputs and outputs the work addresses coherent long-horizon trajectory prediction with dual-stage decoding using agent-tracks, hd-map . evaluation uses argoverse 2, waymo open motion dataset . architecture intuition separate near- and distant-horizon decoding, then connect them explicitly so semantic long-horizon predictions remain physically coherent with near-term motion. how it works ndpnet uses specialized near- and distant-horizon pathways, a transition module for temporal bridging, and a motion-aware coherence loss that regularizes heading and kinematic evolution. training and evaluation the paper reports state-of-the-art argoverse 2 and womd results. on womd it reports leading minade6 and minfde6 at 3, 5, and 8 seconds, with sub-1.75 minfde6 at 8 seconds. research significance ndpnet treats horizon-dependent reasoning and temporal coherence as separate architectural requirements rather than simply extending the output length of one decoder. limitations and failure cases long-horizon leaderboard accuracy does not prove calibrated intent or closed-loop safety. coherence losses encode chosen kinematic priors that may not cover every agent or road situation. source original paper see also [[trajectory prediction]] · [[multimodal prediction]] · [[modeseq]] · [[qcnext]]",
+    "backlinks": [
+      "000-Index",
+      "Home"
     ]
   },
   {
@@ -2339,6 +2651,54 @@
     ]
   },
   {
+    "id": "Physical-Trajectory-Prediction-Attack",
+    "title": "A First Physical-World Trajectory Prediction Attack via LiDAR-induced Deceptions in Autonomous Driving",
+    "note_type": "paper",
+    "authors": "Yang Lou, Yi Zhu, Qun Song, Rui Tan, Chunming Qiao, Wei-Bin Lee, Jianping Wang",
+    "venue": "USENIX Security 2024",
+    "theme": "safety-deployment",
+    "task": "adversarial-security",
+    "task_detail": "physical LiDAR-induced attacks against trajectory prediction",
+    "modalities": [
+      "lidar",
+      "agent-tracks"
+    ],
+    "datasets": [
+      "public autonomous driving dataset",
+      "physical testbed"
+    ],
+    "code": "",
+    "eval_protocol": "closed-loop",
+    "results": [],
+    "project": "",
+    "tags": [
+      "safety-deployment",
+      "autonomous-driving"
+    ],
+    "year": "2024",
+    "tldr": "Find a velocity-insensitive trajectory-state perturbation first, then match it to a physically feasible object location instead of assuming direct control of historical tracks.",
+    "aliases": [],
+    "links": [
+      "Trajectory-Prediction",
+      "LiDAR",
+      "Closed-Loop-Evaluation",
+      "Collision-Rate"
+    ],
+    "citation_count": null,
+    "created": "2026-12-29",
+    "arxiv": "",
+    "technical_report": "https://www.usenix.org/system/files/usenixsecurity24-lou.pdf",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>A victim vehicle's predictor can be attacked indirectly through perception: a physical object changes LiDAR detections, which then corrupt predicted trajectories and driving decisions.</p>\n<h2>Inputs and Outputs</h2>\n<p>The work addresses <strong>physical LiDAR-induced attacks against trajectory prediction</strong> using <strong>lidar, agent-tracks</strong>. Evaluation uses <strong>public autonomous driving dataset, physical testbed</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Find a velocity-insensitive trajectory-state perturbation first, then match it to a physically feasible object location instead of assuming direct control of historical tracks.</p>\n<h2>How It Works</h2>\n<p>The prediction-side stage uses distributions of object-attack detection outcomes to identify effective single-point state perturbations. Location matching then searches for physical placements that induce those states.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates a public driving dataset and a real testbed car, reporting collision rates up to 63% and hazardous victim responses under the studied attack conditions.</p>\n<h2>Research Significance</h2>\n<p>This work connects perception security to downstream behavioral safety and shows why robust prediction evaluation must include the complete sensor-to-decision pipeline.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Results depend on the victim stack, object placement, sensor geometry, and scenario. A demonstrated attack is not a universal collision probability for other vehicles or predictors.</p>\n<h2>Source</h2>\n<p><a href=\"https://www.usenix.org/system/files/usenixsecurity24-lou.pdf\">Original paper</a></p>\n<h2>See Also</h2>\n<p>[[Trajectory Prediction]] · [[LiDAR]] · [[Closed-Loop Evaluation]] · [[Collision Rate]]</p>",
+    "search_text": "the driving problem a victim vehicle's predictor can be attacked indirectly through perception: a physical object changes lidar detections, which then corrupt predicted trajectories and driving decisions. inputs and outputs the work addresses physical lidar-induced attacks against trajectory prediction using lidar, agent-tracks . evaluation uses public autonomous driving dataset, physical testbed . architecture intuition find a velocity-insensitive trajectory-state perturbation first, then match it to a physically feasible object location instead of assuming direct control of historical tracks. how it works the prediction-side stage uses distributions of object-attack detection outcomes to identify effective single-point state perturbations. location matching then searches for physical placements that induce those states. training and evaluation the paper evaluates a public driving dataset and a real testbed car, reporting collision rates up to 63% and hazardous victim responses under the studied attack conditions. research significance this work connects perception security to downstream behavioral safety and shows why robust prediction evaluation must include the complete sensor-to-decision pipeline. limitations and failure cases results depend on the victim stack, object placement, sensor geometry, and scenario. a demonstrated attack is not a universal collision probability for other vehicles or predictors. source original paper see also [[trajectory prediction]] · [[lidar]] · [[closed-loop evaluation]] · [[collision rate]]",
+    "backlinks": [
+      "000-Index",
+      "Home",
+      "Map-Construction-Physical-Attacks"
+    ]
+  },
+  {
     "id": "PointPillars",
     "title": "PointPillars",
     "note_type": "paper",
@@ -2451,6 +2811,7 @@
     "tldr": "Encode every scene element in its own local spacetime frame and use query-centric attention to exchange information without a global raster grid.",
     "aliases": [],
     "links": [
+      "QCNet",
       "Trajectory-Prediction",
       "Multimodal-Prediction",
       "HD-Map",
@@ -2462,11 +2823,154 @@
     "technical_report": "",
     "source_type": "",
     "cited_by_details": null,
-    "html": "<h2>The Driving Problem</h2>\n<p>Joint prediction must preserve each agent's geometric frame while modeling interactions and producing coherent multi-agent futures.</p>\n<h2>Inputs and Outputs</h2>\n<p>The work addresses <strong>joint multi-agent trajectory prediction with query-centric encoding</strong> using <strong>agent-tracks, hd-map</strong>. Evaluation uses <strong>Argoverse 2</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Encode every scene element in its own local spacetime frame and use query-centric attention to exchange information without a global raster grid.</p>\n<h2>How It Works</h2>\n<p>Local agent and map encoders provide roto-translation-invariant features. Attention models temporal and social interactions, and a two-stage decoder generates and refines multimodal joint trajectories.</p>\n<h2>Training and Evaluation</h2>\n<p>The work evaluates joint multi-agent prediction on Argoverse 2 and reports challenge-oriented motion-forecasting results.</p>\n<h2>Research Significance</h2>\n<p>QCNeXt extended query-centric prediction toward scalable joint multi-agent forecasting and won the 2023 Argoverse 2 multi-agent challenge.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Joint futures are difficult to evaluate and can still be behaviorally inconsistent. Map and tracking errors propagate into local frames and interaction reasoning.</p>\n<h2>Source</h2>\n<p><a href=\"https://arxiv.org/abs/2306.10508\">Original paper</a> · <a href=\"https://github.com/ZikangZhou/QCNet\">Code</a></p>\n<h2>See Also</h2>\n<p>[[Trajectory Prediction]] · [[Multimodal Prediction]] · [[HD Map]] · [[Argoverse 2]]</p>",
-    "search_text": "the driving problem joint prediction must preserve each agent's geometric frame while modeling interactions and producing coherent multi-agent futures. inputs and outputs the work addresses joint multi-agent trajectory prediction with query-centric encoding using agent-tracks, hd-map . evaluation uses argoverse 2 . architecture intuition encode every scene element in its own local spacetime frame and use query-centric attention to exchange information without a global raster grid. how it works local agent and map encoders provide roto-translation-invariant features. attention models temporal and social interactions, and a two-stage decoder generates and refines multimodal joint trajectories. training and evaluation the work evaluates joint multi-agent prediction on argoverse 2 and reports challenge-oriented motion-forecasting results. research significance qcnext extended query-centric prediction toward scalable joint multi-agent forecasting and won the 2023 argoverse 2 multi-agent challenge. limitations and failure cases joint futures are difficult to evaluate and can still be behaviorally inconsistent. map and tracking errors propagate into local frames and interaction reasoning. source original paper · code see also [[trajectory prediction]] · [[multimodal prediction]] · [[hd map]] · [[argoverse 2]]",
+    "html": "<h2>The Driving Problem</h2>\n<p>Joint prediction must preserve each agent's geometric frame while modeling interactions and producing coherent multi-agent futures.</p>\n<h2>Inputs and Outputs</h2>\n<p>The work addresses <strong>joint multi-agent trajectory prediction with query-centric encoding</strong> using <strong>agent-tracks, hd-map</strong>. Evaluation uses <strong>Argoverse 2</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Encode every scene element in its own local spacetime frame and use query-centric attention to exchange information without a global raster grid.</p>\n<h2>How It Works</h2>\n<p>Local agent and map encoders provide roto-translation-invariant features. Attention models temporal and social interactions, and a two-stage decoder generates and refines multimodal joint trajectories.</p>\n<h2>Training and Evaluation</h2>\n<p>The work evaluates joint multi-agent prediction on Argoverse 2 and reports challenge-oriented motion-forecasting results.</p>\n<h2>Research Significance</h2>\n<p>QCNeXt extended [[QCNet]] from efficient query-centric marginal prediction toward scalable joint multi-agent forecasting and won the 2023 Argoverse 2 multi-agent challenge. The two notes are related but describe distinct publications.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Joint futures are difficult to evaluate and can still be behaviorally inconsistent. Map and tracking errors propagate into local frames and interaction reasoning.</p>\n<h2>Source</h2>\n<p><a href=\"https://arxiv.org/abs/2306.10508\">Original paper</a> · <a href=\"https://github.com/ZikangZhou/QCNet\">Code</a></p>\n<h2>See Also</h2>\n<p>[[QCNet]] · [[Trajectory Prediction]] · [[Multimodal Prediction]] · [[HD Map]] · [[Argoverse 2]]</p>",
+    "search_text": "the driving problem joint prediction must preserve each agent's geometric frame while modeling interactions and producing coherent multi-agent futures. inputs and outputs the work addresses joint multi-agent trajectory prediction with query-centric encoding using agent-tracks, hd-map . evaluation uses argoverse 2 . architecture intuition encode every scene element in its own local spacetime frame and use query-centric attention to exchange information without a global raster grid. how it works local agent and map encoders provide roto-translation-invariant features. attention models temporal and social interactions, and a two-stage decoder generates and refines multimodal joint trajectories. training and evaluation the work evaluates joint multi-agent prediction on argoverse 2 and reports challenge-oriented motion-forecasting results. research significance qcnext extended [[qcnet]] from efficient query-centric marginal prediction toward scalable joint multi-agent forecasting and won the 2023 argoverse 2 multi-agent challenge. the two notes are related but describe distinct publications. limitations and failure cases joint futures are difficult to evaluate and can still be behaviorally inconsistent. map and tracking errors propagate into local frames and interaction reasoning. source original paper · code see also [[qcnet]] · [[trajectory prediction]] · [[multimodal prediction]] · [[hd map]] · [[argoverse 2]]",
     "backlinks": [
       "000-Index",
       "Argoverse-2",
+      "Home",
+      "ModeSeq",
+      "NDPNet",
+      "QCNet"
+    ]
+  },
+  {
+    "id": "QCNet",
+    "title": "QCNet: Query-Centric Trajectory Prediction",
+    "note_type": "paper",
+    "authors": "Zikang Zhou, Jianping Wang, Yung-Hui Li, Yu-Kai Huang",
+    "venue": "CVPR 2023",
+    "theme": "prediction",
+    "task": "motion-prediction",
+    "task_detail": "query-centric streaming multi-agent trajectory prediction",
+    "modalities": [
+      "agent-tracks",
+      "hd-map"
+    ],
+    "datasets": [
+      "Argoverse",
+      "Argoverse 2"
+    ],
+    "code": "https://github.com/ZikangZhou/QCNet",
+    "eval_protocol": "offline",
+    "results": [],
+    "project": "",
+    "tags": [
+      "prediction",
+      "autonomous-driving"
+    ],
+    "year": "2023",
+    "tldr": "Encode scene elements in invariant local spacetime frames so past computation can be reused, then generate trajectory proposals before refining them with better anchors.",
+    "aliases": [],
+    "links": [
+      "QCNeXt",
+      "Trajectory-Prediction",
+      "Multimodal-Prediction",
+      "Argoverse-2"
+    ],
+    "citation_count": null,
+    "created": "2026-12-29",
+    "arxiv": "",
+    "technical_report": "https://openaccess.thecvf.com/content/CVPR2023/papers/Zhou_Query-Centric_Trajectory_Prediction_CVPR_2023_paper.pdf",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Online prediction repeatedly re-normalizes and re-encodes the scene as the observation window moves, while long-horizon futures remain highly multimodal.</p>\n<h2>Inputs and Outputs</h2>\n<p>The work addresses <strong>query-centric streaming multi-agent trajectory prediction</strong> using <strong>agent-tracks, hd-map</strong>. Evaluation uses <strong>Argoverse, Argoverse 2</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Encode scene elements in invariant local spacetime frames so past computation can be reused, then generate trajectory proposals before refining them with better anchors.</p>\n<h2>How It Works</h2>\n<p>Query-centric scene encoding shares invariant features across target agents. Anchor-free recurrent queries propose futures, and anchor-based queries refine them, supporting streaming encoding and parallel multi-agent decoding.</p>\n<h2>Training and Evaluation</h2>\n<p>QCNet reports first-place Argoverse 1 and Argoverse 2 motion-forecasting results across the paper's main metrics, with analyses of streaming and multimodal decoding.</p>\n<h2>Research Significance</h2>\n<p>QCNet connected efficient online scene encoding with strong multimodal forecasting. [[QCNeXt]] later extended this query-centric direction to joint multi-agent prediction.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Invariant encoding still depends on accurate tracks and maps. Streaming reuse reduces computation but does not remove interaction uncertainty or long-horizon behavior ambiguity.</p>\n<h2>Source</h2>\n<p><a href=\"https://openaccess.thecvf.com/content/CVPR2023/papers/Zhou_Query-Centric_Trajectory_Prediction_CVPR_2023_paper.pdf\">Original paper</a> · <a href=\"https://github.com/ZikangZhou/QCNet\">Code</a></p>\n<h2>See Also</h2>\n<p>[[Trajectory Prediction]] · [[Multimodal Prediction]] · [[QCNeXt]] · [[Argoverse 2]]</p>",
+    "search_text": "the driving problem online prediction repeatedly re-normalizes and re-encodes the scene as the observation window moves, while long-horizon futures remain highly multimodal. inputs and outputs the work addresses query-centric streaming multi-agent trajectory prediction using agent-tracks, hd-map . evaluation uses argoverse, argoverse 2 . architecture intuition encode scene elements in invariant local spacetime frames so past computation can be reused, then generate trajectory proposals before refining them with better anchors. how it works query-centric scene encoding shares invariant features across target agents. anchor-free recurrent queries propose futures, and anchor-based queries refine them, supporting streaming encoding and parallel multi-agent decoding. training and evaluation qcnet reports first-place argoverse 1 and argoverse 2 motion-forecasting results across the paper's main metrics, with analyses of streaming and multimodal decoding. research significance qcnet connected efficient online scene encoding with strong multimodal forecasting. [[qcnext]] later extended this query-centric direction to joint multi-agent prediction. limitations and failure cases invariant encoding still depends on accurate tracks and maps. streaming reuse reduces computation but does not remove interaction uncertainty or long-horizon behavior ambiguity. source original paper · code see also [[trajectory prediction]] · [[multimodal prediction]] · [[qcnext]] · [[argoverse 2]]",
+    "backlinks": [
+      "000-Index",
+      "Home",
+      "ModeSeq",
+      "QCNeXt"
+    ]
+  },
+  {
+    "id": "Robust-4D-Driving-Scene-Reconstruction",
+    "title": "Robust 4D Driving Scene Reconstruction from Imperfect Visual Priors",
+    "note_type": "paper",
+    "authors": "Xiaoyun Dong, Qian Xu, Yun Wang, Yang Lu, Jen-Ming Wu, Jianping Wang",
+    "venue": "arXiv",
+    "theme": "world-models",
+    "task": "scene-reconstruction",
+    "task_detail": "robust 4D driving reconstruction under imperfect visual priors",
+    "modalities": [
+      "video",
+      "visual-priors"
+    ],
+    "datasets": [
+      "driving scene reconstruction benchmarks"
+    ],
+    "code": "",
+    "eval_protocol": "offline",
+    "results": [],
+    "project": "",
+    "tags": [
+      "world-models",
+      "autonomous-driving"
+    ],
+    "year": "2026",
+    "tldr": "Treat visual priors as noisy evidence to correct and fuse, rather than exact geometry that the reconstruction must follow.",
+    "aliases": [],
+    "links": [
+      "World-Model",
+      "Scenario-Generation",
+      "Temporal-Fusion",
+      "Simulation-to-Reality-Gap"
+    ],
+    "citation_count": 1,
+    "created": "2026-12-29",
+    "arxiv": "2607.12214",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Driving reconstruction must recover space and time from visual inputs whose poses, depth, masks, or other priors are incomplete or inaccurate.</p>\n<h2>Inputs and Outputs</h2>\n<p>The work addresses <strong>robust 4D driving reconstruction under imperfect visual priors</strong> using <strong>video, visual-priors</strong>. Evaluation uses <strong>driving scene reconstruction benchmarks</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Treat visual priors as noisy evidence to correct and fuse, rather than exact geometry that the reconstruction must follow.</p>\n<h2>How It Works</h2>\n<p>The method combines temporal driving imagery with imperfect visual priors, using robust scene representations and optimization to reduce errors in geometry and dynamic reconstruction.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates static and dynamic scene reconstruction under degraded priors and analyzes robustness across visual conditions and prior quality.</p>\n<h2>Research Significance</h2>\n<p>Robust 4D reconstruction can support driving simulation, scene editing, and world-model data generation when its uncertainty and temporal consistency are evaluated explicitly.</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Reconstruction quality depends on observability and prior error structure. Visually plausible 4D output can still contain inaccurate motion or geometry for simulation and planning.</p>\n<h2>Source</h2>\n<p><a href=\"https://arxiv.org/abs/2607.12214\">Original paper</a></p>\n<h2>See Also</h2>\n<p>[[World Model]] · [[Scenario Generation]] · [[Temporal Fusion]] · [[Simulation-to-Reality Gap]]</p>",
+    "search_text": "the driving problem driving reconstruction must recover space and time from visual inputs whose poses, depth, masks, or other priors are incomplete or inaccurate. inputs and outputs the work addresses robust 4d driving reconstruction under imperfect visual priors using video, visual-priors . evaluation uses driving scene reconstruction benchmarks . architecture intuition treat visual priors as noisy evidence to correct and fuse, rather than exact geometry that the reconstruction must follow. how it works the method combines temporal driving imagery with imperfect visual priors, using robust scene representations and optimization to reduce errors in geometry and dynamic reconstruction. training and evaluation the paper evaluates static and dynamic scene reconstruction under degraded priors and analyzes robustness across visual conditions and prior quality. research significance robust 4d reconstruction can support driving simulation, scene editing, and world-model data generation when its uncertainty and temporal consistency are evaluated explicitly. limitations and failure cases reconstruction quality depends on observability and prior error structure. visually plausible 4d output can still contain inaccurate motion or geometry for simulation and planning. source original paper see also [[world model]] · [[scenario generation]] · [[temporal fusion]] · [[simulation-to-reality gap]]",
+    "backlinks": [
+      "000-Index"
+    ]
+  },
+  {
+    "id": "SATMapTR",
+    "title": "SATMapTR: Satellite Image Enhanced Online HD Map Construction",
+    "note_type": "paper",
+    "authors": "Bingyuan Huang, Guanyi Zhao, Qian Xu, Yang Lou, Yung-Hui Li, Jianping Wang",
+    "venue": "arXiv",
+    "theme": "maps-localization",
+    "task": "mapping",
+    "task_detail": "satellite-image-enhanced online HD-map construction",
+    "modalities": [
+      "camera",
+      "satellite-image"
+    ],
+    "datasets": [
+      "online HD-map benchmarks"
+    ],
+    "code": "",
+    "eval_protocol": "offline",
+    "results": [],
+    "project": "",
+    "tags": [
+      "maps-localization",
+      "autonomous-driving"
+    ],
+    "year": "2025",
+    "tldr": "Use satellite imagery as complementary global context for local online HD-map construction instead of relying only on the ego vehicle's current view.",
+    "aliases": [],
+    "links": [
+      "MapTR",
+      "HD-Map",
+      "HDMapNet",
+      "Camera-LiDAR-Fusion"
+    ],
+    "citation_count": 3,
+    "created": "2026-12-29",
+    "arxiv": "2512.11319",
+    "technical_report": "",
+    "source_type": "",
+    "cited_by_details": null,
+    "html": "<h2>The Driving Problem</h2>\n<p>Vehicle sensors have limited range and suffer occlusion, while satellite imagery offers broad road context that can be stale or misaligned with the current scene.</p>\n<h2>Inputs and Outputs</h2>\n<p>The work addresses <strong>satellite-image-enhanced online HD-map construction</strong> using <strong>camera, satellite-image</strong>. Evaluation uses <strong>online HD-map benchmarks</strong>.</p>\n<h2>Architecture Intuition</h2>\n<p>Use satellite imagery as complementary global context for local online HD-map construction instead of relying only on the ego vehicle's current view.</p>\n<h2>How It Works</h2>\n<p>SATMapTR aligns satellite context with ego-centric map queries and fuses it with onboard features to improve vectorized road-element prediction.</p>\n<h2>Training and Evaluation</h2>\n<p>The paper evaluates online HD-map construction with satellite augmentation and analyzes alignment, map quality, and fusion choices.</p>\n<h2>Research Significance</h2>\n<p>SATMapTR connects global aerial context with local vectorized mapping, extending the online mapping direction established by [[MapTR]].</p>\n<h2>Limitations and Failure Cases</h2>\n<p>Registration errors, satellite age, resolution, cloud cover, and road changes can introduce incorrect priors. Satellite context should not override contradictory current observations.</p>\n<h2>Source</h2>\n<p><a href=\"https://arxiv.org/abs/2512.11319\">Original paper</a></p>\n<h2>See Also</h2>\n<p>[[HD Map]] · [[MapTR]] · [[HDMapNet]] · [[Camera-LiDAR Fusion]]</p>",
+    "search_text": "the driving problem vehicle sensors have limited range and suffer occlusion, while satellite imagery offers broad road context that can be stale or misaligned with the current scene. inputs and outputs the work addresses satellite-image-enhanced online hd-map construction using camera, satellite-image . evaluation uses online hd-map benchmarks . architecture intuition use satellite imagery as complementary global context for local online hd-map construction instead of relying only on the ego vehicle's current view. how it works satmaptr aligns satellite context with ego-centric map queries and fuses it with onboard features to improve vectorized road-element prediction. training and evaluation the paper evaluates online hd-map construction with satellite augmentation and analyzes alignment, map quality, and fusion choices. research significance satmaptr connects global aerial context with local vectorized mapping, extending the online mapping direction established by [[maptr]]. limitations and failure cases registration errors, satellite age, resolution, cloud cover, and road changes can introduce incorrect priors. satellite context should not override contradictory current observations. source original paper see also [[hd map]] · [[maptr]] · [[hdmapnet]] · [[camera-lidar fusion]]",
+    "backlinks": [
+      "000-Index",
       "Home"
     ]
   },
@@ -2554,12 +3058,14 @@
     "search_text": "intuition create controlled traffic situations by replaying logs, sampling parameters, or generating scenes. useful generation targets meaningful failure modes and preserves behavioral constraints. why it matters in driving treat this as a systems concept: its input, coordinate frame, timestamp, uncertainty, and downstream consumer all matter. a benchmark improvement is useful only when the evaluation protocol matches the intended driving task. example connection [[carla]] provides a concrete paper or system in which this concept appears. see also [[end-to-end driving]] · [[world model]]",
     "backlinks": [
       "000-Index",
+      "BehaviorGPT",
       "Bench2Drive",
       "CARLA",
       "Covariate-Shift",
       "DriveDreamer",
       "GAIA-1",
       "Home",
+      "Robust-4D-Driving-Scene-Reconstruction",
       "Simulation-to-Reality-Gap",
       "Vista"
     ]
@@ -2604,6 +3110,8 @@
       "BEVFusion",
       "Camera-Geometry",
       "DETR3D",
+      "GREAT",
+      "GREATEN",
       "HDMapNet",
       "KITTI",
       "LiDAR",
@@ -2652,6 +3160,7 @@
       "Covariate-Shift",
       "Home",
       "Imitation-Learning",
+      "Robust-4D-Driving-Scene-Reconstruction",
       "Vista"
     ]
   },
@@ -2789,6 +3298,7 @@
       "BEVerse",
       "Camera-LiDAR-Fusion",
       "Drive-WM",
+      "Robust-4D-Driving-Scene-Reconstruction",
       "ST-P3",
       "Sensor-Calibration",
       "StreamPETR",
@@ -2838,6 +3348,7 @@
       "EMMA",
       "HD-Map",
       "Home",
+      "Map-Construction-Physical-Attacks",
       "Multimodal-Prediction",
       "NAVSIM",
       "PDM",
@@ -2885,12 +3396,17 @@
       "000-Index",
       "Argoverse-2",
       "BEVerse",
+      "BehaviorGPT",
       "Coordinate-Frames",
       "GameFormer",
       "Home",
+      "ModeSeq",
       "Motion-Transformer",
       "Multi-Object-Tracking",
+      "NDPNet",
+      "Physical-Trajectory-Prediction-Attack",
       "QCNeXt",
+      "QCNet",
       "UniAD",
       "VectorNet",
       "Wayformer",
@@ -3485,6 +4001,7 @@
       "End-to-End-Driving",
       "GAIA-1",
       "Home",
+      "Robust-4D-Driving-Scene-Reconstruction",
       "Scenario-Generation",
       "Vista"
     ]
@@ -3533,7 +4050,6 @@
     "search_text": "the driving problem detection-style datasets and displacement errors cannot fully evaluate how a planner behaves when its actions change the future scene. inputs and outputs the method addresses closed-loop planning dataset and benchmark using lidar, camera, hd-map, agent-tracks . the reported evaluation uses nuplan . architecture intuition provide a large real-world planning dataset together with a simulation framework for open-loop and closed-loop evaluation. how it works recorded driving scenes and maps feed a planning interface. simulation replays or reacts to the ego plan and scores progress, safety, comfort, and rule behavior. training and evaluation the benchmark distinguishes open-loop imitation metrics from non-reactive and reactive closed-loop simulation, each with its own protocol. key results consult the original paper for exact metric values, benchmark versions, splits, and baselines. citation counts start at zero until the first semantic scholar refresh. limitations and failure cases log-replay and simulated reactions are approximations. scores depend on the scenario sampler, metric weights, and simulation version. why it matters this note connects the method to the wider driving stack through its inputs, intermediate representations, output task, and evaluation protocol. see also [[closed-loop evaluation]] · [[open-loop evaluation]] · [[trajectory planning]]",
     "backlinks": [
       "000-Index",
-      "Home",
       "nuScenes"
     ]
   },
