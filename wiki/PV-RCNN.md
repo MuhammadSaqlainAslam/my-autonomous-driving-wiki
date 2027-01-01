@@ -19,7 +19,7 @@ eval_protocol: offline
 tags:
 - perception
 - autonomous-driving
-citation_count: 2506
+citation_count: 2508
 tldr: Use a 3D voxel CNN for broad context and sample keypoints whose point features are gathered through
   set abstraction.
 ---

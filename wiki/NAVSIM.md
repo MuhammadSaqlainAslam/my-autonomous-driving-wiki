@@ -22,7 +22,7 @@ eval_protocol: closed-loop
 tags:
 - datasets-benchmarks
 - autonomous-driving
-citation_count: 710
+citation_count: 730
 tldr: Evaluate short-horizon plans with a non-reactive simulator and a score combining progress, collisions,
   drivable area, time-to-collision, and comfort.
 ---

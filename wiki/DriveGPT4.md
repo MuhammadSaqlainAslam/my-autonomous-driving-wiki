@@ -19,7 +19,7 @@ eval_protocol: offline
 tags:
 - vlm-vla-driving
 - autonomous-driving
-citation_count: 894
+citation_count: 908
 tldr: Use a multimodal language model to generate driving actions together with natural-language explanations.
 ---
 

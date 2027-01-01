@@ -20,7 +20,7 @@ eval_protocol: offline
 tags:
 - prediction
 - autonomous-driving
-citation_count: 309
+citation_count: 319
 tldr: Model prediction as iterative interaction among agents, with each agent refining its future in response
   to the others.
 ---

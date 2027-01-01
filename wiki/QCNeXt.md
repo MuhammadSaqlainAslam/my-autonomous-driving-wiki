@@ -19,7 +19,7 @@ eval_protocol: offline
 tags:
 - prediction
 - autonomous-driving
-citation_count: 73
+citation_count: 74
 tldr: Encode every scene element in its own local spacetime frame and use query-centric attention to exchange
   information without a global raster grid.
 ---

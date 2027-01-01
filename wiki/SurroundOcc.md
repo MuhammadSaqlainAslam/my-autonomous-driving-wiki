@@ -19,7 +19,7 @@ tags:
 - perception
 - autonomous-driving
 - multi-camera
-citation_count: 534
+citation_count: 541
 tldr: Predict dense semantic occupancy from surround-view images using multi-scale 3D features.
 ---
 

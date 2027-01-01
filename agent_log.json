@@ -83,5 +83,44 @@
       "Robust 4D Driving Scene Reconstruction.md (+1)"
     ],
     "skipped": []
+  },
+  {
+    "timestamp": "2027-01-01T11:04:37.023377",
+    "mode": "update-citations",
+    "topic": null,
+    "added": [
+      "Argoverse 2.md (+12)",
+      "BEVFormer.md (+9)",
+      "BEVFusion.md (+12)",
+      "Bench2Drive.md (+12)",
+      "CARLA.md (+41)",
+      "CenterPoint.md (+4)",
+      "ChauffeurNet.md (+5)",
+      "DETR3D.md (+2)",
+      "DiffusionDrive.md (+16)",
+      "Drive-WM.md (+11)",
+      "DriveDreamer.md (+4)",
+      "DriveGPT4.md (+14)",
+      "DriveLM.md (+12)",
+      "EMMA.md (+3)",
+      "GAIA-1.md (+11)",
+      "GameFormer.md (+10)",
+      "HDMapNet.md (+2)",
+      "LingoQA.md (+2)",
+      "MapTR.md (+4)",
+      "Motion Transformer.md (+3)",
+      "NAVSIM.md (+20)",
+      "OpenOccupancy.md (+2)",
+      "PDM.md (+9)",
+      "PV-RCNN.md (+2)",
+      "PointPillars.md (+15)",
+      "QCNeXt.md (+1)",
+      "ST-P3.md (+5)",
+      "StreamPETR.md (+5)",
+      "SurroundOcc.md (+7)",
+      "TransFuser.md (+3)",
+      "UniAD.md (+32)"
+    ],
+    "skipped": []
   }
 ]

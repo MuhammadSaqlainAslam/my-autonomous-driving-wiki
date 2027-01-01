@@ -20,7 +20,7 @@ eval_protocol: offline
 tags:
 - prediction
 - autonomous-driving
-citation_count: 622
+citation_count: 625
 tldr: Combine a global scene encoder with iterative motion-query refinement and contrastive training for
   plausible futures.
 ---

@@ -21,7 +21,7 @@ eval_protocol: open-loop
 tags:
 - vlm-vla-driving
 - autonomous-driving
-citation_count: 334
+citation_count: 337
 tldr: Represent driving inputs and outputs in a multimodal language-model interface and train one model
   for several driving tasks.
 ---

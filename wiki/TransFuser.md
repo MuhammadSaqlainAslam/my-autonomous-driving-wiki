@@ -19,7 +19,7 @@ eval_protocol: both
 tags:
 - end-to-end-driving
 - autonomous-driving
-citation_count: 864
+citation_count: 867
 tldr: Fuse image and LiDAR representations repeatedly with transformer attention instead of concatenating
   them once.
 ---

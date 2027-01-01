@@ -19,7 +19,7 @@ eval_protocol: closed-loop
 tags:
 - datasets-benchmarks
 - autonomous-driving
-citation_count: 485
+citation_count: 497
 tldr: Organize evaluation into targeted scenario groups that test distinct driving abilities and safety-critical
   interactions.
 ---

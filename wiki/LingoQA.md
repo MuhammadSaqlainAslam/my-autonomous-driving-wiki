@@ -20,7 +20,7 @@ eval_protocol: offline
 tags:
 - vlm-vla-driving
 - autonomous-driving
-citation_count: 260
+citation_count: 262
 tldr: Build a driving video question-answering benchmark with questions targeting perception, reasoning,
   and action justification.
 ---

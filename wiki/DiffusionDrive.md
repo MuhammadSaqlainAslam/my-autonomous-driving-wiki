@@ -19,7 +19,7 @@ eval_protocol: both
 tags:
 - end-to-end-driving
 - autonomous-driving
-citation_count: 588
+citation_count: 604
 tldr: Use a truncated diffusion process with a strong anchored prior so only a few denoising steps are
   needed.
 ---

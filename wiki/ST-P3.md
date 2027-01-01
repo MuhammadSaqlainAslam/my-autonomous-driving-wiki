@@ -19,7 +19,7 @@ eval_protocol: both
 tags:
 - end-to-end-driving
 - autonomous-driving
-citation_count: 645
+citation_count: 650
 tldr: Accumulate spatial-temporal BEV features and use future prediction to guide end-to-end trajectory
   planning.
 ---

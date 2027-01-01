@@ -201,7 +201,7 @@
       "Multi-Object-Tracking",
       "HD-Map"
     ],
-    "citation_count": 1361,
+    "citation_count": 1373,
     "created": "2026-12-29",
     "arxiv": "2301.00493",
     "technical_report": "",
@@ -285,7 +285,7 @@
       "Camera-Geometry",
       "DETR3D"
     ],
-    "citation_count": 2301,
+    "citation_count": 2310,
     "created": "2026-12-24",
     "arxiv": "2203.17270",
     "technical_report": "",
@@ -336,7 +336,7 @@
       "Sensor-Calibration",
       "Temporal-Fusion"
     ],
-    "citation_count": 2024,
+    "citation_count": 2036,
     "created": "2026-12-24",
     "arxiv": "2205.13542",
     "technical_report": "",
@@ -473,7 +473,7 @@
       "Scenario-Generation",
       "CARLA"
     ],
-    "citation_count": 485,
+    "citation_count": 497,
     "created": "2026-12-29",
     "arxiv": "2406.03877",
     "technical_report": "",
@@ -574,7 +574,7 @@
       "Closed-Loop-Evaluation",
       "NAVSIM"
     ],
-    "citation_count": 7998,
+    "citation_count": 8039,
     "created": "2026-12-24",
     "arxiv": "1711.03938",
     "technical_report": "",
@@ -717,7 +717,7 @@
       "3D-Object-Detection",
       "Multi-Object-Tracking"
     ],
-    "citation_count": 2667,
+    "citation_count": 2671,
     "created": "2026-12-24",
     "arxiv": "2006.11275",
     "technical_report": "",
@@ -765,7 +765,7 @@
       "Covariate-Shift",
       "Trajectory-Planning"
     ],
-    "citation_count": 972,
+    "citation_count": 977,
     "created": "2026-12-24",
     "arxiv": "1812.03079",
     "technical_report": "",
@@ -1037,7 +1037,7 @@
       "Camera-Geometry",
       "Sensor-Calibration"
     ],
-    "citation_count": 1321,
+    "citation_count": 1323,
     "created": "2026-12-24",
     "arxiv": "2110.06922",
     "technical_report": "",
@@ -1086,7 +1086,7 @@
       "NAVSIM",
       "VADv2"
     ],
-    "citation_count": 588,
+    "citation_count": 604,
     "created": "2026-12-29",
     "arxiv": "2411.15139",
     "technical_report": "",
@@ -1132,7 +1132,7 @@
       "Trajectory-Planning",
       "GAIA-1"
     ],
-    "citation_count": 523,
+    "citation_count": 534,
     "created": "2026-12-29",
     "arxiv": "2311.17918",
     "technical_report": "",
@@ -1180,7 +1180,7 @@
       "Scenario-Generation",
       "HD-Map"
     ],
-    "citation_count": 353,
+    "citation_count": 357,
     "created": "2026-12-24",
     "arxiv": "2309.09777",
     "technical_report": "",
@@ -1226,7 +1226,7 @@
       "DriveLM",
       "Closed-Loop-Evaluation"
     ],
-    "citation_count": 894,
+    "citation_count": 908,
     "created": "2026-12-29",
     "arxiv": "2310.01412",
     "technical_report": "",
@@ -1272,7 +1272,7 @@
       "End-to-End-Driving",
       "Closed-Loop-Evaluation"
     ],
-    "citation_count": 897,
+    "citation_count": 909,
     "created": "2026-12-24",
     "arxiv": "2312.14150",
     "technical_report": "",
@@ -1322,7 +1322,7 @@
       "End-to-End-Driving",
       "Trajectory-Planning"
     ],
-    "citation_count": 334,
+    "citation_count": 337,
     "created": "2026-12-24",
     "arxiv": "2410.23262",
     "technical_report": "",
@@ -1458,7 +1458,7 @@
       "Scenario-Generation",
       "Closed-Loop-Evaluation"
     ],
-    "citation_count": 896,
+    "citation_count": 907,
     "created": "2026-12-24",
     "arxiv": "2309.17080",
     "technical_report": "",
@@ -1596,7 +1596,7 @@
       "Multimodal-Prediction",
       "Closed-Loop-Evaluation"
     ],
-    "citation_count": 309,
+    "citation_count": 319,
     "created": "2026-12-24",
     "arxiv": "2303.05760",
     "technical_report": "",
@@ -1695,7 +1695,7 @@
       "Camera-LiDAR-Fusion",
       "Sensor-Calibration"
     ],
-    "citation_count": 526,
+    "citation_count": 528,
     "created": "2026-12-29",
     "arxiv": "2107.06307",
     "technical_report": "",
@@ -2016,7 +2016,7 @@
       "DriveLM",
       "Closed-Loop-Evaluation"
     ],
-    "citation_count": 260,
+    "citation_count": 262,
     "created": "2026-12-29",
     "arxiv": "2312.14115",
     "technical_report": "",
@@ -2109,7 +2109,7 @@
       "Bird's-Eye-View",
       "Coordinate-Frames"
     ],
-    "citation_count": 505,
+    "citation_count": 509,
     "created": "2026-12-29",
     "arxiv": "2208.14437",
     "technical_report": "",
@@ -2205,7 +2205,7 @@
       "Multimodal-Prediction",
       "HD-Map"
     ],
-    "citation_count": 622,
+    "citation_count": 625,
     "created": "2026-12-24",
     "arxiv": "2209.13508",
     "technical_report": "",
@@ -2353,7 +2353,7 @@
       "Trajectory-Planning",
       "Vehicle-Dynamics"
     ],
-    "citation_count": 710,
+    "citation_count": 730,
     "created": "2026-12-24",
     "arxiv": "2406.15349",
     "technical_report": "",
@@ -2542,7 +2542,7 @@
       "Bird's-Eye-View",
       "nuScenes"
     ],
-    "citation_count": 366,
+    "citation_count": 368,
     "created": "2026-12-29",
     "arxiv": "2303.03991",
     "technical_report": "",
@@ -2587,7 +2587,7 @@
       "Closed-Loop-Evaluation",
       "Vehicle-Dynamics"
     ],
-    "citation_count": 465,
+    "citation_count": 474,
     "created": "2026-12-24",
     "arxiv": "2306.07962",
     "technical_report": "",
@@ -2636,7 +2636,7 @@
       "CenterPoint",
       "PointPillars"
     ],
-    "citation_count": 2506,
+    "citation_count": 2508,
     "created": "2026-12-29",
     "arxiv": "1912.13192",
     "technical_report": "",
@@ -2764,7 +2764,7 @@
       "3D-Object-Detection",
       "LiDAR"
     ],
-    "citation_count": 5171,
+    "citation_count": 5186,
     "created": "2026-12-24",
     "arxiv": "1812.05784",
     "technical_report": "",
@@ -2817,7 +2817,7 @@
       "HD-Map",
       "Argoverse-2"
     ],
-    "citation_count": 73,
+    "citation_count": 74,
     "created": "2026-12-29",
     "arxiv": "2306.10508",
     "technical_report": "",
@@ -3008,7 +3008,7 @@
       "Bird's-Eye-View",
       "Closed-Loop-Evaluation"
     ],
-    "citation_count": 645,
+    "citation_count": 650,
     "created": "2026-12-29",
     "arxiv": "2207.07601",
     "technical_report": "",
@@ -3196,7 +3196,7 @@
       "3D-Object-Detection",
       "BEVFormer"
     ],
-    "citation_count": 544,
+    "citation_count": 549,
     "created": "2026-12-29",
     "arxiv": "2303.11926",
     "technical_report": "",
@@ -3241,7 +3241,7 @@
       "Bird's-Eye-View",
       "Temporal-Fusion"
     ],
-    "citation_count": 534,
+    "citation_count": 541,
     "created": "2026-12-24",
     "arxiv": "2303.09551",
     "technical_report": "",
@@ -3446,7 +3446,7 @@
       "CARLA",
       "End-to-End-Driving"
     ],
-    "citation_count": 864,
+    "citation_count": 867,
     "created": "2026-12-29",
     "arxiv": "2104.09224",
     "technical_report": "",
@@ -3527,7 +3527,7 @@
       "Occupancy-Grid",
       "Open-Loop-Evaluation"
     ],
-    "citation_count": 2000,
+    "citation_count": 2032,
     "created": "2026-12-24",
     "arxiv": "2212.10156",
     "technical_report": "",

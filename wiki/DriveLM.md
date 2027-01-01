@@ -21,7 +21,7 @@ eval_protocol: offline
 tags:
 - vlm-vla-driving
 - autonomous-driving
-citation_count: 897
+citation_count: 909
 tldr: Represent driving reasoning as graph-structured visual question answering over scene context and
   planning decisions.
 ---

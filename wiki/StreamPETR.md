@@ -18,7 +18,7 @@ eval_protocol: offline
 tags:
 - perception
 - autonomous-driving
-citation_count: 544
+citation_count: 549
 tldr: Carry a compact set of object queries through time and propagate their 3D reference information
   with ego motion.
 ---

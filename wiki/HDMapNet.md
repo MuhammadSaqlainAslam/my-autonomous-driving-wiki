@@ -18,7 +18,7 @@ eval_protocol: offline
 tags:
 - maps-localization
 - autonomous-driving
-citation_count: 526
+citation_count: 528
 tldr: Predict semantic map elements from surround sensors and convert the resulting representation into
   vectorized map instances.
 ---

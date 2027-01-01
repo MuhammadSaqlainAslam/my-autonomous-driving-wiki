@@ -46,7 +46,7 @@ results:
 tags:
 - end-to-end-driving
 - autonomous-driving
-citation_count: 2000
+citation_count: 2032
 tldr: Coordinate tracking, mapping, motion forecasting, occupancy, and planning through shared query-based
   representations with planning as the final objective.
 ---

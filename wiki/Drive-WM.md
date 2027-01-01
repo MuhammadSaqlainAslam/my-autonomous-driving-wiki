@@ -18,7 +18,7 @@ eval_protocol: offline
 tags:
 - world-models
 - autonomous-driving
-citation_count: 523
+citation_count: 534
 tldr: Learn joint multiview video prediction and use imagined futures to support planning.
 ---
 

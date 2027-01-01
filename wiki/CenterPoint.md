@@ -21,7 +21,7 @@ tags:
 - perception
 - autonomous-driving
 - 3d
-citation_count: 2667
+citation_count: 2671
 tldr: Represent objects by their centers and predict center heatmaps, box attributes, and velocities.
 ---
 

@@ -20,7 +20,7 @@ tags:
 - perception
 - autonomous-driving
 - camera-only
-citation_count: 1321
+citation_count: 1323
 tldr: Use learned 3D object queries that sample multi-view image features through camera geometry.
 ---
 

@@ -48,7 +48,7 @@ tags:
 - perception
 - autonomous-driving
 - camera-only
-citation_count: 2301
+citation_count: 2310
 tldr: Learn a bird's-eye grid using spatial cross-attention across cameras and temporal self-attention
   across previous BEV states.
 ---

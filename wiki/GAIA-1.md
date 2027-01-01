@@ -20,7 +20,7 @@ eval_protocol: offline
 tags:
 - world-models
 - autonomous-driving
-citation_count: 896
+citation_count: 907
 tldr: Learn a generative model that predicts future driving video conditioned on past context, text, and
   vehicle actions.
 ---

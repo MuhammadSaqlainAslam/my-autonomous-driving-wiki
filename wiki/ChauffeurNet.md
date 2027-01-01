@@ -18,7 +18,7 @@ eval_protocol: both
 tags:
 - end-to-end-driving
 - autonomous-driving
-citation_count: 972
+citation_count: 977
 tldr: Train a mid-level policy on a top-down scene representation with targeted perturbations and auxiliary
   reasoning losses.
 ---

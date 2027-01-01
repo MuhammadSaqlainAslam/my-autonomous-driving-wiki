@@ -22,7 +22,7 @@ eval_protocol: offline
 tags:
 - datasets-benchmarks
 - autonomous-driving
-citation_count: 1361
+citation_count: 1373
 tldr: Provide large-scale camera-LiDAR driving data with annotated 3D objects, agent histories, and detailed
   HD maps.
 ---

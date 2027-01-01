@@ -18,7 +18,7 @@ eval_protocol: both
 tags:
 - planning-control
 - autonomous-driving
-citation_count: 465
+citation_count: 474
 tldr: Combine a learned proposal and selection mechanism with rule-based trajectory refinement and evaluate
   the resulting planner in simulation.
 ---

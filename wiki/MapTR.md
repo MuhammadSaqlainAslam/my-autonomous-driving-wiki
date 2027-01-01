@@ -18,7 +18,7 @@ eval_protocol: offline
 tags:
 - maps-localization
 - autonomous-driving
-citation_count: 505
+citation_count: 509
 tldr: Treat each map element as an ordered point set and use map-element queries to predict vectorized
   polylines directly.
 ---

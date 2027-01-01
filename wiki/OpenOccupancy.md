@@ -20,7 +20,7 @@ eval_protocol: offline
 tags:
 - perception
 - autonomous-driving
-citation_count: 366
+citation_count: 368
 tldr: Define a surrounding semantic occupancy task with dense 3D labels and benchmark camera-based occupancy
   methods.
 ---
